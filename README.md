@@ -1,5 +1,7 @@
 # Food supply, obesity in women and maternal and neonatal burden in Türkiye, 1990–2023: bootstrap Toda–Yamamoto tests on modeled estimates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24949638.svg)](https://doi.org/10.5281/zenodo.24949638)
+
 This repository contains the analysis code and aggregated outputs of a single-country ecological time-series study of Türkiye, 1990–2023 (34 years). It tests whether changes in national food supply (FAO food balance sheets) and in obesity among women (NCD Risk Factor Collaboration) preceded changes in the national burden of maternal and neonatal disorders, expressed per live birth from Global Burden of Disease (GBD) 2023 estimates and UN World Population Prospects 2024 births: maternal hypertensive disorders, maternal hemorrhage, deaths due to neonatal disorders and deaths due to neonatal preterm birth.
 
 The analysis comprises:
