@@ -1,0 +1,11 @@
+Python 3.13.7 | Windows-11-10.0.26300-SP0
+matplotlib 3.10.5
+numpy 2.2.1
+pandas 2.2.3
+fonttools 4.59.2
+colorspacious 1.1.2
+python-docx 1.2.0
+lxml 6.1.1
+Pillow 11.3.0
+pywin32 311
+pymupdf 1.28.2

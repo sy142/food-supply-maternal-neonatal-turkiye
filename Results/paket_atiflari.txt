@@ -1,0 +1,146 @@
+Analizde doğrudan rol oynayan ve yardımcı paketler. Bootstrap (Toda–Yamamoto, ARDL sınır testi, kümeli wild bootstrap) ve Lee–Strazicich, Gregory–Hansen kendi fonksiyonlarımızdır (Codes/r_ty.R, r_ardl.R, r_birimkok.R, r_kopru.R).
+
+== urca 1.3.4 — birim kök ve durağanlık sınamaları (ADF, PP, KPSS, DF-GLS, Zivot–Andrews)
+Pfaff B (2008). _Analysis of Integrated and Cointegrated Time Series
+with R_, Second edition. Springer, New York. ISBN 0-387-27960-1,
+<https://www.pfaffikus.de>.
+
+== vars 1.6.1 — VAR kestirimi, gecikme seçimi, VAR tanıları
+Pfaff B (2008). "VAR, SVAR and SVEC Models: Implementation Within R
+Package vars." _Journal of Statistical Software_, *27*(4).
+<https://www.jstatsoft.org/v27/i04/>.
+
+Pfaff B (2008). _Analysis of Integrated and Cointegrated Time Series
+with R_, Second edition. Springer, New York. ISBN 0-387-27960-1,
+<https://www.pfaffikus.de>.
+
+== strucchange 1.5.4 — Bai–Perron, sup-F, Chow, OLS-CUSUM
+Zeileis A, Leisch F, Hornik K, Kleiber C (2002). "strucchange: An R
+Package for Testing for Structural Change in Linear Regression Models."
+_Journal of Statistical Software_, *7*(2), 1-38.
+doi:10.18637/jss.v007.i02 <https://doi.org/10.18637/jss.v007.i02>.
+
+Zeileis A, Kleiber C, Krämer W, Hornik K (2003). "Testing and Dating of
+Structural Changes in Practice." _Computational Statistics & Data
+Analysis_, *44*(1-2), 109-123. doi:10.1016/S0167-9473(03)00030-6
+<https://doi.org/10.1016/S0167-9473%2803%2900030-6>.
+
+Zeileis A (2006). "Implementing a Class of Structural Change Tests: An
+Econometric Computing Approach." _Computational Statistics & Data
+Analysis_, *50*(11), 2987-3008. doi:10.1016/j.csda.2005.07.001
+<https://doi.org/10.1016/j.csda.2005.07.001>.
+
+== ARDL 0.2.5 — ARDL kestirimi, sınır F ve t sınamaları, uzun dönem çarpanları
+Natsiopoulos K, Tzeremes NG (2022). "ARDL bounds test for
+cointegration: Replicating the Pesaran et al. (2001) results for the UK
+earnings equation using R." _Journal of Applied Econometrics_, *37*(5),
+1079-1090. doi:10.1002/jae.2919 <https://doi.org/10.1002/jae.2919>.
+<https://onlinelibrary.wiley.com/doi/abs/10.1002/jae.2919>.
+
+Natsiopoulos K, Tzeremes N, Finnan D (2026). _ARDL: ARDL, ECM and
+Bounds-Test for Cointegration_. R package version 0.2.5,
+<https://CRAN.R-project.org/package=ARDL>.
+
+== survey 4.5 — TSA ağırlıklı yaygınlık ve yaşa standardizasyon
+Lumley T (2026). "survey: analysis of complex survey samples." R
+package version 4.5.
+
+Lumley T (2004). "Analysis of Complex Survey Samples." _Journal of
+Statistical Software_, *9*(1), 1-19. R package verson 2.2.
+
+Lumley T (2010). _Complex Surveys: A Guide to Analysis Using R: A Guide
+to Analysis Using R_. John Wiley and Sons.
+
+== fixest 0.14.2 — H6 yaş–dönem paneli
+Bergé L, Butts K, McDermott G (2026). "Fast and user-friendly
+econometrics estimations: The R package fixest." _arXiv preprint
+arXiv:2601.21749_. doi:10.48550/arXiv.2601.21749
+<https://doi.org/10.48550/arXiv.2601.21749>.
+
+== fwildclusterboot 0.14.3 — H6 karşılaştırma satırı (boottest)
+Fischer A, Roodman D (2021). "fwildclusterboot: Fast Wild Cluster
+Bootstrap Inference for Linear Regression Models (Version 0.14.3)."
+<https://cran.r-project.org/package=fwildclusterboot>.
+
+== lmtest 0.9.40 — ARDL tanıları (Breusch–Godfrey, Breusch–Pagan, RESET)
+Zeileis A, Hothorn T (2002). "Diagnostic Checking in Regression
+Relationships." _R News_, *2*(3), 7-10.
+<https://CRAN.R-project.org/doc/Rnews/>.
+
+== sandwich 3.1.2 — Newey–West standart hataları
+Zeileis A, Köll S, Graham N (2020). "Various Versatile Variances: An
+Object-Oriented Implementation of Clustered Covariances in R." _Journal
+of Statistical Software_, *95*(1), 1-36. doi:10.18637/jss.v095.i01
+<https://doi.org/10.18637/jss.v095.i01>.
+
+Zeileis A (2004). "Econometric Computing with HC and HAC Covariance
+Matrix Estimators." _Journal of Statistical Software_, *11*(10), 1-17.
+doi:10.18637/jss.v011.i10 <https://doi.org/10.18637/jss.v011.i10>.
+
+Zeileis A (2006). "Object-Oriented Computation of Sandwich Estimators."
+_Journal of Statistical Software_, *16*(9), 1-16.
+doi:10.18637/jss.v016.i09 <https://doi.org/10.18637/jss.v016.i09>.
+
+== data.table 1.18.4 — veri düzenleme (yardımcı)
+Barrett T, Dowle M, Srinivasan A, Gorecki J, Chirico M, Hocking T,
+Schwendinger B, Krylov I (2026). _data.table: Extension of
+`data.frame`_. doi:10.32614/CRAN.package.data.table
+<https://doi.org/10.32614/CRAN.package.data.table>. R package version
+1.18.4, <https://CRAN.R-project.org/package=data.table>.
+
+== arrow 25.0.0 — parquet okuma (yardımcı)
+Richardson N, Cook I, Crane N, Dunnington D, François R, Keane J, Mecum
+B, Moldovan-Grünfeld D, Ooms J, Wujciak-Jens J, Apache Arrow (2026).
+_arrow: Integration to 'Apache' 'Arrow'_.
+doi:10.32614/CRAN.package.arrow
+<https://doi.org/10.32614/CRAN.package.arrow>. R package version
+25.0.0, <https://CRAN.R-project.org/package=arrow>.
+
+== jsonlite 2.0.0 — JSON okuma ve sayilar.json (yardımcı)
+Ooms J (2014). "The jsonlite Package: A Practical and Consistent
+Mapping Between JSON Data and R Objects." _arXiv:1403.2805 [stat.CO]_.
+<https://arxiv.org/abs/1403.2805>.
+
+== digest 0.6.39 — önbellek anahtarı ve tohum türetme (yardımcı)
+Eddelbuettel D (2025). _digest: Create Compact Hash Digests of R
+Objects_. doi:10.32614/CRAN.package.digest
+<https://doi.org/10.32614/CRAN.package.digest>. R package version
+0.6.39.
+
+== flextable 0.10.0 — tablo docx (yardımcı)
+Gohel D, Skintzos P (2026). _flextable: Functions for Tabular
+Reporting_. doi:10.32614/CRAN.package.flextable
+<https://doi.org/10.32614/CRAN.package.flextable>. R package version
+0.10.0, <https://CRAN.R-project.org/package=flextable>.
+
+== officer 0.7.6 — tablo docx (yardımcı)
+Gohel D, Moog S, Heckmann M (2026). _officer: Manipulation of Microsoft
+Word and PowerPoint Documents_. doi:10.32614/CRAN.package.officer
+<https://doi.org/10.32614/CRAN.package.officer>. R package version
+0.7.6, <https://CRAN.R-project.org/package=officer>.
+
+== openxlsx 4.2.8.1 — tablolar_tumu.xlsx (yardımcı)
+Schauberger P, Walker A (2025). _openxlsx: Read, Write and Edit xlsx
+Files_. doi:10.32614/CRAN.package.openxlsx
+<https://doi.org/10.32614/CRAN.package.openxlsx>. R package version
+4.2.8.1, <https://CRAN.R-project.org/package=openxlsx>.
+
+== curl 7.1.0 — açık verilerin indirilmesi (yardımcı)
+Ooms J (2026). _curl: A Modern and Flexible Web Client for R_.
+doi:10.32614/CRAN.package.curl
+<https://doi.org/10.32614/CRAN.package.curl>. R package version 7.1.0,
+<https://CRAN.R-project.org/package=curl>.
+
+== R
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+== GBD 2023 atıf metni (Sena Sayan/citation.txt)
+GBD Results tool:
+Use the following to cite data included in this download:
+Global Burden of Disease Collaborative Network.
+Global Burden of Disease Study 2023 (GBD 2023) Results.
+Seattle, United States: Institute for Health Metrics and Evaluation (IHME), 2024.
+Available from https://vizhub.healthdata.org/gbd-results/.

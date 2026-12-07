@@ -1,0 +1,9 @@
+﻿analiz,beta,se,p_wild,ga_alt,ga_ust,G,n,B,duzeltme_payi,ga_alt_t,ga_ust_t,aralik_yontemi
+"Ana: kalibre (φ = 1), ters varyans ağırlıklı",-0.19395423572299,0.162606315467682,0.313,-0.532960961672431,0.217142423153921,10,49,9999,,-0.567196027148366,0.179287555702387,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+J1: kalibrasyonsuz öz bildirim,-0.181008970293473,0.180265400083451,0.4431,-0.592046182355857,0.261848924765514,10,49,9999,,-0.614867287030887,0.25284934644394,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+J2: serbest φ kalibrasyonu,-0.133117626942008,0.111602444578605,0.313,-0.365789889613543,0.149032071429128,10,49,9999,,-0.389286621472714,0.123051367588698,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+J3: ölçüm hatası düzeltmeli (Deaton),-0.849466442480901,,,,,10,49,,0.771675223383118,,,
+J4: 2008 dalgası dışlanmış,-0.0943145518297147,0.194982457504285,0.7373,-0.573387336526207,0.396496869434209,10,42,9999,,-0.518152663956199,0.329523560296769,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+J5: TNSA 2008 (anneler) çapası eklenmiş,-0.213707385340459,0.157238862831757,0.2513,-0.541342133313141,0.196744924850101,10,49,9999,,-0.58878050489915,0.161365734218232,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+J6: WPP doğum sayısıyla ağırlıklı,-0.021296393794779,0.142926196141027,0.8869,-0.306150487946285,0.327518023673301,10,49,9999,,-0.353380916298166,0.310788128708608,"test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+Ana: fwildclusterboot::boottest() karşılaştırması,-0.19395423572266,0.162606315490579,0.313531353135314,-0.54149928245557,0.209481271307802,10,49,9999,,,,"fwildclusterboot 0.14.3 boottest (Webb, impose_null, test tersine çevirme; sabit etkiler kukla değişkenle, çünkü boottest ağırlıklı sabit etki kestirimini desteklemiyor)"

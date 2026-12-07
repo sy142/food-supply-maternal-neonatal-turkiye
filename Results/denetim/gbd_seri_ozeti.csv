@@ -1,0 +1,153 @@
+﻿kaynak_dosya,measure_name,sex_name,age_name,cause_name,metric_name,n_yil,n_satir,ilk,son,sinir_ihlal,na_val
+gbd_htn_pi.csv,Prevalence,Female,All ages,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Prevalence,Female,All ages,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Prevalence,Female,15-49 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Prevalence,Female,15-49 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Prevalence,Female,Age-standardized,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Incidence,Female,All ages,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Incidence,Female,All ages,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Incidence,Female,15-49 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Incidence,Female,15-49 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_pi.csv,Incidence,Female,Age-standardized,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Prevalence,Female,All ages,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Prevalence,Female,All ages,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Prevalence,Female,15-49 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Prevalence,Female,15-49 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Prevalence,Female,Age-standardized,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Incidence,Female,All ages,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Incidence,Female,All ages,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Incidence,Female,15-49 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Incidence,Female,15-49 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_pi.csv,Incidence,Female,Age-standardized,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Prevalence,Female,All ages,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Prevalence,Female,All ages,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Prevalence,Female,15-49 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Prevalence,Female,15-49 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Prevalence,Female,Age-standardized,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Incidence,Female,All ages,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Incidence,Female,All ages,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Incidence,Female,15-49 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Incidence,Female,15-49 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_pi.csv,Incidence,Female,Age-standardized,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,Deaths,Both,All ages,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,Deaths,Both,All ages,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,Deaths,Both,Age-standardized,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_dd.csv,DALYs (Disability-Adjusted Life Years),Both,Age-standardized,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,Deaths,Both,All ages,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,Deaths,Both,All ages,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,Deaths,Both,Age-standardized,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_preterm_dd.csv,DALYs (Disability-Adjusted Life Years),Both,Age-standardized,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,Deaths,Both,All ages,Neonatal encephalopathy due to birth asphyxia and trauma,Number,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,Deaths,Both,All ages,Neonatal encephalopathy due to birth asphyxia and trauma,Rate,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,Deaths,Both,Age-standardized,Neonatal encephalopathy due to birth asphyxia and trauma,Rate,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal encephalopathy due to birth asphyxia and trauma,Number,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,DALYs (Disability-Adjusted Life Years),Both,All ages,Neonatal encephalopathy due to birth asphyxia and trauma,Rate,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal encephalopathy due to birth asphyxia and trauma,Number,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,DALYs (Disability-Adjusted Life Years),Both,15-49 years,Neonatal encephalopathy due to birth asphyxia and trauma,Rate,34,34,1990,2023,0,0
+gbd_enceph-dd.csv,DALYs (Disability-Adjusted Life Years),Both,Age-standardized,Neonatal encephalopathy due to birth asphyxia and trauma,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Prevalence,Female,All ages,Genital prolapse,Number,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Prevalence,Female,All ages,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Prevalence,Female,15-49 years,Genital prolapse,Number,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Prevalence,Female,15-49 years,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Prevalence,Female,Age-standardized,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Incidence,Female,All ages,Genital prolapse,Number,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Incidence,Female,All ages,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Incidence,Female,15-49 years,Genital prolapse,Number,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Incidence,Female,15-49 years,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_prolapse_pi.csv,Incidence,Female,Age-standardized,Genital prolapse,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,Deaths,Female,All ages,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_dd.csv,Deaths,Female,All ages,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,Deaths,Female,15-49 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_dd.csv,Deaths,Female,15-49 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,Deaths,Female,Age-standardized,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_dd.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_htn_dd.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_htn_dd.csv,DALYs (Disability-Adjusted Life Years),Female,Age-standardized,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,Deaths,Female,All ages,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_dd.csv,Deaths,Female,All ages,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,Deaths,Female,15-49 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_dd.csv,Deaths,Female,15-49 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,Deaths,Female,Age-standardized,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_dd.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_hem_dd.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_hem_dd.csv,DALYs (Disability-Adjusted Life Years),Female,Age-standardized,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal hemorrhage,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal hemorrhage,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,15-19 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,20-24 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,25-29 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,30-34 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,35-39 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,40-44 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal hypertensive disorders,Number,34,34,1990,2023,0,0
+gbd_yas_pi_tr.csv,Incidence,Female,45-49 years,Maternal hypertensive disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,Deaths,Female,All ages,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,Deaths,Female,All ages,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,Deaths,Female,15-49 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,Deaths,Female,15-49 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,Deaths,Female,Age-standardized,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,DALYs (Disability-Adjusted Life Years),Female,All ages,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal disorders,Number,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,DALYs (Disability-Adjusted Life Years),Female,15-49 years,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_matdis_dd_tr.csv,DALYs (Disability-Adjusted Life Years),Female,Age-standardized,Maternal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,0-6 days,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,0-6 days,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,7-27 days,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,7-27 days,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,<28 days,Neonatal disorders,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,<28 days,Neonatal disorders,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,0-6 days,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,0-6 days,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,7-27 days,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,7-27 days,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,<28 days,Neonatal preterm birth,Number,34,34,1990,2023,0,0
+gbd_neonatal_yas_tr.csv,Deaths,Both,<28 days,Neonatal preterm birth,Rate,34,34,1990,2023,0,0
+gbd_sev_tr.csv,Summary exposure value,Female,15-49 years,Iron deficiency,Rate,34,34,1990,2023,0,0
+gbd_sev_tr.csv,Summary exposure value,Female,Age-standardized,Iron deficiency,Rate,34,34,1990,2023,0,0
+gbd_sev_tr.csv,Summary exposure value,Female,15-49 years,High body-mass index,Rate,34,34,1990,2023,0,0
+gbd_sev_tr.csv,Summary exposure value,Female,Age-standardized,High body-mass index,Rate,34,34,1990,2023,0,0

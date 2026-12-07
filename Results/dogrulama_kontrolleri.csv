@@ -1,0 +1,161 @@
+﻿buyukluk,beklenen,bulunan,fark,gecti,grup
+gbd_htn_pi.csv md5,4fe793b5a36a94c001577075be7be27d,4fe793b5a36a94c001577075be7be27d,,TRUE,GBD
+gbd_hem_pi.csv md5,39eeb7e97559a9cb6b9b8d9e8a3c288a,39eeb7e97559a9cb6b9b8d9e8a3c288a,,TRUE,GBD
+gbd_matdis_pi.csv md5,9e489827c98ecd052d8b0815b13a8eed,9e489827c98ecd052d8b0815b13a8eed,,TRUE,GBD
+gbd_neonatal_dd.csv md5,ba01d8601b8781e02ff63780208577f6,ba01d8601b8781e02ff63780208577f6,,TRUE,GBD
+gbd_preterm_dd.csv md5,1e5432aa9ca90a7aa50c3a6ba50a0309,1e5432aa9ca90a7aa50c3a6ba50a0309,,TRUE,GBD
+gbd_enceph-dd.csv md5,3ad0c464b28107e717fe44f6cdb6f03a,3ad0c464b28107e717fe44f6cdb6f03a,,TRUE,GBD
+gbd_prolapse_pi.csv md5,65cf82ef695de8d07eb51cb490977241,65cf82ef695de8d07eb51cb490977241,,TRUE,GBD
+gbd_htn_dd.csv md5,4c23be79c7768c7f336ca3ae5363febc,4c23be79c7768c7f336ca3ae5363febc,,TRUE,GBD
+gbd_hem_dd.csv md5,437b82786a8e261e8a924e918a0219bf,437b82786a8e261e8a924e918a0219bf,,TRUE,GBD
+gbd_yas_pi_tr.csv md5,807e53bc26b83747489d6402ddc90a51,807e53bc26b83747489d6402ddc90a51,,TRUE,GBD
+gbd_yas_pi_tr.csv satır,1428,1428,0,TRUE,GBD
+gbd_matdis_dd_tr.csv md5,0776441695ce5f583140e26dceec5482,0776441695ce5f583140e26dceec5482,,TRUE,GBD
+gbd_matdis_dd_tr.csv satır,340,340,0,TRUE,GBD
+gbd_neonatal_yas_tr.csv md5,fd8c3894a83fe7b2320604e145f0b152,fd8c3894a83fe7b2320604e145f0b152,,TRUE,GBD
+gbd_neonatal_yas_tr.csv satır,408,408,0,TRUE,GBD
+gbd_sev_tr.csv md5,691727261cd412466c9eeda7286da14c,691727261cd412466c9eeda7286da14c,,TRUE,GBD
+gbd_sev_tr.csv satır,136,136,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, All ages, Number, Female | 1990",259263.56,259263.56,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, All ages, Number, Female | 2008",308415.93,308415.93,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, All ages, Number, Female | 2023",169080.18,169080.18,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, Age-standardized, Rate, Female | 1990",847.99,847.99,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, Age-standardized, Rate, Female | 2008",756.57,756.57,0,TRUE,GBD
+"gbd_htn_pi.csv | Incidence, Age-standardized, Rate, Female | 2023",389.32,389.32,0,TRUE,GBD
+"gbd_hem_pi.csv | Incidence, All ages, Number, Female | 1990",60955.17,60955.17,0,TRUE,GBD
+"gbd_hem_pi.csv | Incidence, All ages, Number, Female | 2008",41233.12,41233.12,0,TRUE,GBD
+"gbd_hem_pi.csv | Incidence, All ages, Number, Female | 2023",25314.01,25314.01,0,TRUE,GBD
+"gbd_matdis_pi.csv | Incidence, All ages, Number, Female | 1990",741634.41,741634.41,0,TRUE,GBD
+"gbd_matdis_pi.csv | Incidence, All ages, Number, Female | 2008",741464.78,741464.78,0,TRUE,GBD
+"gbd_matdis_pi.csv | Incidence, All ages, Number, Female | 2023",586809.64,586809.64,0,TRUE,GBD
+"gbd_neonatal_dd.csv | Deaths, All ages, Number, Both | 1990",40475.3,40475.3,0,TRUE,GBD
+"gbd_neonatal_dd.csv | Deaths, All ages, Number, Both | 2008",13491.41,13491.41,0,TRUE,GBD
+"gbd_neonatal_dd.csv | Deaths, All ages, Number, Both | 2023",4795.07,4795.07,0,TRUE,GBD
+"gbd_preterm_dd.csv | Deaths, All ages, Number, Both | 1990",28591.48,28591.48,0,TRUE,GBD
+"gbd_preterm_dd.csv | Deaths, All ages, Number, Both | 2008",8238,8238,0,TRUE,GBD
+"gbd_preterm_dd.csv | Deaths, All ages, Number, Both | 2023",2755.38,2755.38,0,TRUE,GBD
+"gbd_enceph-dd.csv | Deaths, All ages, Number, Both | 1990",4170.28,4170.28,0,TRUE,GBD
+"gbd_enceph-dd.csv | Deaths, All ages, Number, Both | 2008",1866.85,1866.85,0,TRUE,GBD
+"gbd_enceph-dd.csv | Deaths, All ages, Number, Both | 2023",566.05,566.05,0,TRUE,GBD
+"gbd_prolapse_pi.csv | Prevalence, Age-standardized, Rate, Female | 1990",3761.48,3761.48,0,TRUE,GBD
+"gbd_prolapse_pi.csv | Prevalence, Age-standardized, Rate, Female | 2008",3119.31,3119.31,0,TRUE,GBD
+"gbd_prolapse_pi.csv | Prevalence, Age-standardized, Rate, Female | 2023",2891.84,2891.84,0,TRUE,GBD
+"gbd_htn_dd.csv | Deaths, All ages, Number, Female | 1990",518.8,518.8,0,TRUE,GBD
+"gbd_htn_dd.csv | Deaths, All ages, Number, Female | 2008",86.63,86.63,0,TRUE,GBD
+"gbd_htn_dd.csv | Deaths, All ages, Number, Female | 2023",37.06,37.06,0,TRUE,GBD
+"gbd_hem_dd.csv | Deaths, All ages, Number, Female | 1990",582.51,582.51,0,TRUE,GBD
+"gbd_hem_dd.csv | Deaths, All ages, Number, Female | 2008",68.19,68.19,0,TRUE,GBD
+"gbd_hem_dd.csv | Deaths, All ages, Number, Female | 2023",35.38,35.38,0,TRUE,GBD
+"gbd_yas_pi_tr: HTN incidence, 7 age groups, Number | 1990",258796.33,258796.33,0,TRUE,GBD
+"gbd_yas_pi_tr: HTN incidence, 7 age groups, Number | 2008",308150.94,308150.94,0,TRUE,GBD
+"gbd_yas_pi_tr: HTN incidence, 7 age groups, Number | 2023",168937.37,168937.37,0,TRUE,GBD
+"gbd_yas_pi_tr: hemorrhage incidence, 7 age groups, Number | 1990",60834.74,60834.74,0,TRUE,GBD
+"gbd_yas_pi_tr: hemorrhage incidence, 7 age groups, Number | 2008",41174.76,41174.76,0,TRUE,GBD
+"gbd_yas_pi_tr: hemorrhage incidence, 7 age groups, Number | 2023",25285.36,25285.36,0,TRUE,GBD
+"gbd_yas_pi_tr: maternal disorders incidence, 7 age groups, Number | 1990",739585.22,739585.22,0,TRUE,GBD
+"gbd_yas_pi_tr: maternal disorders incidence, 7 age groups, Number | 2008",740262.43,740262.43,0,TRUE,GBD
+"gbd_yas_pi_tr: maternal disorders incidence, 7 age groups, Number | 2023",586093.83,586093.83,0,TRUE,GBD
+gbd_yas_pi_tr: HTN 25-29 Rate | 1990,2977.71,2977.71,0,TRUE,GBD
+gbd_yas_pi_tr: HTN 25-29 Rate | 2008,3447.3,3447.3,0,TRUE,GBD
+gbd_yas_pi_tr: HTN 25-29 Rate | 2023,1788.07,1788.07,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders deaths, All ages, Number | 1990",1719.67,1719.67,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders deaths, All ages, Number | 2008",295.16,295.16,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders deaths, All ages, Number | 2023",284.24,284.24,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders DALYs, Age-standardized, Rate | 1990",373.655,373.655,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders DALYs, Age-standardized, Rate | 2008",60.519,60.519,0,TRUE,GBD
+"gbd_matdis_dd_tr: maternal disorders DALYs, Age-standardized, Rate | 2023",50.5,50.5,0,TRUE,GBD
+"gbd_neonatal_yas_tr: neonatal disorders deaths <28 days, Number | 1990",34523.89,34523.89,0,TRUE,GBD
+"gbd_neonatal_yas_tr: neonatal disorders deaths <28 days, Number | 2008",11190.72,11190.72,0,TRUE,GBD
+"gbd_neonatal_yas_tr: neonatal disorders deaths <28 days, Number | 2023",3900.38,3900.38,0,TRUE,GBD
+"gbd_neonatal_yas_tr: preterm deaths <28 days, Number | 1990",24524.55,24524.55,0,TRUE,GBD
+"gbd_neonatal_yas_tr: preterm deaths <28 days, Number | 2008",7001.21,7001.21,0,TRUE,GBD
+"gbd_neonatal_yas_tr: preterm deaths <28 days, Number | 2023",2316.61,2316.61,0,TRUE,GBD
+"gbd_sev_tr: High BMI SEV, female 15-49 | 1990",23.342,23.342,0,TRUE,GBD
+"gbd_sev_tr: High BMI SEV, female 15-49 | 2008",30.163,30.163,0,TRUE,GBD
+"gbd_sev_tr: High BMI SEV, female 15-49 | 2023",42.702,42.702,0,TRUE,GBD
+"gbd_sev_tr: Iron deficiency SEV, female 15-49 | 1990",8.322,8.322,0,TRUE,GBD
+"gbd_sev_tr: Iron deficiency SEV, female 15-49 | 2008",8.143,8.143,0,TRUE,GBD
+"gbd_sev_tr: Iron deficiency SEV, female 15-49 | 2023",7.946,7.946,0,TRUE,GBD
+GBD Türkiye serileri: 34 yıl tam olmayan seri sayısı,0,0,0,TRUE,GBD
+GBD Türkiye serileri: yinelenen satırlı seri sayısı,0,0,0,TRUE,GBD
+GBD Türkiye serileri: lower ≤ val ≤ upper ihlali (satır),0,0,0,TRUE,GBD
+GBD konum adı (location_id 155),Türkiye,Türkiye,,TRUE,GBD
+"GBD yaşa özgü, 15-49 toplamı = gbd_htn_pi 15-49 (1990, Number)",258796.33,258796.33,0,TRUE,GBD
+TSA 2008 md5,e7f629c8af5225c0ebb4d35158bb08fb,e7f629c8af5225c0ebb4d35158bb08fb,,TRUE,TSA
+TSA 2008 satır,20624,20624,0,TRUE,TSA
+TSA 2008 sütun,560,560,0,TRUE,TSA
+TSA 2008 kadın 15–49,5732,5732,0,TRUE,TSA
+TSA 2008 geçerli BKİ n,4715,4715,0,TRUE,TSA
+TSA 2008 geçerli BKİ %,82.3,82.3,0,TRUE,TSA
+TSA 2008 hane sayısı (kadın 15–49),4436,4436,0,TRUE,TSA
+"TSA 2008 ham obezite % (ağırlıklı, geçerli BKİ)",13.9,13.9,0,TRUE,TSA
+TSA 2008 FERTFAKTOR toplamı (milyon),69.5,69.5,0,TRUE,TSA
+TSA 2008 turkce = english md5,TRUE,TRUE,,TRUE,TSA
+TSA 2010 md5,77004ed97a9d3eed36cce0d87e079b8f,77004ed97a9d3eed36cce0d87e079b8f,,TRUE,TSA
+TSA 2010 satır,20200,20200,0,TRUE,TSA
+TSA 2010 sütun,805,805,0,TRUE,TSA
+TSA 2010 kadın 15–49,5598,5598,0,TRUE,TSA
+TSA 2010 geçerli BKİ n,4927,4927,0,TRUE,TSA
+TSA 2010 geçerli BKİ %,88,88,0,TRUE,TSA
+TSA 2010 hane sayısı (kadın 15–49),4360,4360,0,TRUE,TSA
+"TSA 2010 ham obezite % (ağırlıklı, geçerli BKİ)",15,15,0,TRUE,TSA
+TSA 2010 FERTFAKTOR toplamı (milyon),71.2,71.2,0,TRUE,TSA
+TSA 2010 turkce = english md5,TRUE,TRUE,,TRUE,TSA
+TSA 2012 md5,9524d430302b06cea37de48d6e9d6e7b,9524d430302b06cea37de48d6e9d6e7b,,TRUE,TSA
+TSA 2012 satır,37979,37979,0,TRUE,TSA
+TSA 2012 sütun,806,806,0,TRUE,TSA
+TSA 2012 kadın 15–49,10245,10245,0,TRUE,TSA
+TSA 2012 geçerli BKİ n,9423,9423,0,TRUE,TSA
+TSA 2012 geçerli BKİ %,92,92,0,TRUE,TSA
+TSA 2012 hane sayısı (kadın 15–49),8056,8056,0,TRUE,TSA
+"TSA 2012 ham obezite % (ağırlıklı, geçerli BKİ)",15.1,15.1,0,TRUE,TSA
+TSA 2012 FERTFAKTOR toplamı (milyon),73.5,73.5,0,TRUE,TSA
+TSA 2012 turkce = english md5,TRUE,TRUE,,TRUE,TSA
+TSA 2014 md5,a7d89f91c19b079c9953b03168e71d49,a7d89f91c19b079c9953b03168e71d49,,TRUE,TSA
+TSA 2014 satır,26075,26075,0,TRUE,TSA
+TSA 2014 sütun,476,476,0,TRUE,TSA
+TSA 2014 kadın 15–49,6826,6826,0,TRUE,TSA
+TSA 2014 geçerli BKİ n,6823,6823,0,TRUE,TSA
+TSA 2014 geçerli BKİ %,100,100,0,TRUE,TSA
+TSA 2014 hane sayısı (kadın 15–49),5435,5435,0,TRUE,TSA
+"TSA 2014 ham obezite % (ağırlıklı, geçerli BKİ)",17,17,0,TRUE,TSA
+TSA 2014 FERTFAKTOR toplamı (milyon),75.9,75.9,0,TRUE,TSA
+TSA 2014 turkce = english md5,TRUE,TRUE,,TRUE,TSA
+TSA 2016 md5,8e2c0d1617b0c56e32697636001dc678,8e2c0d1617b0c56e32697636001dc678,,TRUE,TSA
+TSA 2016 satır,23606,23606,0,TRUE,TSA
+TSA 2016 sütun,450,450,0,TRUE,TSA
+TSA 2016 kadın 15–49,6039,6039,0,TRUE,TSA
+TSA 2016 geçerli BKİ n,6038,6038,0,TRUE,TSA
+TSA 2016 geçerli BKİ %,100,100,0,TRUE,TSA
+TSA 2016 hane sayısı (kadın 15–49),4876,4876,0,TRUE,TSA
+"TSA 2016 ham obezite % (ağırlıklı, geçerli BKİ)",16.2,16.2,0,TRUE,TSA
+TSA 2016 FERTFAKTOR toplamı (milyon),77.3,77.3,0,TRUE,TSA
+TSA 2016 turkce = english md5,TRUE,TRUE,,TRUE,TSA
+TSA 2019 md5,fced2da945bb24d2b1cd4820bdc892d3,fced2da945bb24d2b1cd4820bdc892d3,,TRUE,TSA
+TSA 2019 satır,23199,23199,0,TRUE,TSA
+TSA 2019 sütun,295,295,0,TRUE,TSA
+TSA 2019 kadın 15–49,5836,5836,0,TRUE,TSA
+TSA 2019 geçerli BKİ n,5835,5835,0,TRUE,TSA
+TSA 2019 geçerli BKİ %,100,100,0,TRUE,TSA
+TSA 2019 hane sayısı (kadın 15–49),4794,4794,0,TRUE,TSA
+"TSA 2019 ham obezite % (ağırlıklı, geçerli BKİ)",17.1,17.1,0,TRUE,TSA
+TSA 2019 FERTFAKTOR toplamı (milyon),81.1,81.1,0,TRUE,TSA
+TSA 2022 md5,1b723096cb25628b80b51386cbe8a2cb,1b723096cb25628b80b51386cbe8a2cb,,TRUE,TSA
+TSA 2022 satır,29761,29761,0,TRUE,TSA
+TSA 2022 sütun,295,295,0,TRUE,TSA
+TSA 2022 kadın 15–49,7486,7486,0,TRUE,TSA
+TSA 2022 geçerli BKİ n,7481,7481,0,TRUE,TSA
+TSA 2022 geçerli BKİ %,99.9,99.9,0,TRUE,TSA
+TSA 2022 hane sayısı (kadın 15–49),5971,5971,0,TRUE,TSA
+"TSA 2022 ham obezite % (ağırlıklı, geçerli BKİ)",15.6,15.6,0,TRUE,TSA
+TSA 2022 FERTFAKTOR toplamı (milyon),83.7,83.7,0,TRUE,TSA
+TSA 2025 md5,391612c0926769ad0f7380be0baf409c,391612c0926769ad0f7380be0baf409c,,TRUE,TSA
+TSA 2025 satır,27551,27551,0,TRUE,TSA
+TSA 2025 sütun,285,285,0,TRUE,TSA
+TSA 2025 kadın 15–49,6917,6917,0,TRUE,TSA
+TSA 2025 geçerli BKİ n,6916,6916,0,TRUE,TSA
+TSA 2025 geçerli BKİ %,100,100,0,TRUE,TSA
+TSA 2025 hane sayısı (kadın 15–49),5468,5468,0,TRUE,TSA
+"TSA 2025 ham obezite % (ağırlıklı, geçerli BKİ)",17.2,17.2,0,TRUE,TSA
+TSA 2025 FERTFAKTOR toplamı (milyon),84.1,84.1,0,TRUE,TSA
+TSA 2019 turkce/english BKİ dağılımı aynı,TRUE,TRUE,,TRUE,TSA

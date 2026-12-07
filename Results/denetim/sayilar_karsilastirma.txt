@@ -1,0 +1,20 @@
+Ortak alan: 2672; yalnız eskide: 0; yalnız yenide: 808
+ardl                     ortak    160  aynı    160  en büyük sayısal fark 0  
+asama0                   ortak      2  aynı      2  en büyük sayısal fark 0  
+bootstrap_birim_test     ortak     35  aynı     35  en büyük sayısal fark 0  
+butunlesme               ortak     23  aynı     23  en büyük sayısal fark 0  
+chow_boyut_testi         ortak      3  aynı      3  en büyük sayısal fark 0  
+duzlestirme_benzetimi    ortak     16  aynı     16  en büyük sayısal fark 0  
+egilim                   ortak    102  aynı    102  en büyük sayısal fark 0  
+fbs2010_boyut_testi      ortak      9  aynı      9  en büyük sayısal fark 0  
+fbs2010_sinamasi         ortak     90  aynı     90  en büyük sayısal fark 0  
+h6                       ortak     54  aynı     44  en büyük sayısal fark 0.0669733  /h6/J4: 2008 dalgası dışlanmış/ga_ust: 0.329523560387866 → 0.396496869434209
+hdp_sicramalar           ortak     26  aynı     26  en büyük sayısal fark 0  
+hipotez                  ortak     45  aynı     45  en büyük sayısal fark 0  
+indirme                  ortak     48  aynı     48  en büyük sayısal fark 0  
+kalibrasyon              ortak      5  aynı      5  en büyük sayısal fark 0  
+kilit                    ortak      4  aynı      0  en büyük sayısal fark 0  /kilit/ana_md5: 44b3f5d15f7d15984b55dc18e565c542 → d73df8dd40016164e30d7338bec21c18
+seriler                  ortak    140  aynı    140  en büyük sayısal fark 0  
+supf_boyut_testi         ortak      3  aynı      3  en büyük sayısal fark 0  
+tsa                      ortak     42  aynı     42  en büyük sayısal fark 0  
+ty                       ortak   1865  aynı   1865  en büyük sayısal fark 0  

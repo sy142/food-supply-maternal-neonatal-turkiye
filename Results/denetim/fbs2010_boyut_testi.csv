@@ -1,0 +1,10 @@
+﻿surec,bicim,tekrar,ret,mc_se
+Random walk with drift,karar,2000,0.0555,0.00511955808639769
+Random walk with drift,gecikmeli,2000,0.136,0.00766498532288223
+Random walk with drift,statik,2000,0.424,0.0110504298558925
+Random walk with AR(0.5) differences,karar,2000,0.051,0.00491929873051028
+Random walk with AR(0.5) differences,gecikmeli,2000,0.293,0.0101772049208022
+Random walk with AR(0.5) differences,statik,2000,0.492,0.0111789087123923
+Trend-stationary AR(0.6),karar,2000,0.0515,0.00494205169944629
+Trend-stationary AR(0.6),gecikmeli,2000,0.0985,0.00666324808182916
+Trend-stationary AR(0.6),statik,2000,0.267,0.00989219389215557

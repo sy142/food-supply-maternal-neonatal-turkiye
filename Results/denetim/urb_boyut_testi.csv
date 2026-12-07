@@ -1,0 +1,2 @@
+﻿senaryo,tekrar,B,T,ret_asimptotik,ret_bootstrap,ret_urb,uygulanabilir,kararsiz_pay,mc_se_bootstrap,mc_se_urb,q1,q2,q3,olcut,urb_olcutte
+"boyut: spline ile düzleştirilmiş bağımsız yürüyüşler, M3 yapısı (p = 3, d_max = 2, DU2011; fark dereceleri 2 ve 1)",1000,499,34,0.436,0.16,0.0733549083063646,927,0.073,0.0115931013969516,0.0085631083069602,0,0.08,0.92,Bradley serbest ölçütü: 0.025–0.075,TRUE

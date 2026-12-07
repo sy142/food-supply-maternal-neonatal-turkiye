@@ -1,0 +1,24 @@
+﻿seri,karar_I,karar_gerekce,bp_kirilmalar
+lnDES,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2002;2015
+lgOBF,3,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (birim kök) | d=2: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön)",2004;2014
+SFE,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2003;2013
+lnHDP,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2002;2017
+lnASP,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2000
+lnNEO,0,d=0: ADF ve KPSS uyumlu (durağan),2005;2017
+lnFV,1,"d=0: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=TRUE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=1: ADF/KPSS çelişkili; ZA=TRUE, DF-GLS=TRUE, LS=TRUE; çoğunluk 3/4 -> durağan (kırılmalı sınamalar da reddediyor)",2013
+lnPTB,0,d=0: ADF ve KPSS uyumlu (durağan),2004;2017
+lnGDP,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2000;2007
+lgANE,2,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (birim kök) | d=2: ADF ve KPSS uyumlu (durağan),2007;2015
+lnMH,0,"d=0: ADF/KPSS çelişkili; ZA=TRUE, DF-GLS=TRUE, LS=TRUE; çoğunluk 3/4 -> durağan (kırılmalı sınamalar da reddediyor)",2000;2013
+lnPRO,3,"d=0: ADF/KPSS çelişkili; ZA=TRUE, DF-GLS=TRUE, LS=FALSE; çoğunluk 3/4 -> birim kök (ihtiyatlı yön) | d=1: ADF ve KPSS uyumlu (birim kök) | d=2: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön)",2001;2011
+lnNMR,2,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",1999;2012
+lnMDd,2,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",2002;2008
+lnMMR,0,d=0: ADF ve KPSS uyumlu (durağan),2016
+lgSFE,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2003;2013
+lnHDPr,2,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=TRUE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",2002;2017
+lnTFR,2,"d=0: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",2001;2017
+lnNEOr,0,d=0: ADF ve KPSS uyumlu (durağan),2011;2017
+lnPTBr,1,"d=0: ADF/KPSS çelişkili; ZA=TRUE, DF-GLS=FALSE, LS=TRUE; çoğunluk 2/4 -> birim kök (ihtiyatlı yön) | d=1: ADF ve KPSS uyumlu (durağan)",2011;2017
+lnCHE,2,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",2005;2017
+lnNEO28,0,d=0: ADF ve KPSS uyumlu (durağan),2004;2017
+lnPTB28,0,d=0: ADF ve KPSS uyumlu (durağan),2003;2017

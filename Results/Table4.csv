@@ -1,0 +1,17 @@
+﻿Model,Direction,Break terms,"(p, q)",Bounds F test (5% critical bounds) F,Bounds F test (5% critical bounds) I(0),Bounds F test (5% critical bounds) I(1),Bounds F test (5% critical bounds) Bootstrap p (F),Bounds t test t,Bounds t test Bootstrap p (t),Long-run βLR (95% CI),Adjustment ρ (SE),Diagnostics
+M1,DES → OBF,Not applicable (series above I(2)),"","","","","","","","","",""
+M2,SFE → OBF,Not applicable (series above I(2)),"","","","","","","","","",""
+M3,OBF → HDP,Not applicable (series above I(2)),"","","","","","","","","",""
+M4,DES → HDP,DU2013,"(2, 0)",6.69,5.40,6.30,0.054bc (6.80),−3.63,0.028,Not reporteda,−0.152 (0.042),Not met
+M5,SFE → HDP,"DU2010, DU2013","(2, 1)",5.01,5.40,6.35,0.175b (7.65),−2.89,0.167,Not reporteda,−0.204 (0.071),Not met
+M7,ASP → NEO,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M8,FV → NEO,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M9,ASP → PTB,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M10,FV → PTB,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M11,ASP → NEO | GDP,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M12,FV → NEO | GDP,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M13,ASP → PTB | GDP,Not applicable (dependent series I(0)),"","","","","","","","","",""
+M14,FV → PTB | GDP,Not applicable (dependent series I(0)),"","","","","","","","","",""
+"ARDL, autoregressive distributed lag model, in error-correction form with unrestricted constant and no trend (case III); lags chosen by the Schwarz criterion over the full grid of orders (maximum 2). Break terms, the S1 level shifts of the Toda–Yamamoto model (Table 3), entered as fixed regressors. Critical bounds are exact small-sample values simulated for the sample size and number of regressors, separately for each model (40,000 replications; Monte Carlo error of the bounds about ±0.05); the bootstrap p value comes from a bootstrap bounds test under the null of no level relationship (McNown, Sam and Goh), used for models with break dummies; bootstrap 95th percentile of F in parentheses (B = 5000; Monte Carlo standard error of the bootstrap p values ≤ 0.006). Bootstrap p (t), the same bootstrap for the t statistic of ρ; the level relationship is judged on the bootstrap F test and the t test is reported. βLR, long-run coefficient −θ/ρ with delta-method 95% confidence interval; in log–log models an elasticity. ρ, speed of adjustment. Diagnostics, residual tests of Table S7 (all p > 0.05: met). Inference for M4 and M5 may be optimistic. The third test of McNown, Sam and Goh (F test on the lagged level of X) is not applied."
+"ARDL is applied only when the dependent series is I(1) and regressors are I(0) or I(1) (Table 2). Diagnostics, case IV, maximum lag 3 and Gregory–Hansen tests in Table S7."
+"a The bounds test does not support a level relationship; the long-run coefficient is not reported (short-run model in differences in Table S8). b Model with break dummies: the level relationship is judged by the bootstrap bounds test, because tabulated and simulated critical bounds do not allow for the dummies. c Within two Monte Carlo standard errors of 0.05 (M4: Monte Carlo standard error 0.003)."

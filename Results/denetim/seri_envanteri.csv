@@ -1,0 +1,27 @@
+﻿kod,ilk_yil,son_yil,yil_sayisi,eksik_ic_yillar,birim,kaynak
+DES,1990,2023,34,"",kcal/capita/day,FAO FBS (2010–2023) + FBSH scaled (1990–2009)
+ASP,1990,2023,34,"",g/capita/day,FAO FBS/FBSH
+FV,1990,2023,34,"",g/capita/day,FAO FBS/FBSH
+SFE,1990,2023,34,"",% of DES,FAO FBS/FBSH
+OBF,1990,2023,34,"",%,NCD-RisC 2026 (modeled)
+ANE,2000,2023,24,"",%,WHO GHO / World Bank (modeled)
+HDP,1990,2023,34,"",per 1000 LB,GBD 2023 (modeled) / UN WPP 2024 births
+MH,1990,2023,34,"",per 1000 LB,GBD 2023 / UN WPP 2024
+NEO,1990,2023,34,"",per 1000 LB,GBD 2023 / UN WPP 2024
+PTB,1990,2023,34,"",per 1000 LB,GBD 2023 / UN WPP 2024
+PRO,1990,2023,34,"","per 100,000 women",GBD 2023
+GDP,1990,2023,34,"",int. $,World Bank WDI
+NMR,1990,2023,34,"",per 1000 LB,UN IGME via World Bank WDI (modeled)
+MMR,1990,2023,34,"","per 100,000 LB",MMEIG via World Bank WDI (modeled)
+MDd,1990,2023,34,"","per 100,000 LB",GBD 2023 / UN WPP 2024
+NEO28,1990,2023,34,"",per 1000 LB,GBD 2023 / UN WPP 2024
+PTB28,1990,2023,34,"",per 1000 LB,GBD 2023 / UN WPP 2024
+HDPr,1990,2023,34,"","per 100,000",GBD 2023
+NEOr,1990,2023,34,"","per 100,000",GBD 2023
+PTBr,1990,2023,34,"","per 100,000",GBD 2023
+TFR,1990,2023,34,"",births per woman,World Bank WDI
+OBF2049,1990,2023,34,"",%,NCD-RisC 2026 age-specific estimates (modeled)
+HDPt,1995,2023,29,"",per 1000 LB,GBD 2023 / TurkStat via Eurostat demo_gind
+NEOt,1995,2023,29,"",per 1000 LB,GBD 2023 / TurkStat via Eurostat demo_gind
+PTBt,1995,2023,29,"",per 1000 LB,GBD 2023 / TurkStat via Eurostat demo_gind
+CHE,2000,2023,24,"",int. $,World Bank WDI

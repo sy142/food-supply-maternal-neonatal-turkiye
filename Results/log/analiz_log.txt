@@ -1,0 +1,33 @@
+2026-12-07 12:36:03  analiz.R başladı; işçi = 14, B_ANA = 10000, B_DUY = 5000, LS_TEKRAR = 1000
+2026-12-07 12:36:10  BAŞLADI: Aşama 0: indirme ve doğrulama
+2026-12-07 12:39:30  BİTTİ: Aşama 0: indirme ve doğrulama (200.5 sn)
+2026-12-07 12:39:30  BAŞLADI: Aşama 1: seriler
+2026-12-07 12:39:33  BİTTİ: Aşama 1: seriler (2.6 sn)
+2026-12-07 12:39:33  BAŞLADI: Aşama 2: TSA ve köprü
+2026-12-07 12:41:10  BİTTİ: Aşama 2: TSA ve köprü (97.4 sn)
+2026-12-07 12:41:10  BAŞLADI: Aşama 3: eğilimler, birim kök, kırılma
+2026-12-07 12:45:15  BİTTİ: Aşama 3: eğilimler, birim kök, kırılma (244.7 sn)
+2026-12-07 12:45:15  BAŞLADI: Aşama 4a: model belirleme ve kilit (MWALD öncesi)
+2026-12-07 12:48:48  Belirleme kilitlendi: ana md5 = d73df8dd40016164e30d7338bec21c18
+2026-12-07 12:48:48  Belirleme kilitlendi: duyarlılık md5 = 094c34fd0785ce5ac300bf6d343ea050
+2026-12-07 12:48:48  Belirleme kilitlendi: birim kökü dayatılmış bootstrap (D1 2.1) md5 = 1d98e1fa543b85049daeaf3e2cf21e17
+2026-12-07 12:48:49  BİTTİ: Aşama 4a: model belirleme ve kilit (MWALD öncesi) (213.8 sn)
+2026-12-07 12:48:49  BAŞLADI: Aşama 4b: bootstrap birim testleri
+2026-12-07 13:00:13  BİTTİ: Aşama 4b: bootstrap birim testleri (684 sn)
+2026-12-07 13:00:13  BAŞLADI: Aşama 4c: Toda–Yamamoto sınamaları
+2026-12-07 13:00:14  Pilot bütçe: 4.9 dk (14 işçi)
+2026-12-07 13:03:28  BİTTİ: Aşama 4c: Toda–Yamamoto sınamaları (194.7 sn)
+2026-12-07 13:03:28  BAŞLADI: Aşama 5: ARDL
+2026-12-07 13:09:10  BİTTİ: Aşama 5: ARDL (342.7 sn)
+2026-12-07 13:09:11  BAŞLADI: Aşama 6: hipotez sınıflaması
+2026-12-07 13:09:11  BİTTİ: Aşama 6: hipotez sınıflaması (0.3 sn)
+2026-12-07 13:09:11  BAŞLADI: Çıktılar: tablolar, figür verileri, denklemler
+2026-12-07 13:10:34  BİTTİ: Çıktılar: tablolar, figür verileri, denklemler (82.8 sn)
+2026-12-07 13:10:34  BAŞLADI: Ortam kayıtları
+2026-12-07 13:10:42  BİTTİ: Ortam kayıtları (7.8 sn)
+2026-12-07 13:10:42  analiz.R bitti
+2026-12-07 13:18:31  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-07 13:29:51  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-07 14:07:47  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-07 14:14:39  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-07 14:31:15  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı

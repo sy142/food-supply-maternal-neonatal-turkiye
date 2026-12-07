@@ -1,0 +1,11 @@
+﻿senaryo,sonuc,ayrinti
+Kısıt matrisi yalnız X'in ilk p gecikmesini seçiyor,TRUE,"x_l1, x_l2"
+Fazladan d_max gecikmesi kısıtta değil,TRUE,"x_l3, y_l3"
+"MWALD, lm() ile kurulmuş Wald istatistiğine eşit",TRUE,0.9631746016 vs 0.9631746016
+boyut: bağımsız iki rastgele yürüyüş,"ret: asimptotik 0.090, bootstrap 0.067, wild 0.070","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0079, MC SE (wild) 0.0081"
+güç: x_{t−1} → y_t (gecikmeli bağımlılık),"ret: asimptotik 0.672, bootstrap 0.620, wild 0.576","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0153, MC SE (wild) 0.0156"
+"boyut: düzey kaymalı bağımsız yürüyüşler, DU2003 modelde","ret: asimptotik 0.110, bootstrap 0.086, wild 0.052","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0089, MC SE (wild) 0.0070"
+"boyut: spline ile düzleştirilmiş bağımsız yürüyüşler, d_max = 2","ret: asimptotik 0.459, bootstrap 0.151, wild 0.160","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0113, MC SE (wild) 0.0116"
+"boyut: sürüklenmesi 2003'te kırılan bağımsız yürüyüşler, DU2003 modelde","ret: asimptotik 0.100, bootstrap 0.079, wild 0.075","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0085, MC SE (wild) 0.0083"
+"güç: M3 yapısı (p = 3, d_max = 2, DU2011)","ret: asimptotik 0.627, bootstrap 0.459, wild 0.456","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0158, MC SE (wild) 0.0158"
+"güç: M7 yapısı (p = 2, d_max = 1, DU2010, DU2013, DP2013)","ret: asimptotik 0.674, bootstrap 0.554, wild 0.538","tekrar 1000, B 499, T 34, MC SE (bootstrap) 0.0157, MC SE (wild) 0.0158"

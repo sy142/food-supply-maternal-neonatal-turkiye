@@ -1,0 +1,23 @@
+﻿kod,tanim,birim,kaynak,donusum,rol
+DES,Dietary energy supply,kcal/capita/day,FAO FBS (2010–2023) + FBSH scaled (1990–2009),ln,exposure
+SFE,"Share of energy from sugar and fats (sugar & sweeteners, vegetable oils, animal fats)",% of DES,FAO FBS/FBSH,level (logit in sensitivity),exposure
+ASP,Animal protein supply,g/capita/day,FAO FBS/FBSH,ln,exposure
+FV,Fruit and vegetable supply,g/capita/day,FAO FBS/FBSH,ln,exposure
+OBF,"Obesity prevalence, women aged 20 years or older, age-standardized (BMI ≥ 30 kg/m²)",%,NCD-RisC 2026 (modeled),logit,bridge
+OBF2049,"Obesity prevalence, women aged 20–49 years, age-standardized to the WHO standard population (BMI ≥ 30 kg/m²)",%,NCD-RisC 2026 age-specific estimates (modeled),logit,bridge (sensitivity N)
+ANE,"Anemia prevalence, women 15–49 years",%,WHO GHO / World Bank (modeled),logit,bridge
+HDP,"Maternal hypertensive disorders, modeled incident events per 1000 live births",per 1000 LB,GBD 2023 (modeled) / UN WPP 2024 births,ln,outcome
+MH,"Maternal hemorrhage, modeled incident events per 1000 live births",per 1000 LB,GBD 2023 / UN WPP 2024,ln,outcome
+NEO,Deaths due to neonatal disorders (all ages) per 1000 live births,per 1000 LB,GBD 2023 / UN WPP 2024,ln,outcome
+PTB,Deaths due to neonatal preterm birth (all ages) per 1000 live births,per 1000 LB,GBD 2023 / UN WPP 2024,ln,outcome
+HDPt/NEOt/PTBt,"HDP, NEO and PTB per 1000 TurkStat registered live births",per 1000 LB,GBD 2023 / TurkStat via Eurostat demo_gind,ln,outcome (sensitivity L1)
+PRO,"Genital prolapse prevalence, age-standardized","per 100,000 women",GBD 2023,ln,negative control
+GDP,"GDP per capita, PPP (constant 2021 international $)",int. $,World Bank WDI,ln,conditioning
+TFR,Total fertility rate,births per woman,World Bank WDI,ln,conditioning (sensitivity)
+NMR,Neonatal mortality rate,per 1000 LB,UN IGME via World Bank WDI (modeled),ln,external outcome
+MMR,Maternal mortality ratio,"per 100,000 LB",MMEIG via World Bank WDI (modeled),ln,external outcome
+MDd,"Maternal disorders deaths per 100,000 live births","per 100,000 LB",GBD 2023 / UN WPP 2024,ln,outcome (sensitivity A)
+NEO28,Deaths due to neonatal disorders at <28 days per 1000 live births,per 1000 LB,GBD 2023 / UN WPP 2024,ln,outcome (sensitivity K)
+PTB28,Deaths due to preterm birth at <28 days per 1000 live births,per 1000 LB,GBD 2023 / UN WPP 2024,ln,outcome (sensitivity K)
+HDPr/NEOr/PTBr,"Age-standardized GBD rates (HDPr per 100,000 women; NEOr and PTBr per 100,000 population)","per 100,000",GBD 2023,ln,outcome (sensitivity G)
+CHE,"Current health expenditure per capita, PPP (current international $)",int. $,World Bank WDI,ln,conditioning (sensitivity F2)

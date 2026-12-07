@@ -1,0 +1,7 @@
+non-ASCII: ²(U+00B2 SUPERSCRIPT TWO) ·(U+00B7 MIDDLE DOT) ç(U+00E7 LATIN SMALL LETTER C WITH CEDILLA) ö(U+00F6 LATIN SMALL LETTER O WITH DIAERESIS) ü(U+00FC LATIN SMALL LETTER U WITH DIAERESIS) ğ(U+011F LATIN SMALL LETTER G WITH BREVE) İ(U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE) ı(U+0131 LATIN SMALL LETTER DOTLESS I) ş(U+015F LATIN SMALL LETTER S WITH CEDILLA) β(U+03B2 GREEK SMALL LETTER BETA) χ(U+03C7 GREEK SMALL LETTER CHI) –(U+2013 EN DASH) →(U+2192 RIGHTWARDS ARROW) −(U+2212 MINUS SIGN) ✓(U+2713 CHECK MARK) ✗(U+2717 BALLOT X)
+IznikSansStatic-Regular.ttf | missing: none | tabular digits: True | U+2212: True | U+2013: True | beta: True
+IznikSansStatic-Medium.ttf | missing: none | tabular digits: True | U+2212: True | U+2013: True | beta: True
+IznikSansStatic-SemiBold.ttf | missing: none | tabular digits: True | U+2212: True | U+2013: True | beta: True
+IznikSansStatic-Bold.ttf | missing: none | tabular digits: True | U+2212: True | U+2013: True | beta: True
+IznikSansStatic-Italic.ttf | missing: none | tabular digits: True | U+2212: True | U+2013: True | beta: True
+glif denetimi: 0 eksik

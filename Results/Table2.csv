@@ -1,0 +1,16 @@
+﻿Series,T,ADF Level,ADF Δ,PP Level,PP Δ,KPSS Level,KPSS Δ,DF-GLS Level,DF-GLS Δ,Zivot–Andrews (C) Statistic,Zivot–Andrews (C) Break,Lee–Strazicich Statistic,Lee–Strazicich Breaks,Order of integration
+ln DES,34,−0.19,−4.85,−0.76,−8.45,0.24,0.06,−0.55,−4.47,−1.99,2002,−3.99,2005,I(1)
+SFE,34,−1.63,−5.73,−1.46,−7.31,0.16,0.12,−1.41,−5.93,−3.78,2015,−3.70,2012,I(1)
+ln ASP,34,−1.41,−5.15,−1.26,−6.30,0.22,0.06,−1.23,−5.33,−5.18,2000,−4.19,2000,I(1)
+ln FV,34,−0.89,−7.37,−3.77,−9.48,0.12,0.15,−1.42,−6.49,−2.49,2013,−7.31,"1999, 2016",I(1)
+logit OBF,34,−0.60,−3.13,3.84,−2.46,0.25,0.20,−2.06,−2.28,−2.46,2005,−5.48,2016,I(>2)a
+logit ANE,24,0.11,−0.92,2.46,−1.03,0.21,0.19,−1.53,−1.40,−3.04,2016,−5.45,2014,I(2)
+ln HDP,34,−0.08,−4.47,−1.40,−2.41,0.17,0.08,−0.68,−4.47,−2.66,2009,−5.02,2006,I(1)
+ln MH,34,−3.17,−3.44,−1.77,−2.84,0.12,0.09,−3.20,−3.53,−6.16,2011,−5.69,2010,I(0)
+ln NEO,34,−4.33,−4.13,−2.21,−2.66,0.08,0.05,−4.38,−4.14,−7.50,2012,−9.84,"2007, 2016",I(0)
+ln PTB,34,−4.61,−4.12,−2.20,−2.54,0.08,0.05,−4.66,−4.17,−7.93,2012,−10.26,"2007, 2016",I(0)
+ln PRO,34,−4.90,−2.22,−0.80,−1.55,0.15,0.16,−3.32,−2.55,−5.13,2004,−4.72,2006,I(>2)a
+ln GDP,34,−2.53,−5.84,−2.50,−5.90,0.18,0.05,−2.14,−4.25,−4.14,1998,−5.24,1999,I(1)
+"ADF, augmented Dickey–Fuller; PP, Phillips–Perron; KPSS, Kwiatkowski–Phillips–Schmidt–Shin; DF-GLS, Dickey–Fuller with GLS detrending. ADF, PP and DF-GLS with constant and trend (ADF lag by AIC, 0 to 3); KPSS against trend stationarity. Level, log or logit level; Δ, first difference. 5% critical values (T = 34): ADF −3.50 (level) and −3.50 (Δ); PP −3.55; KPSS 0.15; DF-GLS −3.19; Zivot–Andrews (break in intercept and trend) −5.08. Lee–Strazicich minimum LM statistic with one or two breaks (model C in levels); 5% critical values simulated for the sample size (−5.24, one break; −7.02, two breaks). Breaks are the last year of the old regime."
+"Order of integration follows a rule fixed before the analysis: the ADF and KPSS verdict when they agree; otherwise stationarity requires at least three of ADF, KPSS, Zivot–Andrews and DF-GLS and rejection by both Zivot–Andrews and Lee–Strazicich, and the higher order is retained when this fails. Full output for levels, first and second differences and the remaining series in Table S2."
+"a Above I(2) under the rule. These modeled series are smoothed in their source models; in simulation, the rule classified spline-smoothed I(1) random walks above I(2) in 32% of replications (unsmoothed: 0%; Table S11). They enter Toda–Yamamoto with dmax = 2 (specification S3) and are excluded from ARDL."
