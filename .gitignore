@@ -1,0 +1,7 @@
+R_Data ve Python Data/
+Girdi/indirilen/
+Girdi/gbd_ek/
+__pycache__/
+*.rds
+*.parquet
+.Rhistory

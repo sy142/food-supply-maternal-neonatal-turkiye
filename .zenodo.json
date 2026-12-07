@@ -1,0 +1,37 @@
+{
+  "title": "Food supply, obesity in women and maternal and neonatal burden in Türkiye, 1990–2023: bootstrap Toda–Yamamoto tests on modeled estimates (code and aggregated outputs)",
+  "upload_type": "software",
+  "description": "<p>Analysis code (R and Python) and aggregated outputs of a single-country ecological time-series study of Türkiye, 1990–2023. The study tests whether national food supply (FAO food balance sheets) and obesity in women (NCD Risk Factor Collaboration) preceded the burden of maternal hypertensive disorders, maternal hemorrhage and neonatal deaths per live birth (GBD 2023, UN WPP 2024), with bootstrap Toda–Yamamoto tests, ARDL bounds tests, a negative control outcome, size and power simulations and a synthetic-cohort bridge from eight waves of the Türkiye Health Survey (2008–2025). The repository contains no microdata.</p>",
+  "creators": [
+    {
+      "name": "Sayan, Sena",
+      "affiliation": "Department of Obstetrics and Gynecology, Prof. Dr. Cemil Taşcıoğlu City Hospital, Istanbul, Türkiye",
+      "orcid": "0000-0001-6758-1127"
+    },
+    {
+      "name": "Yılmaz, Salim",
+      "affiliation": "Acıbadem Mehmet Ali Aydınlar University, Istanbul, Türkiye",
+      "orcid": "0000-0003-2405-5084"
+    },
+    {
+      "name": "Günal, Ahmet Murat",
+      "affiliation": "Haliç University, Istanbul, Türkiye",
+      "orcid": "0000-0001-9109-1080"
+    }
+  ],
+  "keywords": [
+    "hypertensive disorders of pregnancy",
+    "neonatal mortality",
+    "preterm birth",
+    "maternal obesity",
+    "food balance sheets",
+    "Global Burden of Disease",
+    "Toda–Yamamoto",
+    "bootstrap",
+    "negative control",
+    "Türkiye"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite them as below."
+title: "Food supply, obesity in women and maternal and neonatal burden in Türkiye, 1990–2023: bootstrap Toda–Yamamoto tests on modeled estimates (code and aggregated outputs)"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Sayan
+    given-names: Sena
+    affiliation: "Department of Obstetrics and Gynecology, Prof. Dr. Cemil Taşcıoğlu City Hospital, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0001-6758-1127"
+  - family-names: Yılmaz
+    given-names: Salim
+    affiliation: "Acıbadem Mehmet Ali Aydınlar University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0003-2405-5084"
+  - family-names: Günal
+    given-names: Ahmet Murat
+    affiliation: "Haliç University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0001-9109-1080"
+keywords:
+  - hypertensive disorders of pregnancy
+  - neonatal mortality
+  - maternal obesity
+  - food balance sheets
+  - Global Burden of Disease
+  - Toda–Yamamoto
+  - bootstrap
+  - Türkiye
