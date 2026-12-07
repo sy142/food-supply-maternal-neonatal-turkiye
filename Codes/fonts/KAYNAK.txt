@@ -1,0 +1,42 @@
+Iznik Sans Static
+=================
+
+Bu klasördeki beş TTF dosyası, Source Sans 3 değişken yazı tipinin (Adobe, tasarım: Paul D. Hunt)
+sabit ağırlıklı örnekleridir. Figürlerde kullanılan tek yazı tipi ailesidir.
+
+Kaynak dosyalar (kaynak/ klasöründe değiştirilmeden duruyor)
+  SourceSans3[wght].ttf
+  SourceSans3-Italic[wght].ttf
+  METADATA_SourceSans3.pb (indirildiği ad: METADATA.pb)
+
+İndirme adresi
+  https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/SourceSans3[wght].ttf
+  https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/SourceSans3-Italic[wght].ttf
+  https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt
+  https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/METADATA.pb
+
+Sürüm bilgisi
+  google/fonts, ofl/sourcesans3 klasörünün son işlemi: 914ec116571b1162d886aa402e715552221f0b77 (24.04.2026)
+  Üst kaynak: https://github.com/adobe-fonts/source-sans, işlem 272b22b02e097e8eff1372111f88b5ab6063499f
+  İndirme tarihi: 06.12.2026
+
+Lisans
+  SIL Open Font License 1.1 (tam metin: OFL_SourceSans3.txt)
+  Telif: Adobe, Reserved Font Name 'Source'
+
+Üretim (font_hazirla.py, fontTools.varLib.instancer)
+  IznikSansStatic-Regular.ttf    SourceSans3[wght].ttf, wght = 450
+  IznikSansStatic-Medium.ttf     SourceSans3[wght].ttf, wght = 500
+  IznikSansStatic-SemiBold.ttf   SourceSans3[wght].ttf, wght = 600
+  IznikSansStatic-Bold.ttf       SourceSans3[wght].ttf, wght = 700
+  IznikSansStatic-Italic.ttf     SourceSans3-Italic[wght].ttf, wght = 450
+
+Ad değişikliğinin nedeni
+  OFL 1.1, değiştirilmiş sürümün ayrılmış adı ('Source') taşımasına izin vermez. Sabit örnekler
+  değiştirilmiş sürüm sayıldığından aile adı "Iznik Sans Static" yapıldı; harf biçimleri, ölçüler ve
+  OpenType özellikleri kaynakla aynıdır. Gövde ağırlığı 450 seçildi: 7 pt yazı 300 dpi çıktıda
+  400 ağırlığa göre daha dolu görünüyor.
+
+Glif kapsamı
+  glif_denetimi.py beş dosyanın hepsinde figürlerde geçen ASCII dışı karakterleri (en çizgisi U+2013,
+  eksi U+2212, β, ≥, →, ·, Türkçe harfler) ve eş genişlikli rakamları denetler; sonuç 0 eksik.

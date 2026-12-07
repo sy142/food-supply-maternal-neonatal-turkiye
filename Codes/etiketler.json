@@ -1,0 +1,409 @@
+{
+  "seri": {
+    "DES": "Dietary energy supply (kcal/capita/day)",
+    "ASP": "Animal protein supply (g/capita/day)",
+    "FV": "Fruit and vegetable supply (g/capita/day)",
+    "SFE": "Energy share of sugars, vegetable oils and animal fats (%)",
+    "PUL": "Pulse supply (g/capita/day)",
+    "CER": "Energy share of cereals (%)",
+    "OBF": "Obesity in women aged 20 years or older, age-standardized (%)",
+    "ANE": "Anemia in women 15–49 years (%)",
+    "HDP": "Maternal hypertensive disorders, modeled incident events per 1000 live births",
+    "MH": "Maternal hemorrhage, modeled incident events per 1000 live births",
+    "NEO": "Deaths due to neonatal disorders (all ages) per 1000 live births",
+    "PTB": "Deaths due to neonatal preterm birth (all ages) per 1000 live births",
+    "ENC": "Deaths due to neonatal encephalopathy per 1000 live births",
+    "MD": "Maternal disorders, modeled incident events per 1000 live births",
+    "MDd": "Maternal disorders deaths per 100,000 live births",
+    "NEO28": "Deaths due to neonatal disorders at <28 days per 1000 live births",
+    "PTB28": "Deaths due to neonatal preterm birth at age <28 days per 1000 live births",
+    "PRO": "Genital prolapse prevalence, age-standardized (per 100,000 women)",
+    "GDP": "GDP per capita, PPP (constant 2021 international $)",
+    "TFR": "Total fertility rate (births per woman)",
+    "NMR": "Neonatal mortality rate, all causes (UN IGME, per 1000 live births)",
+    "MMR": "Maternal mortality ratio (MMEIG, per 100,000 live births)",
+    "HDPr": "Maternal hypertensive disorders, modeled incident events, age-standardized (per 100,000 women)",
+    "NEOr": "Deaths due to neonatal disorders (all ages), age-standardized (per 100,000)",
+    "PTBr": "Deaths due to neonatal preterm birth (all ages), age-standardized (per 100,000)",
+    "OBF2049": "Obesity in women aged 20–49 years, age-standardized (%)",
+    "HDPt": "Maternal hypertensive disorders, modeled incident events per 1000 registered live births (TurkStat)",
+    "MHt": "Maternal hemorrhage, modeled incident events per 1000 registered live births (TurkStat)",
+    "NEOt": "Deaths due to neonatal disorders (all ages) per 1000 registered live births (TurkStat)",
+    "PTBt": "Deaths due to neonatal preterm birth (all ages) per 1000 registered live births (TurkStat)"
+  },
+  "kod": {
+    "lnDES": "ln DES",
+    "SFE": "SFE",
+    "lgSFE": "logit SFE",
+    "lnASP": "ln ASP",
+    "lnFV": "ln FV",
+    "lgOBF": "logit OBF",
+    "lgANE": "logit ANE",
+    "lnHDP": "ln HDP",
+    "lnMH": "ln MH",
+    "lnNEO": "ln NEO",
+    "lnPTB": "ln PTB",
+    "lnPRO": "ln PRO",
+    "lnGDP": "ln GDP",
+    "lnTFR": "ln TFR",
+    "lnNMR": "ln NMR",
+    "lnMMR": "ln MMR",
+    "lnMDd": "ln MDd",
+    "lnNEO28": "ln NEO28",
+    "lnPTB28": "ln PTB28",
+    "lnHDPr": "ln HDPr",
+    "lnNEOr": "ln NEOr",
+    "lnPTBr": "ln PTBr",
+    "lgOBF2049": "logit OBF2049",
+    "lnHDPt": "ln HDPt",
+    "lnMHt": "ln MHt",
+    "lnNEOt": "ln NEOt",
+    "lnPTBt": "ln PTBt"
+  },
+  "kisa": {
+    "lnDES": "DES",
+    "SFE": "SFE",
+    "lgSFE": "SFE",
+    "lnASP": "ASP",
+    "lnFV": "FV",
+    "lgOBF": "OBF",
+    "lgANE": "ANE",
+    "lnHDP": "HDP",
+    "lnMH": "MH",
+    "lnNEO": "NEO",
+    "lnPTB": "PTB",
+    "lnPRO": "PRO",
+    "lnGDP": "GDP",
+    "lnTFR": "TFR",
+    "lnNMR": "NMR",
+    "lnMMR": "MMR",
+    "lnMDd": "MDd",
+    "lnNEO28": "NEO28",
+    "lnPTB28": "PTB28",
+    "lnHDPr": "HDPr",
+    "lnNEOr": "NEOr",
+    "lnPTBr": "PTBr",
+    "lgOBF2049": "OBF2049",
+    "lnHDPt": "HDPt",
+    "lnMHt": "MHt",
+    "lnNEOt": "NEOt",
+    "lnPTBt": "PTBt"
+  },
+  "hipotez": {
+    "H1": "H1. Dietary energy supply and the sugar and fat energy share precede obesity in women",
+    "H2": "H2. Obesity in women precedes maternal hypertensive disorders",
+    "H3": "H3. Dietary energy supply and the sugar and fat energy share precede maternal hypertensive disorders",
+    "H4": "H4. Animal protein and fruit–vegetable supply precede deaths due to neonatal disorders (all ages) and deaths due to neonatal preterm birth (all ages)",
+    "H5": "H5. Animal protein supply, anemia and maternal–neonatal outcomes (exploratory)",
+    "NK": "Negative controls (genital prolapse)"
+  },
+  "rol": {
+    "exposure": "Exposure (food supply)",
+    "bridge": "Bridge (nutritional status of women)",
+    "outcome": "Outcome (maternal and neonatal)",
+    "conditioning": "Conditioning variables",
+    "duyarlilik": "Sensitivity and audit series",
+    "external outcome": "External outcome series",
+    "negative control": "Negative control",
+    "survey": "Survey bridge"
+  },
+  "dogasi": {
+    "muhasebe": "Accounting estimate",
+    "model": "Modeled estimate",
+    "anket": "Survey estimate",
+    "kayit": "Registration-based"
+  },
+  "belirleyici": {
+    "sabit": "c",
+    "trend": "t",
+    "f_sin": "sin",
+    "f_cos": "cos"
+  },
+  "senaryo": {
+    "A1": "A. External neonatal series (UN IGME NMR)",
+    "A2": "A. Maternal deaths: GBD MDd vs MMEIG MMR (2000–2023)",
+    "B1": "B. Unscaled FAO series + 2010 level shift",
+    "B2": "B. Old FBS methodology only (1990–2013)",
+    "B3": "B. Logit-transformed SFE",
+    "C2": "C. p_{max} = 2",
+    "C4": "C. p_{max} = 4",
+    "D": "D. Window 1990–2019",
+    "E": "E. Fourier Toda–Yamamoto (S2)",
+    "F": "F. Conditional on ln GDP",
+    "G1": "G. Age-standardized rates instead of rates per 1000 live births",
+    "G2": "G. Conditional on ln TFR",
+    "H": "H. GBD uncertainty (bounding analysis)",
+    "I": "I. Trailing three-year moving average of exposures",
+    "J": "J. Calibration rule (H6 panel)",
+    "K": "K. Deaths at <28 days (NEO28, PTB28)",
+    "L1": "L. TurkStat registered live births as denominator, 1995–2023",
+    "L2": "L. UN WPP live births as denominator, 1995–2023",
+    "N": "N. Obesity in women aged 20–49 years (M3b)"
+  },
+  "yas_grubu": [
+    "15–19",
+    "20–24",
+    "25–29",
+    "30–34",
+    "35–39",
+    "40–44",
+    "45–49"
+  ],
+  "figur": {
+    "kcal": "kcal/capita/day",
+    "gun_gram": "g/capita/day",
+    "yuzde": "%",
+    "obez_kadin": "Obesity in women (%)",
+    "obez_kadin_s1": "Obesity in women, age-standardized (%)",
+    "yas_20arti": "20 years or older",
+    "yas_2049": "20–49 years",
+    "anemi": "Anemia in women 15–49 years (%)",
+    "tsa_kal": "THS calibrated",
+    "tsa_oz": "THS self-reported",
+    "eski_yontem": "Old FBS method",
+    "yas": "Age (years)",
+    "kal_obez": "Calibrated obesity (%, logit scale)",
+    "olay_kriz": "2001 crisis",
+    "olay_fbs": "2010 FBS change",
+    "olay_covid": "2020 COVID-19",
+    "vaka": "Modeled incident events per 1000 live births",
+    "olum": "Deaths per 1000 live births",
+    "hdp_hucre": "Modeled incident HDP events per 1000 live births",
+    "art_obez": "Residual logit obesity",
+    "art_hdp": "Residual ln HDP",
+    "sev_bmi": "SEV, high BMI (0–100)",
+    "sev_fe": "SEV, iron deficiency (0–100)",
+    "olay_sdp_kisa": "2003 HTP",
+    "nmr_tek": "NMR, all causes",
+    "kulvar": {
+      "bp": "Bai–Perron break",
+      "s1": "S1 terms, all models:",
+      "DU": "Level shift",
+      "DP": "Pulse",
+      "DT": "Trend break",
+      "birincil": "Filled, primary model",
+      "ikincil": "Open, secondary only"
+    },
+    "a_ad": "{k} ({b})",
+    "olcek": "+10%",
+    "agirlik": "Weight",
+    "hdp_yas": "Modeled incident HDP events per 1000 live births",
+    "beta": "{b} = {v}",
+    "ga": "95% CI {a}"
+  },
+  "kavram": {
+    "DES": "Dietary energy supply",
+    "SFE": "Sugar and fat energy share",
+    "ASP": "Animal protein supply",
+    "FV": "Fruit and vegetable supply",
+    "OBF": "Obesity in women",
+    "ANE": "Anemia in women",
+    "HDP": "Maternal hypertensive disorders",
+    "MH": "Maternal hemorrhage",
+    "NEO": "Deaths due to neonatal disorders (all ages)",
+    "PTB": "Deaths due to neonatal preterm birth (all ages)",
+    "PRO": "Genital prolapse"
+  },
+  "kavram2": {
+    "DES": [
+      "Dietary energy",
+      "supply"
+    ],
+    "SFE": [
+      "Sugar and fat",
+      "energy share"
+    ],
+    "ASP": [
+      "Animal protein",
+      "supply"
+    ],
+    "FV": [
+      "Fruit and vegetable",
+      "supply"
+    ],
+    "OBF": [
+      "Obesity in women"
+    ],
+    "ANE": [
+      "Anemia in women"
+    ],
+    "HDP": [
+      "Maternal hypertensive",
+      "disorders"
+    ],
+    "MH": [
+      "Maternal hemorrhage"
+    ],
+    "PTB": [
+      "Deaths due to neonatal",
+      "preterm birth (all ages)"
+    ],
+    "NEO": [
+      "Deaths due to neonatal",
+      "disorders (all ages)"
+    ],
+    "PRO": [
+      "Genital prolapse"
+    ]
+  },
+  "figur1": {
+    "kaynak": {
+      "fao": [
+        "FAO food balances",
+        "{y} · annual"
+      ],
+      "ncd": [
+        "NCD-RisC",
+        "{y}"
+      ],
+      "who": [
+        "WHO GHO",
+        "{y}"
+      ],
+      "ncd_who": [
+        "NCD-RisC · WHO GHO",
+        "{y1} · {y2} · annual"
+      ],
+      "tsa": [
+        "THS",
+        "{y} · {n} waves"
+      ],
+      "gbd": [
+        "GBD 2023",
+        "{y} · annual"
+      ],
+      "wpp": [
+        "UN WPP 2024",
+        "{y} · annual"
+      ],
+      "wdi": [
+        "World Bank WDI",
+        "{y} · annual"
+      ]
+    },
+    "uyum": {
+      "maruziyet": "FBS merge",
+      "ara": [
+        "Women 15–49",
+        "TDHS calibration"
+      ],
+      "sonuc": "Per 1000 live births",
+      "donusum": "ln (levels) · logit (prevalence)"
+    },
+    "ray": [
+      [
+        "Unit roots,",
+        "breaks"
+      ],
+      [
+        "Specification",
+        "lock"
+      ],
+      [
+        "Toda–Yamamoto",
+        "bootstrap"
+      ],
+      [
+        "ARDL",
+        "bounds"
+      ],
+      [
+        "Age–period",
+        "panel"
+      ],
+      [
+        "Sensitivity"
+      ]
+    ],
+    "karar": {
+      "k1": "Holm {p}",
+      "k2": "ARDL",
+      "k3": [
+        "Negative",
+        "control"
+      ],
+      "saglandi": "Met",
+      "saglanmadi": "Not met",
+      "uygulanamaz": "Not applicable",
+      "k3_tek": "Negative control",
+      "tani": "Diagnostics",
+      "gecti": "Passed",
+      "gecmedi": "Not passed"
+    },
+    "yol": {
+      "birincil": "Primary",
+      "ikincil": "Secondary",
+      "keşifsel": "Exploratory",
+      "kopru": "Cohort bridge",
+      "negatif": "Negative control",
+      "kosul": "Conditioning"
+    },
+    "cip": {
+      "M11M14": "M11–M14"
+    }
+  },
+  "figur3": {
+    "p": "Bootstrap {p}",
+    "ileri": "Forward",
+    "ters": "Reverse",
+    "holm": "Holm",
+    "s0": "S0",
+    "s2": "S2",
+    "sinif": {
+      "desteklendi": "Supported",
+      "kısmen": "Partly supported",
+      "desteklenmedi": "Not supported"
+    },
+    "kestirilemedi": "Not estimable",
+    "ters_kanca": "Reverse {p} < {e}",
+    "sevron": "{p} < {e}",
+    "mc": "95% MC interval",
+    "s3": "S3 rule",
+    "nk": "NC",
+    "beklenen": "Expected sign",
+    "p_asimptotik": "Asymptotic χ² {p}",
+    "patlayici": "Explosive bootstrap process (root > {k})",
+    "esitlik": "1:1",
+    "nk_yok": "Not assessable"
+  },
+  "figur_s3": {
+    "y": "MWALD / bootstrap 95% critical value",
+    "x": "End year of the window (start 1990)",
+    "tani_gecti": "Diagnostics passed",
+    "tani_gecmedi": "Diagnostics not passed",
+    "kestirilemedi": "Not estimable",
+    "ileri": "M3, forward",
+    "ters": "M3, reverse",
+    "nk5": "NK5 (negative control)",
+    "esik": "1 = bootstrap 95% critical value",
+    "kirilmasiz": "no break"
+  },
+  "beklenen": {
+    "M1": "+",
+    "M2": "+",
+    "M3": "+",
+    "M4": "+",
+    "M5": "+",
+    "M6": "+",
+    "M7": "−",
+    "M8": "−",
+    "M9": "−",
+    "M10": "−",
+    "M11": "−",
+    "M12": "−",
+    "M13": "−",
+    "M14": "−",
+    "M15": "−",
+    "M16": "+",
+    "M17": "+",
+    "M18": "+"
+  },
+  "olay_yili": {
+    "kriz": 2001,
+    "sdp": 2003,
+    "covid": [
+      2020,
+      2021
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+oge_kimligi,nihai_no,aciklama
+fao,Table S1,FAO item mapping and FBS merge ratios
+birimkok,Table S2,Unit root and stationarity tests (full)
+kirilma,Table S3,Structural break tests
+belirleme,Table S4,Model specifications S0 S1 S2
+tanilar,Table S5,VAR diagnostics
+ty_ek,Table S6,Secondary exploratory and reverse TY tests
+ardl_ek,Table S7,ARDL diagnostics sensitivity and Gregory-Hansen
+ardl_kisa,Table S8,ARDL short-run models
+duyarlilik,Table S9,Sensitivity analyses A-K
+belirsizlik,Table S10,GBD uncertainty bounding analysis
+dogrulama,Table S11,Bootstrap validation and smoothing simulation
+tsa,Table S12,TSA flow cells calibration
+panel,Table S13,H6 age-period panel
+yazilim,Table S14,Software and packages
+dogum,Table S15,Live births UN WPP vs TurkStat registered births
