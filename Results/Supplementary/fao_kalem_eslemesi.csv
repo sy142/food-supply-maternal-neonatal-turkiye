@@ -1,0 +1,21 @@
+﻿seri,item_code,element_code,yontem,item,element,unit
+DES,2901,664,FBS,Grand Total,Food supply (kcal/capita/day),kcal/cap/d
+TOPLAM,2901,664,FBS,Grand Total,Food supply (kcal/capita/day),kcal/cap/d
+CER,2905,664,FBS,Cereals - Excluding Beer,Food supply (kcal/capita/day),kcal/cap/d
+SFE_seker,2909,664,FBS,Sugar & Sweeteners,Food supply (kcal/capita/day),kcal/cap/d
+PUL,2911,645,FBS,Pulses,Food supply quantity (kg/capita/yr),kg/cap
+SFE_bitkiselyag,2914,664,FBS,Vegetable Oils,Food supply (kcal/capita/day),kcal/cap/d
+FV_sebze,2918,645,FBS,Vegetables,Food supply quantity (kg/capita/yr),kg/cap
+FV_meyve,2919,645,FBS,Fruits - Excluding Wine,Food supply quantity (kg/capita/yr),kg/cap
+ASP,2941,674,FBS,Animal Products,Protein supply quantity (g/capita/day),g/cap/d
+SFE_hayvansalyag,2946,664,FBS,Animal fats,Food supply (kcal/capita/day),kcal/cap/d
+DES,2901,664,FBSH,Grand Total,Food supply (kcal/capita/day),kcal/cap/d
+TOPLAM,2901,664,FBSH,Grand Total,Food supply (kcal/capita/day),kcal/cap/d
+CER,2905,664,FBSH,Cereals - Excluding Beer,Food supply (kcal/capita/day),kcal/cap/d
+SFE_seker,2909,664,FBSH,Sugar & Sweeteners,Food supply (kcal/capita/day),kcal/cap/d
+PUL,2911,645,FBSH,Pulses,Food supply quantity (kg/capita/yr),kg/cap
+SFE_bitkiselyag,2914,664,FBSH,Vegetable Oils,Food supply (kcal/capita/day),kcal/cap/d
+FV_sebze,2918,645,FBSH,Vegetables,Food supply quantity (kg/capita/yr),kg/cap
+FV_meyve,2919,645,FBSH,Fruits - Excluding Wine,Food supply quantity (kg/capita/yr),kg/cap
+ASP,2941,674,FBSH,Animal Products,Protein supply quantity (g/capita/day),g/cap/d
+SFE_hayvansalyag,2946,664,FBSH,Animal fats,Food supply (kcal/capita/day),kcal/cap/d

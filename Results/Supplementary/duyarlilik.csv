@@ -1,0 +1,105 @@
+﻿senaryo,soru,model,yon,durum,neden,T,p,d_max,d_max_kurali,MWALD,sd,bootstrap_p,bootstrap_turu,ana_model,karsilastirma,ana_bootstrap_p
+A1,External neonatal series (UN IGME NMR) in place of GBD,M7,ASP → NMR,kestirildi,"",34,2,2,talimat,0.812394194411111,2,0.677264547090582,kalinti,M7,K (NEO28),0.607878424315137
+A1,External neonatal series (UN IGME NMR) in place of GBD,M8,FV → NMR,kestirildi,"",34,2,2,talimat,2.06392706153911,2,0.403319336132773,kalinti,M8,K (NEO28),0.524695060987802
+A2,"External maternal mortality ratio (MMEIG MMR), 2000–2023",A2_SFE_MMR,SFE → MMR,kestirildi,"",24,1,1,talimat,1.00223936077114,1,0.339532093581284,kalinti,A2_SFE_MMR,ana,
+A2,"External maternal mortality ratio (MMEIG MMR), 2000–2023",A2_lgOBF_MMR,OBF → MMR,kestirildi,"",24,2,1,talimat,1.50253433963687,2,0.49370125974805,kalinti,A2_lgOBF_MMR,ana,
+A2,"External maternal mortality ratio (MMEIG MMR), 2000–2023",A2_lnDES_MMR,DES → MMR,kestirildi,"",24,2,1,talimat,0.834544796179283,2,0.683063387322536,kalinti,A2_lnDES_MMR,ana,
+A2,"GBD maternal deaths per 100,000 live births (MDd), 2000–2023",A2_SFE_MDd,SFE → MDd,kestirildi,"",24,2,2,talimat,3.39062372203148,2,0.301539692061588,wild,A2_SFE_MDd,ana,
+A2,"GBD maternal deaths per 100,000 live births (MDd), 2000–2023",A2_lgOBF_MDd,OBF → MDd,kestirildi,"",24,2,2,talimat,0.794346280784934,2,0.689462107578484,kalinti,A2_lgOBF_MDd,ana,
+A2,"GBD maternal deaths per 100,000 live births (MDd), 2000–2023",A2_lnDES_MDd,DES → MDd,kestirildi,"",24,2,2,talimat,4.18473894453282,2,0.159168166366727,kalinti,A2_lnDES_MDd,ana,
+B1,Unscaled FAO series with a 2010 level-shift dummy,M1,DES → OBF,kestirildi,"",34,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),2.4505338151744,3,0.530293941211758,kalinti,M1,ana,0.294770522947705
+B1,Unscaled FAO series with a 2010 level-shift dummy,M2,SFE → OBF,kestirildi,"",34,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),0.941237250146309,3,0.807438512297541,kalinti,M2,ana,0.845215478452155
+B1,Unscaled FAO series with a 2010 level-shift dummy,M4,DES → HDP,kestirildi,"",34,3,1,talimat,2.04720392853139,3,0.622875424915017,kalinti,M4,ana,0.275872412758724
+B1,Unscaled FAO series with a 2010 level-shift dummy,M5,SFE → HDP,kestirildi,"",34,2,1,talimat,2.38844056013111,2,0.3375324935013,kalinti,M5,ana,0.298570142985701
+B1,Unscaled FAO series with a 2010 level-shift dummy,M7,ASP → NEO,kestirildi,"",34,2,1,talimat,0.888274881184378,2,0.650269946010798,kalinti,M7,ana,0.674332566743326
+B1,Unscaled FAO series with a 2010 level-shift dummy,M8,FV → NEO,kestirildi,"",34,2,1,talimat,4.18991357780467,2,0.185162967406519,kalinti,M8,ana,0.0791920807919208
+B1,Unscaled FAO series with a 2010 level-shift dummy,M9,ASP → PTB,kestirildi,"",34,2,1,talimat,0.642543821477532,2,0.726654669066187,kalinti,M9,ana,0.807819218078192
+B1,Unscaled FAO series with a 2010 level-shift dummy,M10,FV → PTB,kestirildi,"",34,2,1,talimat,3.54738547736208,2,0.226354729054189,kalinti,M10,ana,0.241775822417758
+B2,"Old FBS methodology only, 1990–2013",M1,DES → OBF,kestirilemedi,parametre / T > 0.45,,,,,,,,,M1,ana,0.294770522947705
+B2,"Old FBS methodology only, 1990–2013",M2,SFE → OBF,kestirilemedi,parametre / T > 0.45,,,,,,,,,M2,ana,0.845215478452155
+B2,"Old FBS methodology only, 1990–2013",M4,DES → HDP,kestirildi,"",24,2,2,S3: d_max 2 ile sınırlandı (lnHDP I(2) üstü göründü),0.138378004525819,2,0.950809838032393,kalinti,M4,ana,0.275872412758724
+B2,"Old FBS methodology only, 1990–2013",M5,SFE → HDP,kestirilemedi,parametre / T > 0.45,,,,,,,,,M5,ana,0.298570142985701
+B2,"Old FBS methodology only, 1990–2013",M7,ASP → NEO,kestirilemedi,parametre / T > 0.45,,,,,,,,,M7,ana,0.674332566743326
+B2,"Old FBS methodology only, 1990–2013",M8,FV → NEO,kestirildi,"",24,2,2,S3: d_max 2 ile sınırlandı (lnNEO I(2) üstü göründü),0.17387675596215,2,0.920215956808638,kalinti,M8,ana,0.0791920807919208
+B2,"Old FBS methodology only, 1990–2013",M9,ASP → PTB,kestirildi,"",24,2,2,S3: d_max 2 ile sınırlandı (lnPTB I(2) üstü göründü),3.56092190988516,2,0.272945410917816,kalinti,M9,ana,0.807819218078192
+B2,"Old FBS methodology only, 1990–2013",M10,FV → PTB,kestirildi,"",24,2,2,S3: d_max 2 ile sınırlandı (lnPTB I(2) üstü göründü),1.04198566903618,2,0.640471905618876,kalinti,M10,ana,0.241775822417758
+B3,Logit-transformed SFE,M2,SFE → OBF,kestirildi,"",34,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),0.9734319438273,3,0.809438112377525,kalinti,M2,ana,0.845215478452155
+B3,Logit-transformed SFE,M5,SFE → HDP,kestirildi,"",34,2,1,talimat,2.54137836175781,2,0.323335332933413,kalinti,M5,ana,0.298570142985701
+C2,Maximum lag p_{max} = 2,M1,DES → OBF,kestirildi,"",34,2,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),0.267883599586567,2,0.880223955208958,kalinti,M1,ana,0.294770522947705
+C2,Maximum lag p_{max} = 2,M2,SFE → OBF,kestirildi,"",34,2,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),0.155003624904025,2,0.924415116976605,kalinti,M2,ana,0.845215478452155
+C2,Maximum lag p_{max} = 2,M3,OBF → HDP,kestirildi,"",34,2,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),26.6546891216296,2,0.00659868026394721,kalinti,M3,ana,0.0507949205079492
+C2,Maximum lag p_{max} = 2,M4,DES → HDP,kestirildi,"",34,2,1,talimat,1.52920105961368,2,0.540291941611678,kalinti,M4,ana,0.275872412758724
+C2,Maximum lag p_{max} = 2,M5,SFE → HDP,kestirildi,"",34,2,1,talimat,2.66367706849034,2,0.306138772245551,kalinti,M5,ana,0.298570142985701
+C2,Maximum lag p_{max} = 2,M7,ASP → NEO,kestirildi,"",34,2,1,talimat,0.89551286089138,2,0.667866426714657,kalinti,M7,ana,0.674332566743326
+C2,Maximum lag p_{max} = 2,M8,FV → NEO,kestirildi,"",34,2,1,talimat,6.24930632265476,2,0.0821835632873425,wild,M8,ana,0.0791920807919208
+C2,Maximum lag p_{max} = 2,M9,ASP → PTB,kestirildi,"",34,2,1,talimat,0.458705052919563,2,0.806038792241552,kalinti,M9,ana,0.807819218078192
+C2,Maximum lag p_{max} = 2,M10,FV → PTB,kestirildi,"",34,2,1,talimat,3.09048999781236,2,0.255148970205959,kalinti,M10,ana,0.241775822417758
+C4,Maximum lag p_{max} = 4,M1,DES → OBF,kestirildi,"",34,4,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),6.93332931268963,4,0.241351729654069,kalinti,M1,ana,0.294770522947705
+C4,Maximum lag p_{max} = 4,M2,SFE → OBF,kestirildi,"",34,4,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),1.37599759355931,4,0.841431713657269,kalinti,M2,ana,0.845215478452155
+C4,Maximum lag p_{max} = 4,M3,OBF → HDP,kestirildi,"",34,4,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),18.2346228279296,4,0.0305938812237553,kalinti,M3,ana,0.0507949205079492
+C4,Maximum lag p_{max} = 4,M4,DES → HDP,kestirildi,"",34,4,1,talimat,4.65787002805095,4,0.397320535892821,kalinti,M4,ana,0.275872412758724
+C4,Maximum lag p_{max} = 4,M5,SFE → HDP,kestirildi,"",34,2,1,talimat,2.66367706849034,2,0.312137572485503,kalinti,M5,ana,0.298570142985701
+C4,Maximum lag p_{max} = 4,M7,ASP → NEO,kestirildi,"",34,2,1,talimat,0.89551286089138,2,0.660267946410718,kalinti,M7,ana,0.674332566743326
+C4,Maximum lag p_{max} = 4,M8,FV → NEO,kestirildi,"",34,2,1,talimat,6.24930632265476,2,0.0789842031593681,wild,M8,ana,0.0791920807919208
+C4,Maximum lag p_{max} = 4,M9,ASP → PTB,kestirildi,"",34,2,1,talimat,0.458705052919563,2,0.800239952009598,kalinti,M9,ana,0.807819218078192
+C4,Maximum lag p_{max} = 4,M10,FV → PTB,kestirildi,"",34,2,1,talimat,3.09048999781236,2,0.242951409718056,kalinti,M10,ana,0.241775822417758
+D,Window 1990–2019 (pre-COVID-19),M1,DES → OBF,kestirildi,"",30,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),2.99171902517135,3,0.473905218956209,kalinti,M1,ana,0.294770522947705
+D,Window 1990–2019 (pre-COVID-19),M2,SFE → OBF,kestirildi,"",30,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),6.67236494344411,3,0.176364727054589,kalinti,M2,ana,0.845215478452155
+D,Window 1990–2019 (pre-COVID-19),M3,OBF → HDP,kestirildi,"",30,3,2,"S3: d_max 2 ile sınırlandı (lgOBF, lnHDP I(2) üstü göründü)",1.85016883235056,3,0.684063187362527,kalinti,M3,ana,0.0507949205079492
+D,Window 1990–2019 (pre-COVID-19),M4,DES → HDP,kestirildi,"",30,3,2,S3: d_max 2 ile sınırlandı (lnHDP I(2) üstü göründü),0.917513088255842,3,0.841631673665267,kalinti,M4,ana,0.275872412758724
+D,Window 1990–2019 (pre-COVID-19),M5,SFE → HDP,kestirildi,"",30,2,2,S3: d_max 2 ile sınırlandı (lnHDP I(2) üstü göründü),0.223701204030822,2,0.894421115776845,kalinti,M5,ana,0.298570142985701
+D,Window 1990–2019 (pre-COVID-19),M7,ASP → NEO,kestirildi,"",30,2,1,talimat,0.585708144774249,2,0.76744651069786,kalinti,M7,ana,0.674332566743326
+D,Window 1990–2019 (pre-COVID-19),M8,FV → NEO,kestirildi,"",30,2,1,talimat,2.46482104637594,2,0.317936412717456,kalinti,M8,ana,0.0791920807919208
+D,Window 1990–2019 (pre-COVID-19),M9,ASP → PTB,kestirildi,"",30,2,1,talimat,1.34175314778743,2,0.579684063187363,wild,M9,ana,0.807819218078192
+D,Window 1990–2019 (pre-COVID-19),M10,FV → PTB,kestirildi,"",30,2,0,talimat,2.1051610323343,2,0.361727654469106,kalinti,M10,ana,0.241775822417758
+F,Conditional on ln GDP,M1,DES → OBF,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M1,ana,0.294770522947705
+F,Conditional on ln GDP,M2,SFE → OBF,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M2,ana,0.845215478452155
+F,Conditional on ln GDP,M3,OBF → HDP,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M3,ana,0.0507949205079492
+F,Conditional on ln GDP,M4,DES → HDP,kestirildi,"",34,3,1,talimat,0.136725065433166,3,0.990401919616077,kalinti,M4,ana,0.275872412758724
+F,Conditional on ln GDP,M5,SFE → HDP,kestirildi,"",34,1,1,talimat,1.47780121139916,1,0.231353729254149,kalinti,M5,ana,0.298570142985701
+F2,"Conditional on ln current health expenditure per capita (CHE), 2000–2022",M1,DES → OBF,kestirilemedi,parametre / T > 0.45,,,,,,,,,M1,ana,0.294770522947705
+F2,"Conditional on ln current health expenditure per capita (CHE), 2000–2022",M2,SFE → OBF,kestirilemedi,parametre / T > 0.45,,,,,,,,,M2,ana,0.845215478452155
+F2,"Conditional on ln current health expenditure per capita (CHE), 2000–2022",M3,OBF → HDP,kestirilemedi,parametre / T > 0.45,,,,,,,,,M3,ana,0.0507949205079492
+F2,"Conditional on ln current health expenditure per capita (CHE), 2000–2022",M4,DES → HDP,kestirilemedi,parametre / T > 0.45,,,,,,,,,M4,ana,0.275872412758724
+F2,"Conditional on ln current health expenditure per capita (CHE), 2000–2022",M5,SFE → HDP,kestirilemedi,parametre / T > 0.45,,,,,,,,,M5,ana,0.298570142985701
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M3,OBF → HDPr,kestirildi,"",34,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),6.58021101220128,3,0.265346930613877,kalinti,M3,ana,0.0507949205079492
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M4,DES → HDPr,kestirildi,"",34,3,2,talimat,0.575089609785164,3,0.898220355928814,kalinti,M4,ana,0.275872412758724
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M5,SFE → HDPr,kestirildi,"",34,3,2,talimat,4.65380127241041,3,0.290141971605679,kalinti,M5,ana,0.298570142985701
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M7,ASP → NEOr,kestirildi,"",34,2,1,talimat,0.836419662445384,2,0.818436312737453,wild,M7,ana,0.674332566743326
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M8,FV → NEOr,kestirildi,"",34,2,1,talimat,2.96299642691695,2,0.267946410717856,kalinti,M8,ana,0.0791920807919208
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M9,ASP → PTBr,kestirildi,"",34,2,1,talimat,0.359311638585858,2,0.907418516296741,wild,M9,ana,0.807819218078192
+G1,"Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)",M10,FV → PTBr,kestirildi,"",34,2,1,talimat,0.0760973198952154,2,0.961407718456309,kalinti,M10,ana,0.241775822417758
+G2,Conditional on ln TFR,M3,OBF → HDP,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M3,ana,0.0507949205079492
+G2,Conditional on ln TFR,M4,DES → HDP,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M4,ana,0.275872412758724
+G2,Conditional on ln TFR,M5,SFE → HDP,kestirildi,"",34,2,2,talimat,2.24575453229475,2,0.432713457308538,kalinti,M5,ana,0.298570142985701
+G2,Conditional on ln TFR,M7,ASP → NEO,kestirilemedi,üç değişkenli p + d_max = 5 > 4,,,,,,,,,M7,ana,0.674332566743326
+G2,Conditional on ln TFR,M8,FV → NEO,kestirildi,"",34,2,2,talimat,0.619568934474594,2,0.749050189962008,kalinti,M8,ana,0.0791920807919208
+G2,Conditional on ln TFR,M9,ASP → PTB,kestirildi,"",34,2,2,talimat,0.532105529332547,2,0.772845430913817,kalinti,M9,ana,0.807819218078192
+G2,Conditional on ln TFR,M10,FV → PTB,kestirildi,"",34,2,2,talimat,2.80156165433114,2,0.295740851829634,kalinti,M10,ana,0.241775822417758
+I,Trailing three-year moving average of exposures,M1,DES → OBF,kestirildi,"",32,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),8.44033634743872,3,0.115776844631074,kalinti,M1,ana,0.294770522947705
+I,Trailing three-year moving average of exposures,M2,SFE → OBF,kestirildi,"",32,3,2,S3: d_max 2 ile sınırlandı (lgOBF I(2) üstü göründü),0.953276658977175,3,0.813837232553489,kalinti,M2,ana,0.845215478452155
+I,Trailing three-year moving average of exposures,M4,DES → HDP,kestirildi,"",32,3,1,talimat,2.41398791650936,3,0.526494701059788,kalinti,M4,ana,0.275872412758724
+I,Trailing three-year moving average of exposures,M5,SFE → HDP,kestirildi,"",32,3,2,talimat,2.76249508999477,3,0.467306538692262,kalinti,M5,ana,0.298570142985701
+I,Trailing three-year moving average of exposures,M7,ASP → NEO,kestirildi,"",32,2,2,talimat,0.602908837904387,2,0.809638072385523,wild,M7,ana,0.674332566743326
+I,Trailing three-year moving average of exposures,M8,FV → NEO,kestirildi,"",32,3,2,talimat,2.15748482705394,3,0.576684663067387,kalinti,M8,ana,0.0791920807919208
+I,Trailing three-year moving average of exposures,M9,ASP → PTB,kestirildi,"",32,2,2,talimat,2.07512833679489,2,0.464707058588282,kalinti,M9,ana,0.807819218078192
+I,Trailing three-year moving average of exposures,M10,FV → PTB,kestirildi,"",32,2,2,talimat,2.03752717809444,2,0.423115376924615,kalinti,M10,ana,0.241775822417758
+K,"GBD deaths at age <28 days (NEO28, PTB28)",M7,ASP → NEO28,kestirildi,"",34,2,1,talimat,1.00921790584381,2,0.607878424315137,kalinti,M7,ana,0.674332566743326
+K,"GBD deaths at age <28 days (NEO28, PTB28)",M8,FV → NEO28,kestirildi,"",34,2,1,talimat,1.35314848616183,2,0.524695060987802,kalinti,M8,ana,0.0791920807919208
+K,"GBD deaths at age <28 days (NEO28, PTB28)",M9,ASP → PTB28,kestirildi,"",34,2,1,talimat,0.837658327862353,2,0.665466906618676,kalinti,M9,ana,0.807819218078192
+K,"GBD deaths at age <28 days (NEO28, PTB28)",M10,FV → PTB28,kestirildi,"",34,2,1,talimat,2.64707164211199,2,0.325334933013397,kalinti,M10,ana,0.241775822417758
+L1,"TurkStat registered live births as denominator, 1995–2023",M3,OBF → HDPt,kestirildi,"",29,3,1,talimat,9.58901482734843,3,0.151369726054789,kalinti,M3,L2,0.096380723855229
+L1,"TurkStat registered live births as denominator, 1995–2023",M4,DES → HDPt,kestirildi,"",29,3,1,talimat,4.63249195829307,3,0.284343131373725,kalinti,M4,L2,0.623075384923015
+L1,"TurkStat registered live births as denominator, 1995–2023",M5,SFE → HDPt,kestirildi,"",29,3,1,talimat,3.96121455880689,3,0.313137372525495,kalinti,M5,L2,0.471905618876225
+L1,"TurkStat registered live births as denominator, 1995–2023",M7,ASP → NEOt,kestirildi,"",29,2,1,talimat,1.29514641191001,2,0.543691261747651,kalinti,M7,L2,0.703659268146371
+L1,"TurkStat registered live births as denominator, 1995–2023",M8,FV → NEOt,kestirildi,"",29,2,1,talimat,1.11909389084973,2,0.623875224955009,kalinti,M8,L2,0.135372925414917
+L1,"TurkStat registered live births as denominator, 1995–2023",M9,ASP → PTBt,kestirildi,"",29,2,1,talimat,1.07257190160567,2,0.603079384123175,kalinti,M9,L2,0.831833633273345
+L1,"TurkStat registered live births as denominator, 1995–2023",M10,FV → PTBt,kestirildi,"",29,2,1,talimat,1.13288268118242,2,0.597080583883223,kalinti,M10,L2,0.354929014197161
+L2,"UN WPP live births as denominator, 1995–2023",M3,OBF → HDP,kestirildi,"",29,3,1,talimat,14.5625793023226,3,0.096380723855229,kalinti,M3,ana,0.0507949205079492
+L2,"UN WPP live births as denominator, 1995–2023",M4,DES → HDP,kestirildi,"",29,3,1,talimat,1.91972688884784,3,0.623075384923015,kalinti,M4,ana,0.275872412758724
+L2,"UN WPP live births as denominator, 1995–2023",M5,SFE → HDP,kestirildi,"",29,3,1,talimat,2.76350395040341,3,0.471905618876225,kalinti,M5,ana,0.298570142985701
+L2,"UN WPP live births as denominator, 1995–2023",M7,ASP → NEO,kestirildi,"",29,2,1,talimat,0.750162795294029,2,0.703659268146371,kalinti,M7,ana,0.674332566743326
+L2,"UN WPP live births as denominator, 1995–2023",M8,FV → NEO,kestirildi,"",29,2,1,talimat,4.6234438274588,2,0.135372925414917,wild,M8,ana,0.0791920807919208
+L2,"UN WPP live births as denominator, 1995–2023",M9,ASP → PTB,kestirildi,"",29,2,1,talimat,0.406328904430379,2,0.831833633273345,kalinti,M9,ana,0.807819218078192
+L2,"UN WPP live births as denominator, 1995–2023",M10,FV → PTB,kestirildi,"",29,2,1,talimat,2.33600294268205,2,0.354929014197161,kalinti,M10,ana,0.241775822417758
+N,Obesity in women aged 20–49 years (M3b),M3b,OBF2049 → HDP,kestirildi,"",34,3,2,S3: d_max 2 ile sınırlandı (lgOBF2049 I(2) üstü göründü),9.59669657579501,3,0.151169766046791,kalinti,M3,ana,0.0507949205079492

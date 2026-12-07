@@ -1,0 +1,20 @@
+﻿Model,Analysis,T,"(p, q)",Bounds F test F,Bounds F test Exact p,Bounds F test Bootstrap p,Bounds t test t,Bounds t test Bootstrap p,Long-run βLR (95% CI),Adjustment ρ (SE),"Diagnostics, p BG (1)","Diagnostics, p BG (2)","Diagnostics, p BP","Diagnostics, p White","Diagnostics, p RESET","Diagnostics, p CUSUM","Diagnostics, p CUSUMSQ"
+ARDL bounds tests,"","","","","","","","","","","","","","","","",""
+M4,Main (case III),32,"(2, 0)",6.69,0.040,0.054,−3.63,0.028,Not reporteda,−0.152 (0.042),0.018,0.061,0.053,0.134,0.007,0.182,0.156
+M4,Case IV (restricted trend),32,"(2, 0)",5.09,0.089,"","","",Not reporteda,−0.170 (0.044),0.111,0.287,0.081,0.147,0.021,0.684,0.012
+M4,Maximum lag 3,31,"(3, 1)",3.13,0.306,0.229,−1.52,0.388,Not reporteda,−0.069 (0.045),0.624,0.883,0.094,0.124,0.368,0.693,0.132
+M4,Without break dummies,32,"(2, 0)",7.12,0.030,0.032,−3.69,0.024,−6.590 (−11.916 to −1.263),−0.151 (0.041),0.017,0.059,0.151,0.121,0.010,0.193,0.119
+M5,Main (case III),32,"(2, 1)",5.01,0.106,0.175,−2.89,0.167,Not reporteda,−0.204 (0.071),0.363,0.425,0.191,0.298,0.025,0.534,0.074
+M5,Case IV (restricted trend),32,"(2, 2)",3.43,0.285,"","","",Not reporteda,−0.257 (0.082),0.682,0.836,0.395,0.202,0.063,0.608,0.102
+M5,Maximum lag 3,31,"(3, 0)",0.01,0.999,0.997,−0.06,0.850,Not reporteda,−0.005 (0.083),0.313,0.538,0.109,0.157,0.182,0.928,0.157
+M5,Without break dummies,32,"(2, 0)",3.89,0.198,0.153,−2.11,0.206,Not reporteda,−0.109 (0.052),0.001,0.007,0.041,0.224,0.021,0.550,0.011
+Gregory–Hansen cointegration test with one break (main specification),"","","","","","","","","","","","","","","","",""
+M4,Level shift (C),ADF* = −4.33 (5% critical value −5.41); break after 2006,"","","","","","","","","","","","","","",""
+M4,Regime shift (C/S),ADF* = −4.78 (5% critical value −5.69); break after 2006,"","","","","","","","","","","","","","",""
+M5,Level shift (C),ADF* = −3.41 (5% critical value −5.41); break after 2013,"","","","","","","","","","","","","","",""
+M5,Regime shift (C/S),ADF* = −3.19 (5% critical value −5.69); break after 2014,"","","","","","","","","","","","","","",""
+"Case III, unrestricted constant; case IV, unrestricted constant and restricted trend. Lags by the Schwarz criterion over the full grid of orders (maximum 2, or 3 in the maximum lag analysis). Break dummies (S1 terms, Table 3) in all analyses except the one without break dummies: M4 DU2013; M5 DU2010, DU2013. Exact p values of the bounds F test are simulated for the sample size and number of regressors (critical bounds for the main analysis in Table 4); bootstrap p values (McNown, Sam and Goh) are computed for case III specifications. T, effective number of observations."
+"Diagnostics: BG (1) and BG (2), Breusch–Godfrey F tests for serial correlation of order 1 and 2; BP, Breusch–Pagan; White, special form with ŷ and ŷ²; RESET, Ramsey; CUSUM on recursive residuals; CUSUMSQ, CUSUM of squares."
+"Gregory–Hansen: minimum ADF* over break dates with 15% trimming; 5% critical values simulated for the sample size. C, level shift; C/S, regime shift. The break year is the last year of the old regime."
+"a Long-run coefficient not reported: the bounds test does not support a level relationship (bootstrap test in models with break dummies, exact bounds otherwise), or the relationship cannot be tested (case IV with break dummies, for which no bootstrap test is run)."
+"Models outside the ARDL rule (Table 4) are omitted: M1, M2, M3 (a series above I(2)); M7, M8, M9, M10, M11, M12, M13, M14 (dependent series I(0))."

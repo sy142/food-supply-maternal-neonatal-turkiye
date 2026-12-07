@@ -1,0 +1,13 @@
+﻿Term,Estimate (SE),p
+M4: DES → HDP (model in first differences; T = 32),"",""
+Constant,−0.00285 (0.00865),0.744
+ΔDU2013,0.0287 (0.0489),0.563
+ΔHDPt−1,0.760 (0.121),<0.001
+M5: SFE → HDP (model in first differences; T = 32),"",""
+Constant,−0.00279 (0.00850),0.746
+ΔDU2013,0.0384 (0.0474),0.425
+ΔDU2010,0.0383 (0.0474),0.426
+ΔHDPt−1,0.823 (0.121),<0.001
+ΔSFEt,−0.0192 (0.0102),0.071
+"Ordinary least squares estimates with standard errors; Δ, first difference; subscripts, lags. The model in first differences omits the lagged levels (ρ = 0 and θ = 0) and keeps the lag orders selected for the ARDL model; the S1 break dummies enter in first differences (a level shift becomes a one-year pulse). Its coefficients are short-run associations and carry no long-run interpretation."
+"With q = 0, M4 has no exposure term in the model in first differences. Levels, lag orders and bounds tests in Table 4; diagnostics in Table S7."

@@ -1,0 +1,128 @@
+﻿Model,Direction,T,p,dmax,MWALD (df),Bootstrap p,Main bootstrap p
+A1. External neonatal series (UN IGME NMR) in place of GBD,"","","","","","",""
+M7,ASP → NMR,34,2,2,0.81 (2),0.677,0.608c
+M8,FV → NMR,34,2,2,2.06 (2),0.403,0.525c
+"A2. External maternal mortality ratio (MMEIG MMR), 2000–2023e","","","","","","",""
+"",SFE → MMR,24,1,1,1.00 (1),0.340,""
+"",OBF → MMR,24,2,1,1.50 (2),0.494,""
+"",DES → MMR,24,2,1,0.83 (2),0.683,""
+"A2. GBD maternal deaths per 100,000 live births (MDd), 2000–2023e","","","","","","",""
+"",SFE → MDd,24,2,2,3.39 (2),0.302b,""
+"",OBF → MDd,24,2,2,0.79 (2),0.689,""
+"",DES → MDd,24,2,2,4.18 (2),0.159,""
+B1. Unscaled FAO series with a 2010 level-shift dummy,"","","","","","",""
+M1,DES → OBF,34,3,2a,2.45 (3),0.530,0.295
+M2,SFE → OBF,34,3,2a,0.94 (3),0.807,0.845
+M4,DES → HDP,34,3,1,2.05 (3),0.623,0.276
+M5,SFE → HDP,34,2,1,2.39 (2),0.338,0.299
+M7,ASP → NEO,34,2,1,0.89 (2),0.650,0.674
+M8,FV → NEO,34,2,1,4.19 (2),0.185,0.079
+M9,ASP → PTB,34,2,1,0.64 (2),0.727,0.808
+M10,FV → PTB,34,2,1,3.55 (2),0.226,0.242
+"B2. Old FBS methodology only, 1990–2013e","","","","","","",""
+M1,DES → OBF,Not estimable (parameters per equation above 0.45 T),"","","","",0.295
+M2,SFE → OBF,Not estimable (parameters per equation above 0.45 T),"","","","",0.845
+M4,DES → HDP,24,2,2a,0.14 (2),0.951,0.276
+M5,SFE → HDP,Not estimable (parameters per equation above 0.45 T),"","","","",0.299
+M7,ASP → NEO,Not estimable (parameters per equation above 0.45 T),"","","","",0.674
+M8,FV → NEO,24,2,2a,0.17 (2),0.920,0.079
+M9,ASP → PTB,24,2,2a,3.56 (2),0.273,0.808
+M10,FV → PTB,24,2,2a,1.04 (2),0.640,0.242
+B3. Logit-transformed SFE,"","","","","","",""
+M2,SFE → OBF,34,3,2a,0.97 (3),0.809,0.845
+M5,SFE → HDP,34,2,1,2.54 (2),0.323,0.299
+C2. Maximum lag pmax = 2,"","","","","","",""
+M1,DES → OBF,34,2,2a,0.27 (2),0.880,0.295
+M2,SFE → OBF,34,2,2a,0.16 (2),0.924,0.845
+M3,OBF → HDP,34,2,2a,26.65 (2),0.007,0.051
+M4,DES → HDP,34,2,1,1.53 (2),0.540,0.276
+M5,SFE → HDP,34,2,1,2.66 (2),0.306,0.299
+M7,ASP → NEO,34,2,1,0.90 (2),0.668,0.674
+M8,FV → NEO,34,2,1,6.25 (2),0.082b,0.079
+M9,ASP → PTB,34,2,1,0.46 (2),0.806,0.808
+M10,FV → PTB,34,2,1,3.09 (2),0.255,0.242
+C4. Maximum lag pmax = 4,"","","","","","",""
+M1,DES → OBF,34,4,2a,6.93 (4),0.241,0.295
+M2,SFE → OBF,34,4,2a,1.38 (4),0.841,0.845
+M3,OBF → HDP,34,4,2a,18.23 (4),0.031,0.051
+M4,DES → HDP,34,4,1,4.66 (4),0.397,0.276
+M5,SFE → HDP,34,2,1,2.66 (2),0.312,0.299
+M7,ASP → NEO,34,2,1,0.90 (2),0.660,0.674
+M8,FV → NEO,34,2,1,6.25 (2),0.079b,0.079
+M9,ASP → PTB,34,2,1,0.46 (2),0.800,0.808
+M10,FV → PTB,34,2,1,3.09 (2),0.243,0.242
+D. Window 1990–2019 (pre-COVID-19)e,"","","","","","",""
+M1,DES → OBF,30,3,2a,2.99 (3),0.474,0.295
+M2,SFE → OBF,30,3,2a,6.67 (3),0.176,0.845
+M3,OBF → HDP,30,3,2a,1.85 (3),0.684,0.051
+M4,DES → HDP,30,3,2a,0.92 (3),0.842,0.276
+M5,SFE → HDP,30,2,2a,0.22 (2),0.894,0.299
+M7,ASP → NEO,30,2,1,0.59 (2),0.767,0.674
+M8,FV → NEO,30,2,1,2.46 (2),0.318,0.079
+M9,ASP → PTB,30,2,1,1.34 (2),0.580b,0.808
+M10,FV → PTB,30,2,0,2.11 (2),0.362,0.242
+F. Conditional on ln GDP,"","","","","","",""
+M1,DES → OBF,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.295
+M2,SFE → OBF,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.845
+M3,OBF → HDP,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.051
+M4,DES → HDP,34,3,1,0.14 (3),0.990,0.276
+M5,SFE → HDP,34,1,1,1.48 (1),0.231,0.299
+"F2. Conditional on ln current health expenditure per capita (CHE), 2000–2022e","","","","","","",""
+M1,DES → OBF,Not estimable (parameters per equation above 0.45 T),"","","","",0.295
+M2,SFE → OBF,Not estimable (parameters per equation above 0.45 T),"","","","",0.845
+M3,OBF → HDP,Not estimable (parameters per equation above 0.45 T),"","","","",0.051
+M4,DES → HDP,Not estimable (parameters per equation above 0.45 T),"","","","",0.276
+M5,SFE → HDP,Not estimable (parameters per equation above 0.45 T),"","","","",0.299
+"G1. Age-standardized GBD rate as outcome (maternal outcomes per 100,000 women, neonatal outcomes per 100,000 population)","","","","","","",""
+M3,OBF → HDPr,34,3,2a,6.58 (3),0.265,0.051
+M4,DES → HDPr,34,3,2,0.58 (3),0.898,0.276
+M5,SFE → HDPr,34,3,2,4.65 (3),0.290,0.299
+M7,ASP → NEOr,34,2,1,0.84 (2),0.818b,0.674
+M8,FV → NEOr,34,2,1,2.96 (2),0.268,0.079
+M9,ASP → PTBr,34,2,1,0.36 (2),0.907b,0.808
+M10,FV → PTBr,34,2,1,0.08 (2),0.961,0.242
+G2. Conditional on ln TFR,"","","","","","",""
+M3,OBF → HDP,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.051
+M4,DES → HDP,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.276
+M5,SFE → HDP,34,2,2,2.25 (2),0.433,0.299
+M7,ASP → NEO,Not estimable (trivariate model with p + d_max = 5 > 4),"","","","",0.674
+M8,FV → NEO,34,2,2,0.62 (2),0.749,0.079
+M9,ASP → PTB,34,2,2,0.53 (2),0.773,0.808
+M10,FV → PTB,34,2,2,2.80 (2),0.296,0.242
+I. Trailing three-year moving average of exposurese,"","","","","","",""
+M1,DES → OBF,32,3,2a,8.44 (3),0.116,0.295
+M2,SFE → OBF,32,3,2a,0.95 (3),0.814,0.845
+M4,DES → HDP,32,3,1,2.41 (3),0.526,0.276
+M5,SFE → HDP,32,3,2,2.76 (3),0.467,0.299
+M7,ASP → NEO,32,2,2,0.60 (2),0.810b,0.674
+M8,FV → NEO,32,3,2,2.16 (3),0.577,0.079
+M9,ASP → PTB,32,2,2,2.08 (2),0.465,0.808
+M10,FV → PTB,32,2,2,2.04 (2),0.423,0.242
+"K. GBD deaths at age <28 days (NEO28, PTB28)","","","","","","",""
+M7,ASP → NEO28,34,2,1,1.01 (2),0.608,0.674
+M8,FV → NEO28,34,2,1,1.35 (2),0.525,0.079
+M9,ASP → PTB28,34,2,1,0.84 (2),0.665,0.808
+M10,FV → PTB28,34,2,1,2.65 (2),0.325,0.242
+"L1. TurkStat registered live births as denominator, 1995–2023f","","","","","","",""
+M3,OBF → HDPt,29,3,1,9.59 (3),0.151,0.096d
+M4,DES → HDPt,29,3,1,4.63 (3),0.284,0.623d
+M5,SFE → HDPt,29,3,1,3.96 (3),0.313,0.472d
+M7,ASP → NEOt,29,2,1,1.30 (2),0.544,0.704d
+M8,FV → NEOt,29,2,1,1.12 (2),0.624,0.135d
+M9,ASP → PTBt,29,2,1,1.07 (2),0.603,0.832d
+M10,FV → PTBt,29,2,1,1.13 (2),0.597,0.355d
+"L2. UN WPP live births as denominator, 1995–2023f","","","","","","",""
+M3,OBF → HDP,29,3,1,14.56 (3),0.096,0.051
+M4,DES → HDP,29,3,1,1.92 (3),0.623,0.276
+M5,SFE → HDP,29,3,1,2.76 (3),0.472,0.299
+M7,ASP → NEO,29,2,1,0.75 (2),0.704,0.674
+M8,FV → NEO,29,2,1,4.62 (2),0.135b,0.079
+M9,ASP → PTB,29,2,1,0.41 (2),0.832,0.808
+M10,FV → PTB,29,2,1,2.34 (2),0.355,0.242
+N. Obesity in women aged 20–49 years (M3b)f,"","","","","","",""
+M3b,OBF2049 → HDP,34,3,2a,9.60 (3),0.151,0.051
+"Each analysis answers one question (Methods); the locked S1 rule is re-applied to the modified data. Main bootstrap p, S1 result of the corresponding main model (Table 3). Models without a code are built for the analysis from the series shown. E (Fourier) is reported in Table S6 (S2); H in Table S10; J in Table S13. In G1 and I, several models enter with dmax = 2 (column dmax); these rows also check whether the integration order of a smoothed outcome series was understated in the main model. The S0 sup-F test is not computable (no candidate break date leaves at least k + 1 observations in each regime) for A2 (DES → MDd, SFE → MDd, and OBF → MDd), B2 (M4, M8, M9, and M10), C4 (M1, M2, and M3), and D (M1, M2, M3, and M4); in these rows the break-term rule works through the Chow, Lee–Strazicich with Bai–Perron support and outlying-residual routes only."
+"No model was estimable in analysis F2 (more than 0.45 T parameters per equation); this analysis does not inform the hypotheses."
+"a dmax capped at 2 (specification S3). b Wild bootstrap with Rademacher weights. c Comparator for the UN IGME neonatal mortality rate is the NEO28 model of analysis K (deaths at age <28 days, the same age window). d Comparator for L1 is the same model with the UN WPP denominator over the same years (L2)."
+"e Recomputed in a correction round with every step inside the window: unit root tests and order of integration, series-level break tests (Lee–Strazicich critical values simulated for the window length, Bai–Perron with a minimum segment of six years), the 2010 merged-series test where the window has at least six years on each side of 2010, the break-term rule, lag selection and the bootstrap (window-specific results are provided with the code). In I, the moving average is trailing (current and two previous years), so the window starts in 1992. Within the window, the 2010 merged-series test was significant for ASP in 1990–2019 (p = 0.046), so DU2010 entered D M7 and D M9 (in D M9 the Chow test at 2010 also triggered it); in the other windows it was not significant."
+"f Added after the results were seen (correction round); exploratory. L1 and L2 use 1995–2023, the years with TurkStat registered births; their S1 terms were selected separately and differ in all models, so the L1–L2 difference is not due to the denominator alone. N replaces OBF with obesity in women aged 20–49 years (OBF2049). Reverse direction in N (HDP → OBF2049): MWALD 4.12 (3), bootstrap p 0.357."

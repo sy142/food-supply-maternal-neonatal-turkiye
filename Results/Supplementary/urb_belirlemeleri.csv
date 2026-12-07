@@ -1,0 +1,19 @@
+﻿model,fark_dereceleri,q,yon,sc,secilen_q,kisitli_kok,terimler,dusen_terimler,kilit_zamani
+M3,"lgOBF:2, lnHDP:1",1,ileri,-20.7333543472712,2,0.968499475146292,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+M3,"lgOBF:2, lnHDP:1",1,ters,-20.7333543472712,2,0.959092304010972,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+M3,"lgOBF:2, lnHDP:1",2,ileri,-21.0825079626528,2,0.891653829663454,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+M3,"lgOBF:2, lnHDP:1",2,ters,-21.0825079626528,2,0.905104129721492,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+M3,"lgOBF:2, lnHDP:1",3,ileri,-20.7364216186779,2,0.842466915067945,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+M3,"lgOBF:2, lnHDP:1",3,ters,-20.7364216186779,2,0.944197258207174,"lgOBF (d = 2): Δ²DU2011; lnHDP (d = 1): Δtrend, ΔDU2011","lgOBF: Δ²sabit, Δ²trend; lnHDP: Δsabit",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",1,ileri,-25.6167918783159,3,0.977259384837457,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",1,ters,-25.6167918783159,3,0.959087860251794,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",2,ileri,-25.7961027346902,3,1.35961462963074,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",2,ters,-25.7961027346902,3,1.34291397877365,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",3,ileri,-25.8895512110112,3,1.28463590651397,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+NK5,"lgOBF:2, lnPRO:2",3,ters,-25.8895512110112,3,1.28901473261698,"lgOBF (d = 2): Δ²DU2011, Δ²DP2021; lnPRO (d = 2): Δ²DU2011, Δ²DP2021","lgOBF: Δ²sabit, Δ²trend; lnPRO: Δ²sabit, Δ²trend",2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",1,ileri,-12.8504455713338,2,0.590770009206577,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",1,ters,-12.8504455713338,2,0.589523874583299,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",2,ileri,-14.0805447550606,2,0.817156615929421,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",2,ters,-14.0805447550606,2,0.817099980028778,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",3,ileri,-13.8406039358517,2,0.873076665751841,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48
+M10,"lnFV:1, lnPTB:0",3,ters,-13.8406039358517,2,0.877788917312304,"lnFV (d = 1): Δtrend, ΔDU2013, ΔDU2017, ΔDP2013; lnPTB (d = 0): sabit, trend, DU2013, DU2017, DP2013",lnFV: Δsabit,2026-12-07 12:48:48

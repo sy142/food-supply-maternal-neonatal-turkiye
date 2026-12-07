@@ -1,0 +1,14 @@
+﻿Analysis,β,SE,Wild cluster bootstrap p,95% CI,Clusters (cohorts),Cells,B
+"Main: calibrated (φ = 1), inverse-variance weights",−0.194,0.163,0.313,−0.533 to 0.217,10,49,9999
+J1: uncalibrated self-report,−0.181,0.180,0.443,−0.592 to 0.262,10,49,9999
+J2: free-slope calibration,−0.133,0.112,0.313,−0.366 to 0.149,10,49,9999
+J3: measurement-error corrected (Deaton)a,−0.849,"","","",10,49,""
+J4: excluding the 2008 wave,−0.094,0.195,0.737,−0.573 to 0.396,10,42,9999
+J5: adding the TDHS 2008 mothers anchor,−0.214,0.157,0.251,−0.541 to 0.197,10,49,9999
+J6: weighted by UN WPP live birthsb,−0.021,0.143,0.887,−0.306 to 0.328,10,49,9999
+"Main, comparison with fwildclusterbootc",−0.194,0.163,0.314,−0.541 to 0.209,10,49,9999
+"ln hat = αa + λt + β logit(pat) + εat, with age-group and wave fixed effects; seven age groups × seven waves (2008–2022; the 2025 wave falls after the last GBD year). Inference by wild cluster bootstrap (Webb weights) clustered on five-year birth cohorts, with the null imposed; 95% CI by test inversion, the set of β0 not rejected at the 5% level by the same bootstrap test of β = β0, using the same draws for every β0 (end points to 10−6; corrected in a correction round from a symmetric bootstrap-t interval). Ecological and exploratory; the GBD age pattern is modeled. With φ = 1 the calibration offset is constant within an age band and is absorbed by the age-group fixed effects, so J1 and J5 differ from the main estimate only through the weights; J2 rescales β and its SE by 1/φ and leaves the t statistic and bootstrap p unchanged (same bootstrap draws)."
+"The weights, the inverse sampling variance of the calibrated logit prevalence, are largest at older ages, where prevalence is highest: women aged 40–49 years carry 43.0% of the total weight and account for 2.6% of live births in the panel waves; women aged 20–29 years carry 15.2% of the weight and account for 56.9% of births."
+"a Errors-in-variables correction of Deaton for sampling error in the cell prevalences; point estimate only, defined when the sampling-error variance is smaller than the variance of logit(pat) net of the fixed effects (here 77.2%)."
+"b Cell weight, UN WPP live births to women of the age group in the wave year; added after the results were seen (correction round)."
+"c boottest() of fwildclusterboot (Webb weights, null imposed, interval by test inversion), with age-group and wave dummies because boottest() does not support weighted fixed-effects estimates; its own random draws."

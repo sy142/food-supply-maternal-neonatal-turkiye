@@ -1,0 +1,46 @@
+﻿seriler,seri,bicim,sinama,T,theta,t,p,anlamli
+ana,lnDES,karar,Δy on constant and 2010 pulse (level shift in y),34,0.00723796658957659,0.705660542148752,0.485668656759267,FALSE
+ana,lnDES,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,0.00359483787959562,0.512930809701037,0.611885088394896,FALSE
+ana,lnDES,statik,"y on constant, trend, DU2010",34,0.0256103136423741,2.4225109602767,0.0216628162029532,TRUE
+ana,SFE,karar,Δy on constant and 2010 pulse (level shift in y),34,-0.167621901249581,-0.195148740056024,0.846549937093931,FALSE
+ana,SFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.293578303452736,-0.497968007807658,0.622262010672112,FALSE
+ana,SFE,statik,"y on constant, trend, DU2010",34,0.761779751259462,0.9494188740009,0.349993852483416,FALSE
+ana,lgSFE,karar,Δy on constant and 2010 pulse (level shift in y),34,-0.00931708375554896,-0.191004161028135,0.849767798815932,FALSE
+ana,lgSFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.0150951008507118,-0.455249392620537,0.652320020496469,FALSE
+ana,lgSFE,statik,"y on constant, trend, DU2010",34,0.0387974319478894,0.86931272378931,0.391578276553192,FALSE
+ana,lnASP,karar,Δy on constant and 2010 pulse (level shift in y),34,0.080173320057893,1.69360512632593,0.100367054291672,FALSE
+ana,lnASP,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,0.0741395130964074,2.19926688990072,0.0359840639814918,TRUE
+ana,lnASP,statik,"y on constant, trend, DU2010",34,0.208634893260509,3.95708770898382,0.000429584153382839,TRUE
+ana,lnFV,karar,Δy on constant and 2010 pulse (level shift in y),34,-0.0419988267135429,-0.99417689567719,0.327834002342867,FALSE
+ana,lnFV,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.0416402615709943,-1.66069437891055,0.107550590661893,FALSE
+ana,lnFV,statik,"y on constant, trend, DU2010",34,-0.0452888410291066,-1.9537973333085,0.0601047591716326,FALSE
+olceksiz,lnDES,karar,Δy on constant and 2010 pulse (level shift in y),34,0.00558677406280267,0.544678669793419,0.58987168670106,FALSE
+olceksiz,lnDES,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,0.00290862696550886,0.418584319237756,0.678603822234988,FALSE
+olceksiz,lnDES,statik,"y on constant, trend, DU2010",34,0.0239591211156011,2.26632263515536,0.03080595576135,TRUE
+olceksiz,SFE,karar,Δy on constant and 2010 pulse (level shift in y),34,0.0117952831717131,0.0138095424550533,0.989070423500086,FALSE
+olceksiz,SFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.231613188509381,-0.389316427816923,0.699886336670259,FALSE
+olceksiz,SFE,statik,"y on constant, trend, DU2010",34,0.936105143287029,1.17167437344168,0.2505494665832,FALSE
+olceksiz,lgSFE,karar,Δy on constant and 2010 pulse (level shift in y),34,9.10942258995177e-05,0.00187056558619685,0.998519491272092,FALSE
+olceksiz,lgSFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.0117185362727548,-0.349397472350068,0.729315433190402,FALSE
+olceksiz,lgSFE,statik,"y on constant, trend, DU2010",34,0.0481124407032816,1.07942973492756,0.288998535059054,FALSE
+olceksiz,lnASP,karar,Δy on constant and 2010 pulse (level shift in y),34,0.116847461249153,2.46832062370421,0.019293626364101,TRUE
+olceksiz,lnASP,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,0.0948236351457152,2.70317395022126,0.0113634623895709,TRUE
+olceksiz,lnASP,statik,"y on constant, trend, DU2010",34,0.245309034451768,4.65267026987533,6.20128467322068e-05,TRUE
+olceksiz,lnFV,karar,Δy on constant and 2010 pulse (level shift in y),34,-0.0553982735450504,-1.31136243387328,0.199365678132328,FALSE
+olceksiz,lnFV,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",34,-0.0546715394820183,-2.10838387614356,0.043754852744742,TRUE
+olceksiz,lnFV,statik,"y on constant, trend, DU2010",34,-0.058688287860614,-2.53186033718141,0.0168186792383609,TRUE
+hareketli,lnDES,karar,Δy on constant and 2010 pulse (level shift in y),32,0.00108398322189126,0.204711477686977,0.839227571946069,FALSE
+hareketli,lnDES,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",32,0.00182261016777677,0.579990139773573,0.566730310149049,FALSE
+hareketli,lnDES,statik,"y on constant, trend, DU2010",32,0.0183262532041134,1.96944664339877,0.058868452967877,FALSE
+hareketli,SFE,karar,Δy on constant and 2010 pulse (level shift in y),32,0.213303737380782,0.534542615121341,0.597040983369058,FALSE
+hareketli,SFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",32,-0.493553070237456,-1.75947841514859,0.0898246663454089,FALSE
+hareketli,SFE,statik,"y on constant, trend, DU2010",32,1.4044119937443,2.11478901121684,0.043479921243018,TRUE
+hareketli,lgSFE,karar,Δy on constant and 2010 pulse (level shift in y),32,0.0109176174138753,0.48863858131281,0.628772508474332,FALSE
+hareketli,lgSFE,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",32,-0.0257424000108017,-1.64862640814762,0.110813376226026,FALSE
+hareketli,lgSFE,statik,"y on constant, trend, DU2010",32,0.0742962878066617,2.01622598991413,0.0534613090718416,FALSE
+hareketli,lnASP,karar,Δy on constant and 2010 pulse (level shift in y),32,0.0060568993374559,0.224963369537249,0.823585459929332,FALSE
+hareketli,lnASP,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",32,0.0342775691497413,2.09353996840715,0.0458266349126562,TRUE
+hareketli,lnASP,statik,"y on constant, trend, DU2010",32,0.150061378236486,2.73232693202801,0.0107676269892364,TRUE
+hareketli,lnFV,karar,Δy on constant and 2010 pulse (level shift in y),32,-0.00626792783139108,-0.477529895332598,0.636564428771047,FALSE
+hareketli,lnFV,gecikmeli,"y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)",32,-0.00878509573655688,-0.842802072501337,0.406743525343488,FALSE
+hareketli,lnFV,statik,"y on constant, trend, DU2010",32,-0.0374826305164465,-2.73852372711947,0.0106095714420033,TRUE

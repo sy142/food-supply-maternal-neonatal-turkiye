@@ -1,0 +1,36 @@
+﻿Check,Replications,B,Asymptotic,Bootstrap,Wild bootstrap
+Bootstrap Toda–Yamamoto test: rejection rate at the 5% level,"","","","",""
+Size: two independent random walks,1000,499,0.090,0.067,0.070
+Power: xt−1 → yt (lagged dependence),1000,499,0.672,0.620,0.576
+"Size: independent random walks with a level shift, DU2003 in the model",1000,499,0.110,0.086,0.052
+"Size: spline-smoothed independent random walks, dmax = 2",1000,499,0.459,0.151,0.160
+"Size: independent random walks with a drift shift in 2003, DU2003 in the model",1000,499,0.100,0.079,0.075
+"Power: M3 structure (p = 3, dmax = 2, DU2011)",1000,499,0.627,0.459,0.456
+"Power: M7 structure (p = 2, dmax = 1, DU2010, DU2013, DP2013)",1000,499,0.674,0.554,0.538
+Unit root rule: share of replications classified in each order,"","","","",""
+"I(1) random walk, unsmoothed",200,"",I(0) 0.110; I(1) 0.835; I(2) 0.055; above I(2) 0.000,"",""
+"I(2) random walk, unsmoothed",200,"",I(0) 0.000; I(1) 0.115; I(2) 0.820; above I(2) 0.065,"",""
+"I(1) random walk, spline-smoothed",200,"",I(0) 0.305; I(1) 0.125; I(2) 0.250; above I(2) 0.320,"",""
+"I(2) random walk, spline-smoothed",200,"",I(0) 0.160; I(1) 0.105; I(2) 0.105; above I(2) 0.630,"",""
+Andrews sup-F test of the outcome equation (break-term rule): rejection rate at the 5% level under no break,"","","","",""
+"Two independent random walks, outcome equation with 3 lags",1000,"",0.525,"",""
+"Two independent random walks, outcome equation with 4 lags",1000,"",0.604,"",""
+"Two independent random walks, outcome equation with 5 lags",1000,"",0.627,"",""
+Chow test at an event year (2010) in the outcome equation (break-term rule): rejection rate at the 5% level under no break,"","","","",""
+"Two independent random walks, outcome equation with 3 lags",1000,"",0.183,"",""
+"Two independent random walks, outcome equation with 4 lags",1000,"",0.151,"",""
+"Two independent random walks, outcome equation with 5 lags",1000,"",0.104,"",""
+2010 merged-series level-shift test (rule D3): rejection rate at the 5% level under no break,"","","","",""
+Random walk with drift: Δy on constant and 2010 pulse (used),2000,"",0.056,"",""
+"Random walk with drift: y on constant, trend, yt−1 and DU2010",2000,"",0.136,"",""
+"Random walk with drift: y on constant, trend and DU2010",2000,"",0.424,"",""
+Random walk with AR(0.5) differences: Δy on constant and 2010 pulse (used),2000,"",0.051,"",""
+"Random walk with AR(0.5) differences: y on constant, trend, yt−1 and DU2010",2000,"",0.293,"",""
+"Random walk with AR(0.5) differences: y on constant, trend and DU2010",2000,"",0.492,"",""
+Trend-stationary AR(0.6): Δy on constant and 2010 pulse (used),2000,"",0.052,"",""
+"Trend-stationary AR(0.6): y on constant, trend, yt−1 and DU2010",2000,"",0.098,"",""
+"Trend-stationary AR(0.6): y on constant, trend and DU2010",2000,"",0.267,"",""
+"Size under the M3 structure (spline-smoothed independent walks; p = 3, dmax = 2, DU2011): rejection rate at the 5% level","","","","",""
+Main residual bootstrap (null imposed in levels),1000,499,0.436,0.160,""
+Unit-root-imposed bootstrap (differences 2 and 1; q by the Schwarz criterion; applicable in 927 replications),1000,499,"",0.073,""
+"Size rows report rejection of a true null; power rows report rejection of a false null (yt = 0.6yt−1 + 0.5xt−1 + et), with p chosen by the Schwarz criterion or fixed at the lag order, dmax and break terms of M3 and M7. Drift shift: 0.5 added to the increments of both walks from 2003. Smoothing: cubic smoothing spline with 8 degrees of freedom, as an analogue of smoothing in modeled estimates; dmax = 2 as in specification S3. sup-F and Chow: constant and trend in the equation, asymptotic p value (Chow as an F test with the break before 2010), trimming of sup-F as in the analysis; lags = p + dmax (3 for M5 and M7–M10, 4 for M4, M19, M20 and NK3, 5 for M1–M3, NK4 and NK5); trivariate models (M11–M14) were not simulated. 2010 merged-series test: series of 34 years with drift 0.02 and innovation standard deviation 0.05; the two forms in levels are shown for comparison (the form with yt−1 was used in an earlier run)."

@@ -1,0 +1,16 @@
+﻿Model,Assumption,Draws,Median asymptotic p,2.5th–97.5th percentile,Share p < 0.05,Share MWALD ≥ bootstrap critical value
+M3,full dependence across years,1000,0.004,<0.001–0.032,0.997,0.459
+M3,independence across years,1000,0.239,0.002–0.879,0.186,0.034
+M4,full dependence across years,1000,0.214,0.185–0.468,0.000,0.000
+M4,independence across years,1000,0.573,0.047–0.980,0.026,0.003
+M5,full dependence across years,1000,0.268,0.245–0.353,0.000,0.000
+M5,independence across years,1000,0.470,0.008–0.965,0.080,0.057
+M7,full dependence across years,1000,0.628,0.376–0.956,0.000,0.000
+M7,independence across years,1000,0.445,0.014–0.974,0.067,0.038
+M8,full dependence across years,1000,0.059,0.044–0.254,0.351,0.000
+M8,independence across years,1000,0.470,0.006–0.973,0.086,0.051
+M9,full dependence across years,1000,0.800,0.792–0.886,0.000,0.000
+M9,independence across years,1000,0.436,0.012–0.972,0.090,0.051
+M10,full dependence across years,1000,0.211,0.159–0.542,0.000,0.000
+M10,independence across years,1000,0.477,0.005–0.970,0.079,0.056
+"Outcome values redrawn from log-normal distributions implied by the GBD 95% uncertainty intervals, with fully dependent or independent draws across years; the locked S1 specification is re-estimated for each draw. This is a bounding analysis, not uncertainty propagation."
