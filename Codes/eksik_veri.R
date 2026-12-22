@@ -43,6 +43,8 @@ ev_ham <- function(y, sutun) {
 
 ev_kod <- function(z, izin) { z <- suppressWarnings(as.integer(trimws(z))); fifelse(z %in% izin, z, NA_integer_) }
 
+ev_etiket <- function(z) as.integer(factor(toupper(trimws(z))))
+
 ev_esles <- function(a, b, y) {
   if (nrow(a) != nrow(b) || !isTRUE(all.equal(a$boy_ham, b$boy_ham)) || !isTRUE(all.equal(a$kilo_ham, b$kilo_ham)) || !isTRUE(all.equal(a$w, b$w)) || !identical(as.character(a$hane), as.character(b$hane))) stop(y, ": satır sırası kayıtlı veriyle eşleşmedi")
 }
@@ -54,9 +56,9 @@ ev_oku <- function(v) {
     ev_esles(a, b, y)
     out <- cbind(a[, .(dalga, hane, w, yas, yas_grup, egitim3, boy, kilo, obez, gecerli, eksik = as.integer(eksik_boy | eksik_kilo))],
                  b[, .(medeni = c(1L, 2L, 3L, 3L)[ev_kod(medeni, 1:4)], calisma = ev_kod(calisma, 1:2), hipertansiyon = ev_kod(hipertansiyon, 1:2), seker = ev_kod(seker, 1:2),
-                       saglik = ev_kod(saglik, 1:5), suregen = ev_kod(suregen, 1:2), kir = ev_kod(kir, 1:2), bolge = ev_kod(bolge, 1:99))])
+                       saglik = ev_kod(saglik, 1:5), suregen = ev_kod(suregen, 1:2), kir = ev_etiket(kir), bolge = ev_etiket(bolge), kir_ham = toupper(trimws(kir)))])
     if (out[yas <= 17L, mean(medeni == 1L, na.rm = TRUE)] < 0.8) stop(y, ": medeni durum değişkeni beklendiği gibi değil")
-    if (anyNA(out$kir) || anyNA(out$bolge) || uniqueN(out$bolge) != 12L || anyNA(out$egitim3)) stop(y, ": kır/kent, bölge ya da eğitim değişkeni beklendiği gibi değil")
+    if (anyNA(out$kir) || uniqueN(out$kir) != 2L || anyNA(out$bolge) || uniqueN(out$bolge) != 12L || anyNA(out$egitim3)) stop(y, ": kır/kent, bölge ya da eğitim değişkeni beklendiği gibi değil")
     dn <- out[, .(hipertansiyon = 100 * weighted.mean(hipertansiyon == 1L, w, na.rm = TRUE), seker = 100 * weighted.mean(seker == 1L, w, na.rm = TRUE), calisma = 100 * weighted.mean(calisma == 1L, w, na.rm = TRUE)), by = .(yas40 = yas >= 40L)]
     if (!DENEME && (dn[yas40 == TRUE, hipertansiyon] <= dn[yas40 == FALSE, hipertansiyon] || dn[yas40 == TRUE, seker] <= dn[yas40 == FALSE, seker])) stop(y, ": hipertansiyon ya da şeker hastalığı yaşla artmıyor, değişken adı yanlış olabilir")
     log_yaz("eksik_veri ", y, ": çalışan %", paste(round(dn$calisma, 1), collapse = "/"), ", hipertansiyon %", paste(round(dn$hipertansiyon, 1), collapse = "/"), ", şeker %", paste(round(dn$seker, 1), collapse = "/"))
@@ -344,6 +346,7 @@ DV <- ev_devrilme(OZ, D)
 TE <- ev_tasarim_esigi(D)
 log_yaz("kalibrasyon ve ayrıştırma bitti")
 
+ev_yaz(x[, .(n = .N, s = sum(w)), keyby = .(dalga, kir, kir_ham)][, .(kir, kir_ham, n, agirlikli_yuzde = 100 * s / sum(s)), by = dalga], "kir_kent_kodlari.csv")
 ev_yaz(DK$ana, "dokum.csv")
 ev_yaz(DK$pay, "eksik_paylari.csv")
 ev_yaz(DK$yigilma, "yigilma.csv")
