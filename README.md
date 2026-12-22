@@ -1,24 +1,34 @@
-# Stable energy supply, rising obesity in women: maternal and neonatal outcomes and nutrition policy for pregnancy in Türkiye, 1990–2023
+# Composition of the food supply, daily vegetable and fruit consumption, and obesity in women in Türkiye, 1990–2025: implications for nutrition before pregnancy
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24949638.svg)](https://doi.org/10.5281/zenodo.24949638)
 
-This repository contains the analysis code and aggregated outputs of a single-country ecological time-series study of Türkiye, 1990–2023 (34 years), that asks where nutrition policy for pregnancy could act. It tests whether changes in national food supply (FAO food balance sheets) and in obesity among women (NCD Risk Factor Collaboration) preceded changes in the national burden of maternal and neonatal disorders, expressed per live birth from Global Burden of Disease (GBD) 2023 estimates and UN World Population Prospects 2024 births: maternal hypertensive disorders, maternal hemorrhage, deaths due to neonatal disorders and deaths due to neonatal preterm birth.
+This repository contains the analysis code and aggregated outputs of a study of Türkiye that asks what changed inside a national food supply whose total energy hardly changed, how often women aged 15–49 years ate vegetables and fruit, and how common obesity is at the ages at which women give birth.
 
 The analysis comprises:
 
-- unit root, stationarity and structural break tests, with a rule that fixes the order of integration of each series;
-- Toda–Yamamoto modified Wald (MWALD) tests in levels VARs with three specifications (S0 without break terms, S1 with rule-based break terms, S2 with Fourier terms), leveraged residual and wild bootstrap inference (B = 10,000) and Holm adjustment over nine primary tests;
-- ARDL bounds tests with exact and bootstrap critical values, and Gregory–Hansen tests;
-- genital prolapse prevalence as a negative control outcome;
-- Monte Carlo estimates of the size and power of the tests for series of the same length and smoothness, including a unit-root-imposed bootstrap;
-- sensitivity analyses A–N (external outcome series, FAO series treatment, lag order, window ending in 2019, conditioning variables, age-standardized rates, moving averages, neonatal deaths at age <28 days, GBD uncertainty intervals, an alternative live-birth denominator and obesity in women aged 20–49 years);
-- a synthetic-cohort bridge from eight waves of the Türkiye Health Survey (2008–2025): survey-weighted obesity of women aged 15–49 years, calibrated to measured obesity in the 2013 and 2018 Türkiye Demographic and Health Surveys, and an age–period panel against age-specific GBD estimates with wild cluster bootstrap inference.
+- energy supply by food group, 1990–2023 (FAO food balance sheets, with the values of the previous methodology rescaled to the current one), set beside age-standardized obesity in women aged 20 years or older (NCD Risk Factor Collaboration);
+- the frequency of eating vegetables or salad and fruit among women aged 15–49 years in five waves of the Türkiye Health Survey (2014–2025), by age, education and household income position, with survey-weighted logistic models, age-standardized predictions and delta-method intervals;
+- consumer prices of fruit, vegetables and all items during the months of fieldwork (Eurostat HICP);
+- obesity of women aged 15–49 years in eight waves of the survey (2008–2025), calibrated to obesity measured in the 2013 and 2018 Türkiye Demographic and Health Surveys, weighted by births by age of mother (UN World Population Prospects 2024), and a Kitagawa decomposition of its change;
+- tests of the order of the series in time, 1990–2023: Toda–Yamamoto modified Wald tests with bootstrap inference, ARDL bounds tests, Gregory–Hansen tests, a negative control outcome, Monte Carlo estimates of size and power, and an age–period panel. The outcomes are obesity in women and maternal hypertensive disorders, maternal hemorrhage, neonatal deaths and deaths due to preterm birth from Global Burden of Disease (GBD) 2023.
 
-Exploratory analyses are marked in the table notes.
+## Tables and figures of the article
+
+| Item | Files |
+|---|---|
+| Table 1, energy supply by food group | `Results/article/Table1.*` |
+| Table 2, daily consumption by education and household income | `Results/article/Table2.*` |
+| Figures 1–3 | `Figures/article/Figure1.*`–`Figure3.*`; data in `Figures/figur_verileri/article/` |
+| Tables S1–S12 | `Results/article/Supplementary/TableS1.*`–`TableS12.*` |
+| All numbers of the descriptive analysis | `Results/article/sayilar_article.json` (key `article` in `Results/sayilar.json`) |
+| Reported height and weight, 2019–2025 | `Results/article/boy_kilo_2019_2025.csv` |
+| Full output of the tests of the order of the series, condensed in Table S4 | `Results/Table1`–`Table4`, `Results/Supplementary/TableS1`–`TableS15`, `Figures/Figure1`–`Figure4`, `Figures/Supplementary/` |
+
+The files in the last row carry the numbering of that analysis and not the numbering of the article.
 
 ## Data
 
-- **Public aggregate data.** FAOSTAT Food Balances (2010 methodology and historic series), NCD-RisC 2026 adult body-mass index estimates, World Bank World Development Indicators (anemia, GDP, health expenditure, total fertility, UN IGME neonatal mortality, MMEIG maternal mortality), WHO Global Health Observatory, UN World Population Prospects 2024 and Eurostat (TurkStat registered live births). `Codes/indir.R` downloads them to `Girdi/indirilen/`; URLs, access dates, versions, licenses and MD5 checksums are listed in `Girdi/indirme_kaydi.csv`. The downloaded files are not included.
+- **Public aggregate data.** FAOSTAT Food Balances (2010 methodology and historic series), NCD-RisC 2026 adult body-mass index estimates, World Bank World Development Indicators (anemia, GDP, health expenditure, total fertility, UN IGME neonatal mortality, MMEIG maternal mortality), WHO Global Health Observatory, UN World Population Prospects 2024 (births by age of mother) and Eurostat (TurkStat registered live births). `Codes/indir.R` downloads them to `Girdi/indirilen/`; URLs, access dates, versions, licenses and MD5 checksums are listed in `Girdi/indirme_kaydi.csv`. The downloaded files are not included. The monthly consumer price indices used in Table S8 (Eurostat, prc_hicp_midx, 2015 = 100, accessed 22 December 2026) are in `Girdi/hicp_eurostat.csv`.
 - **GBD 2023.** Files were downloaded manually from the GBD Results Tool (https://vizhub.healthdata.org/gbd-results/; GBD 2023). National files: all 204 countries and territories (only Türkiye, `location_id` 155, is used), years 1990–2023, metrics Number and Rate, ages All ages, Age-standardized and 15–49 years; female for maternal causes and genital prolapse, both sexes for neonatal causes; incidence and prevalence (`*_pi.csv`) or deaths and DALYs (`*_dd.csv`). Türkiye-only files: incidence of maternal disorders, maternal hypertensive disorders and maternal hemorrhage by five-year age group 15–49 (female); deaths due to neonatal disorders and neonatal preterm birth at early and late neonatal ages (both sexes); deaths and DALYs of maternal disorders (female); summary exposure values for high body-mass index and iron deficiency (women aged 15–49 years). The code expects the national files in the parent folder of the repository root and the Türkiye-only files in `Girdi/gbd_ek/`; file names, MD5 checksums, expected row counts and check values are given in `Codes/r_dogrulama.R`, and the run stops if a check fails. GBD data are not redistributed here; the derived annual series are in `Results/seriler.csv`.
 - **Türkiye Health Survey microdata (2008, 2010, 2012, 2014, 2016, 2019, 2022, 2025).** Obtained from the Turkish Statistical Institute (TurkStat) under its microdata user agreement; under the confidentiality provisions of Statistical Law No. 5429 they cannot be redistributed. This repository contains no microdata and no person-level intermediate files. File names, row and column counts and MD5 checksums of the microdata files used are in `Results/denetim/tsa_dosya_bilgisi.csv`. Researchers can apply for the microdata through TurkStat. No estimate is reported for cells with fewer than 20 unweighted observations.
 - **Calibration anchors.** Measured obesity by age band from the published reports of the Türkiye Demographic and Health Surveys (2008, 2013, 2018) and the Türkiye Nutrition and Health Surveys (2010, 2017) is transcribed in `Girdi/kalibrasyon_olculmus.csv`; tables, pages and populations are documented in `Girdi/kalibrasyon_kaynak_notu.md` (in Turkish).
@@ -28,10 +38,12 @@ Exploratory analyses are marked in the table notes.
 - `Codes/`
   - `analiz.R`: single entry point; runs every stage and writes all tables, machine-readable results and figure data.
   - Modules: `r_yardimci.R` (paths, settings, seeds, helpers), `indir.R` (downloads), `r_dogrulama.R` (input checks), `r_seriler.R` (annual series), `r_tsa.R` and `r_kopru.R` (survey estimates, calibration, age–period panel), `r_birimkok.R` (unit root and break tests), `r_modeller.R` (model specifications and their MD5 checksum), `r_birimtest.R` (size and power simulations), `r_ty.R` (Toda–Yamamoto tests and bootstraps), `r_ardl.R` (ARDL and Gregory–Hansen), `r_tablolar.R` (tables), `r_denklem.R` and `denklemler_genel.txt` (equations), `ciktilari_yenile.R` (rewrites tables and figure data from saved results).
+  - Descriptive analysis: `article.R` (entry point, run after `analiz.R`) and `r_article.R` (food groups, survey estimates and models, births, decomposition, tables), `article_ek.py` (Tables S3, S5 and S8), `figurler_article.py` (Figures 1–3) and `renk_denetimi_article.py` (color-vision and contrast checks).
   - Python: `figurler.py` and `figur_stili.py` (all figures), `etiketler.json` (labels shared by tables and figures), `altyazi_yaz.py` (figure captions), `kilavuz_metin.py` (question texts from the survey manuals), `xlsx_simge.py` (subscripts and superscripts in `tablolar_tumu.xlsx`), `python_ortam.py` (Python environment), `font_hazirla.py`, `glif_denetimi.py` and `renk_denetimi.py` (fonts, glyph and color-vision checks), `sayilar_karsilastir.py` and `yenileme_karsilastir.py` (comparison of two runs).
   - `fonts/`: typefaces used in the figures (SIL Open Font License 1.1; licenses and sources in `fonts/OFL_*.txt` and `fonts/KAYNAK.txt`).
 - `Results/`
-  - `Table1`–`Table4` (`.docx`, `.csv`) and `tablolar_tumu.xlsx` (all tables in one workbook).
+  - `article/`: tables of the article (`.docx`, `.csv`), one workbook with Tables 1, 2, S1, S2, S4, S6, S7 and S9–S12 (`tablolar_article.xlsx`), `sayilar_article.json`, `kapi_article.csv` (checks of input and output values) and `sessionInfo_article.txt`.
+  - `Table1`–`Table4` (`.docx`, `.csv`) and `tablolar_tumu.xlsx`: tables of the tests of the order of the series.
   - `sayilar.json`: every reported number in machine-readable form.
   - `seriler.csv` (annual series), `toda_yamamoto.csv` (all Toda–Yamamoto tests), `ardl.csv`, `model_belirlemeleri.csv` (model specifications), `hipotez_siniflamasi.csv`, `butunlesme_dereceleri.csv`, `egilimler.csv`, `h6_panel.csv`, `degisken_tanimlari.csv`, `dogrulama_kontrolleri.csv` (checks of input values).
   - `denklemler_*.md` and `.tex`: equations of every procedure.
@@ -39,22 +51,12 @@ Exploratory analyses are marked in the table notes.
   - `Supplementary/`: Supplementary Tables S1–S15 (`.docx`, `.csv`) and their source files.
   - `denetim/`: aggregated audit files (specification checksums and time stamps, bootstrap unit tests, size simulations of the break and merge tests, GBD series summaries, calibration audit).
   - `log/`: run log and step durations.
-- `Figures/`: Figures 1–4 and `Supplementary/` Figures S1–S3 (PNG and LZW-compressed TIFF at 600 dpi, PDF with embedded fonts); `figur_altyazilari.md` (captions); `figur_verileri/` (aggregated data from which every figure is drawn).
+- `Figures/`: `article/` (Figures 1–3 of the article with captions), and Figures 1–4 and `Supplementary/` Figures S1–S3 of the tests of the order of the series (PNG and LZW-compressed TIFF at 600 dpi, PDF with embedded fonts); `figur_altyazilari.md` (captions); `figur_verileri/` (aggregated data from which every figure is drawn).
 - `docs/`: `veri_sozlugu_EN.md` (data dictionary of the CSV outputs, in English) and `ilk_kilit/` (an earlier version of the specification files with its lock record).
 - `Girdi/`: download log and calibration anchors (see Data).
 - `renv.lock`: versions of the R packages; `LICENSE`, `CITATION.cff`, `.zenodo.json`.
 
 Column names and some coded values in the CSV files are in Turkish; `docs/veri_sozlugu_EN.md` translates them.
-
-| Item | Files |
-|---|---|
-| Table 1, data sources and series | `Results/Table1.*` |
-| Table 2, unit root and break tests | `Results/Table2.*` |
-| Table 3, Toda–Yamamoto tests (S1 and S3) | `Results/Table3.*` |
-| ARDL bounds tests of the main models (reported in the text) | `Results/Table4.*` |
-| Tables S1–S15 | `Results/Supplementary/TableS*.*` |
-| Figures 1–4 | `Figures/Figure*.*` |
-| Figures S1–S3 | `Figures/Supplementary/FigureS*.*` |
 
 ## How to run
 
@@ -68,10 +70,14 @@ python Codes/python_ortam.py > Results/python_ortam.txt
 python Codes/kilavuz_metin.py
 Rscript Codes/analiz.R
 python Codes/figurler.py
+Rscript Codes/article.R
+python Codes/article_ek.py
+python Codes/figurler_article.py
 ```
 
 - `analiz.R` downloads the public data if they are missing, checks the inputs, builds the series and survey estimates, runs the unit root and break tests, writes the model specifications with an MD5 checksum and time stamp before the Toda–Yamamoto step, runs the simulations, the Toda–Yamamoto, ARDL and panel analyses, and writes all outputs to `Results/` and the figure data to `R_Data ve Python Data/figur_verileri/`. Derived data and caches are written to `R_Data ve Python Data/`, which is not part of this repository.
-- The figures can be redrawn without the microdata: copy `Figures/figur_verileri/` to `R_Data ve Python Data/figur_verileri/` and run `python Codes/figurler.py` (selected figures: `python Codes/figurler.py 2 S1`).
+- `article.R` reads the results saved by `analiz.R`, checks them against expected values and writes `Results/article/`; `article_ek.py` is run after it, because `article.R` starts from an empty folder.
+- The figures can be redrawn without the microdata: copy `Figures/figur_verileri/` to `R_Data ve Python Data/figur_verileri/` and run `python Codes/figurler.py` (selected figures: `python Codes/figurler.py 2 S1`) or `python Codes/figurler_article.py` (selected figures: `python Codes/figurler_article.py 1 3`). With the package versions in `Results/python_ortam.txt` the figures of the article are reproduced pixel by pixel.
 - Settings are environment variables (read in `Codes/r_yardimci.R`, `Codes/analiz.R` and `Codes/r_ardl.R`): `ANALIZ_ISCI` (parallel workers, default 14), `B_ANA` (main bootstrap, 10,000), `B_DUY` (sensitivity analyses, 5000), `B_ARDL` (5000), `B_PANEL` (9999), `ARDL_R` (exact bounds simulation, 40,000), `LS_TEKRAR` (1000), `BT_TEKRAR` (1000), `H_CEKILIS` (1000), `DUZ_TEKRAR` (200).
 - A full run took about 35 minutes on Windows 11 with 14 parallel workers (`Results/log/analiz_sureleri.csv`).
 

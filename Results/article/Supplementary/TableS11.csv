@@ -1,0 +1,28 @@
+﻿Group,Percentage eating the food every day (95% CI) 2014,Percentage eating the food every day (95% CI) 2016,Percentage eating the food every day (95% CI) 2019,Percentage eating the food every day (95% CI) 2022,Percentage eating the food every day (95% CI) 2025
+"Vegetables or salad, by education","","","","",""
+Primary or less,56.2 (54.0–58.5),57.4 (54.8–60.0),50.6 (47.9–53.3),35.5 (33.3–37.8),24.2 (21.9–26.5)
+Secondary,64.5 (62.3–66.8),63.9 (61.4–66.4),58.7 (56.3–61.2),41.4 (39.4–43.4),33.5 (31.4–35.6)
+Higher,69.5 (66.2–72.9),66.8 (63.5–70.1),63.3 (60.2–66.4),47.9 (45.4–50.3),37.8 (35.4–40.2)
+"Vegetables or salad, by education, women aged 25–49 years","","","","",""
+Primary or less,58.9 (56.8–61.1),59.7 (57.2–62.2),53.9 (51.3–56.5),38.3 (36.0–40.6),26.7 (24.3–29.2)
+Secondary,65.8 (62.8–68.8),67.7 (64.7–70.8),60.5 (57.6–63.5),43.6 (41.2–45.9),36.7 (34.2–39.1)
+Higher,72.1 (68.5–75.7),68.0 (64.5–71.5),64.7 (61.4–68.1),50.1 (47.5–52.7),40.1 (37.5–42.7)
+"Vegetables or salad, by household income position","","","","",""
+Bottom-third midpoint,55.2 (52.7–57.8),57.6 (54.8–60.4),50.4 (47.7–53.1),37.3 (35.1–39.5),27.7 (25.7–29.7)
+Median,61.8 (60.2–63.4),62.0 (60.2–63.7),57.2 (55.4–58.9),41.4 (39.9–42.8),32.5 (31.0–34.0)
+Top-third midpoint,67.9 (65.4–70.4),66.2 (63.4–68.9),63.7 (61.1–66.2),45.6 (43.4–47.8),37.7 (35.3–40.1)
+"Fruit, by education","","","","",""
+Primary or less,39.9 (37.7–42.0),44.0 (41.4–46.6),38.1 (35.5–40.7),28.8 (26.7–30.9),19.6 (17.5–21.6)
+Secondary,50.3 (48.0–52.7),53.3 (50.8–55.9),47.8 (45.3–50.3),35.2 (33.3–37.0),27.4 (25.5–29.3)
+Higher,55.5 (52.1–59.0),59.2 (55.7–62.6),48.8 (45.7–52.0),41.3 (38.9–43.7),30.7 (28.5–33.0)
+"Fruit, by education, women aged 25–49 years","","","","",""
+Primary or less,42.6 (40.4–44.7),46.0 (43.4–48.5),40.2 (37.7–42.8),31.1 (28.9–33.2),21.4 (19.2–23.6)
+Secondary,53.3 (50.2–56.4),56.1 (52.9–59.4),49.3 (46.3–52.3),37.7 (35.4–40.0),29.2 (26.9–31.6)
+Higher,58.3 (54.5–62.2),60.8 (57.2–64.5),51.6 (48.2–55.1),44.3 (41.7–46.8),33.5 (31.0–36.0)
+"Fruit, by household income position","","","","",""
+Bottom-third midpoint,38.0 (35.6–40.3),46.6 (43.8–49.4),39.6 (37.1–42.2),32.4 (30.3–34.5),22.5 (20.7–24.3)
+Median,46.3 (44.7–47.8),50.7 (48.9–52.4),44.7 (43.0–46.4),34.9 (33.6–36.3),26.5 (25.1–27.8)
+Top-third midpoint,54.8 (52.3–57.3),54.7 (51.9–57.5),49.9 (47.3–52.5),37.5 (35.4–39.5),30.8 (28.6–33.1)
+"Model predictions from survey-weighted logistic regressions of eating the food every day on survey year, five-year age group, the group and the year × group interaction (Table 2), standardized to the WHO world standard population for the ages modeled; delta-method 95% CIs."
+"Women aged 25–49 years, a check restricted to ages at which most women have completed education: change 2019–2025, pp (95% CI), in vegetables primary or less −27.1 (−30.6 to −23.6); secondary −23.8 (−27.6 to −20.1); higher −24.7 (−28.9 to −20.4); in fruit primary or less −18.8 (−22.1 to −15.5); secondary −20.1 (−23.9 to −16.3); higher −18.2 (−22.4 to −13.9); year × education, joint Wald test on the logit scale over 2019, 2022 and 2025 (4 df), p = 0.203 and p = 0.500."
+"Household income position as in Table 2: predictions at 1/6, 1/2 and 5/6 of the income distribution of women aged 15–49 years, from one linear term per survey year. For 2019, household income is taken from the Turkish-language release of the microdata, which records it for every household member."

@@ -1,0 +1,14 @@
+﻿Feature,2014,2016,2019,2022,2025
+Fieldwork,Aug–Oct 2014,Aug–Oct 2016,Sep–Dec 2019,Sep–Dec 2022,Sep–Dec 2025
+Interview mode,CAPI,CAPI,CAPI,CAPI,CAPI
+Sampled addresses,9740,9470,9470,"11,170","10,800"
+Households interviewed,8634,8325,8166,"10,028",9498
+Women aged 15–49 years interviewed,6826,6039,5836,7486,6917
+Unit nonresponse (%),4.7,5.0,5.8,2.6,2.5
+European Health Interview Survey wave,Wave 2,None (national),Wave 3,None (national),Not stated in the survey documentation
+Fruit question,Fruit; juice not mentioned,Fruit; juice not mentioned,"Fruit, excluding all fruit juice","Fruit, excluding all fruit juice","Fruit, excluding all fruit juice"
+Vegetable question,"Vegetables or salad, excluding potatoes","Vegetables or salad, excluding potatoes","Vegetables or salad, excluding potatoes, vegetable juice and soups","Vegetables or salad, excluding potatoes, vegetable juice and soups","Vegetables or salad, excluding potatoes, vegetable juice and soups"
+Response options,"Five, from every day to never","Five, from every day to never","Five, from every day to never","Five, from every day to never","Five, from every day to never"
+Code for every day,1,1,1,7,7
+"Sources: TurkStat quality reports for each survey (fieldwork as the data reference period, interview mode, sampled addresses, unit nonresponse among eligible addresses); TurkStat news release No. 18854 for the 2014 fieldwork; the microdata variable guides for question wording and codes; Eurostat metadata for European Health Interview Survey waves. Households and women counted in the microdata. CAPI, computer-assisted personal interview; telephone re-interviews were used only for quality control."
+"Question wording as printed in the Turkish questionnaire; the English version of the variable guide gives the same wording in all five surveys (fruit and vegetables excluding juice made from concentrate). From 2019 the Turkish fruit question excludes freshly squeezed, concentrated, processed and artificially sweetened fruit juice, and the vegetable question excludes vegetable juice and soups; 100% fruit or vegetable juice is asked separately. The five response options (once a day or more, 4–6 times a week, 1–3 times a week, less than once a week, never) are the same in all surveys; from 2022 the codes were renumbered. Pregnancy and the month of interview are not recorded in the microdata."

@@ -1,0 +1,15 @@
+﻿Software,Role
+R version 4.6.1 (2026-06-24 ucrt),Analyses
+urca 1.3-4,Unit root and stationarity tests
+vars 1.6-1,"VAR estimation, lag selection and diagnostics"
+strucchange 1.5-4,"Bai–Perron, sup-F, Chow, CUSUM"
+ARDL 0.2.5,ARDL estimation and bounds tests
+survey 4.5,Survey-weighted prevalence and age standardization
+fixest 0.14.2,Age–period panel
+fwildclusterboot 0.14.3,Comparison of the wild cluster bootstrap
+lmtest 0.9-40,ARDL diagnostics
+sandwich 3.1-2,Newey–West standard errors
+data.table 1.18.4,Data management
+flextable 0.10.0,Tables
+"Own functions (Codes/r_ty.R, r_ardl.R, r_birimkok.R, r_kopru.R)","Toda–Yamamoto bootstrap, bootstrap ARDL bounds test, Lee–Strazicich and Gregory–Hansen tests with simulated critical values, wild cluster bootstrap"
+Python 3.13.7 with matplotlib 3.10.5,Figures

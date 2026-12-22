@@ -110,7 +110,7 @@ def stil_uygula(s=None):
         "font.family": s["font"], "font.size": YAZI, "axes.titlesize": YAZI, "axes.labelsize": YAZI,
         "xtick.labelsize": YAZI_KUCUK, "ytick.labelsize": YAZI_KUCUK, "legend.fontsize": YAZI_KUCUK, "legend.title_fontsize": YAZI_KUCUK,
         "axes.unicode_minus": True, "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
-        "mathtext.fontset": "custom", "mathtext.rm": s["font"], "mathtext.it": s["font"] + ":italic", "mathtext.bf": s["font"] + ":bold", "mathtext.default": "regular",
+        "mathtext.fontset": "custom", "mathtext.rm": s["font"], "mathtext.it": s["font"] + ":italic", "mathtext.bf": s["font"] + ":bold", "mathtext.cal": s["font"], "mathtext.tt": s["font"], "mathtext.sf": s["font"], "mathtext.default": "regular",
         "mathtext.fallback": None,
         "axes.edgecolor": s["ikincil"], "axes.labelcolor": s["murekkep"], "text.color": s["murekkep"], "xtick.color": s["ikincil"], "ytick.color": s["ikincil"],
         "axes.linewidth": CIZGI_INCE, "xtick.major.width": CIZGI_INCE, "ytick.major.width": CIZGI_INCE, "xtick.major.size": 2.6, "ytick.major.size": 0,

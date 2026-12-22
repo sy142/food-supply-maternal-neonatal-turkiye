@@ -405,5 +405,76 @@
       2020,
       2021
     ]
+  },
+  "article": {
+    "grup": {
+      "tahil": "Cereals",
+      "nisastali_kok": "Starchy roots",
+      "seker": "Sugar and sweeteners",
+      "baklagil": "Pulses",
+      "kuruyemis": "Tree nuts",
+      "yagli_tohum": "Oil crops",
+      "bitkisel_yag": "Vegetable oils",
+      "sebze": "Vegetables",
+      "meyve": "Fruits",
+      "et": "Meat",
+      "sakatat": "Offals",
+      "hayvansal_yag": "Animal fats",
+      "sut": "Milk (excluding butter)",
+      "yumurta": "Eggs",
+      "balik": "Fish and seafood",
+      "diger": "Other items",
+      "hayvansal": "Animal-source foods",
+      "toplam": "Total energy supply"
+    },
+    "tablo": {
+      "bitkisel_baslik": "Plant-source foods",
+      "bitkisel_toplam": "Subtotal, plant-source groups",
+      "hayvansal_baslik": "Animal-source foods",
+      "hayvansal_toplam": "Subtotal, animal-source groups"
+    },
+    "figur": {
+      "enerji": "Dietary energy supply (kcal/capita/day)",
+      "degisim": "Change (kcal/capita/day)",
+      "d1": "1990–2010",
+      "d2": "2010–2023",
+      "obez": "Obesity in women, age-standardized (%)",
+      "olay_fbs": "FAO method change",
+      "gosterim": {
+        "tahil": "Cereals",
+        "mv": "Fruits and vegetables",
+        "bitki": "Other plant foods",
+        "seker": "Sugar and sweeteners",
+        "yag": "Vegetable oils",
+        "sut": "Milk",
+        "et": "Meat",
+        "hay": "Eggs, fish, offals, animal fats",
+        "diger": "Other items"
+      },
+      "sebze_dagilim": "Vegetables or salad (%)",
+      "meyve_dagilim": "Fruit (%)",
+      "siklik": {
+        "her_gun": "Every day",
+        "h4_6": "4–6 times a week",
+        "h1_3": "1–3 times a week",
+        "h_az": "Less than once a week",
+        "hic": "Never"
+      },
+      "sebze_gunluk": "Vegetables or salad every day (%)",
+      "meyve_gunluk": "Fruit every day (%)",
+      "egitim": {
+        "1": "Primary or less",
+        "2": "Secondary",
+        "3": "Higher"
+      },
+      "endeks": "Index, 2019 = 100",
+      "fv_arz": "Fruit and vegetable supply",
+      "sebze_her_gun": "Vegetables or salad every day",
+      "meyve_her_gun": "Fruit every day",
+      "dogum": "Per 100 live births",
+      "obez_kal": "Obesity, calibrated",
+      "yas_ozgu_obez": "Calibrated obesity by age group of women (%)",
+      "yas_ekseni": "Age group (years)"
+    }
   }
 }

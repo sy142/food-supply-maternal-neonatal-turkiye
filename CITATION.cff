@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these outputs, please cite them as below."
-title: "Stable energy supply, rising obesity in women: maternal and neonatal outcomes and nutrition policy for pregnancy in Türkiye, 1990–2023 (code and aggregated outputs)"
-version: 1.0.1
+title: "Composition of the food supply, daily vegetable and fruit consumption, and obesity in women in Türkiye, 1990–2025: implications for nutrition before pregnancy (code and aggregated outputs)"
+version: 1.0.2
 license: MIT
 repository-code: "https://github.com/sy142/food-supply-maternal-neonatal-turkiye"
 doi: 10.5281/zenodo.24949638
@@ -19,12 +19,12 @@ authors:
     affiliation: "Department of Nutrition and Dietetics, Faculty of Health Sciences, Haliç University, Istanbul, Türkiye"
     orcid: "https://orcid.org/0000-0001-9109-1080"
 keywords:
-  - nutrition policy
-  - maternal obesity
-  - fruit and vegetable consumption
-  - hypertensive disorders of pregnancy
-  - neonatal mortality
+  - food supply
   - food balance sheets
-  - Global Burden of Disease
+  - vegetable and fruit consumption
+  - obesity in women
+  - preconception nutrition
+  - Türkiye Health Survey
+  - Kitagawa decomposition
   - Toda–Yamamoto
   - Türkiye

@@ -1,0 +1,39 @@
+﻿kaynak,buyukluk,beklenen,bulunan,gecti
+FAO,enerji_1990,3769,3768.99,TRUE
+FAO,enerji_2010,3643,3643.06,TRUE
+FAO,enerji_2023,3875,3875.14,TRUE
+FAO,tahil_d,-421,-421.32,TRUE
+FAO,bitkisel_yag_d,163,162.79,TRUE
+FAO,sut_d,152,152.47,TRUE
+FAO,et_d,106,105.5,TRUE
+TSA,"günlük sebze/meyve %, n 2014",61.7; 46.4; 6826,61.7; 46.4; 6826,TRUE
+TSA,"günlük sebze/meyve %, n 2016",62.1; 50.8; 6039,62.1; 50.8; 6039,TRUE
+TSA,"günlük sebze/meyve %, n 2019",57.4; 45; 5836,57.4; 45; 5836,TRUE
+TSA,"günlük sebze/meyve %, n 2022",41.8; 35.2; 7486,41.8; 35.2; 7486,TRUE
+TSA,"günlük sebze/meyve %, n 2025",33; 26.9; 6917,33; 26.9; 6917,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, sebze, e1 (tolerans 0.1)",-26.4,-26.3823,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, sebze, e2 (tolerans 0.1)",-25.2,-25.2178,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, sebze, e3 (tolerans 0.1)",-25.5,-25.4745,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, meyve, e1 (tolerans 0.1)",-18.5,-18.5398,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, meyve, e2 (tolerans 0.1)",-20.4,-20.3727,TRUE
+Model ve ayrıştırma,"egitim 2019–2025, meyve, e3 (tolerans 0.1)",-18.1,-18.084,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, sebze, alt (tolerans 0.1)",-22.7,-22.7026,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, sebze, orta (tolerans 0.1)",-24.7,-24.6641,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, sebze, ust (tolerans 0.1)",-26,-25.972,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, meyve, alt (tolerans 0.1)",-17.1,-17.1484,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, meyve, orta (tolerans 0.1)",-18.2,-18.2671,TRUE
+Model ve ayrıştırma,"gelir 2019–2025, meyve, ust (tolerans 0.1)",-19.1,-19.0779,TRUE
+Model ve ayrıştırma,"tüm kadınlar 2019–2025, sebze (tolerans 0.1)",-24.5,-24.469,TRUE
+Model ve ayrıştırma,"tüm kadınlar 2019–2025, meyve (tolerans 0.1)",-18.3,-18.3275,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2025, toplam (tolerans 0.005)",9.4,9.4009,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2025, yaş dağılımı (tolerans 0.005)",3.35,3.353,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2025, yaşa özgü oran (tolerans 0.005)",6.05,6.0479,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2014–2025, toplam (tolerans 0.005)",5.24,5.244,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2014–2025, yaş dağılımı (tolerans 0.005)",1.65,1.652,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2014–2025, yaşa özgü oran (tolerans 0.005)",3.59,3.592,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2022–2025, toplam (tolerans 0.005)",4.58,4.5768,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2022–2025, yaş dağılımı (tolerans 0.005)",0.41,0.4059,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2022–2025, yaşa özgü oran (tolerans 0.005)",4.17,4.1709,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2022, toplam (tolerans 0.005)",4.82,4.8241,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2022, yaş dağılımı (tolerans 0.005)",2.7,2.6998,TRUE
+Model ve ayrıştırma,"100 doğumda obezite 2008–2022, yaşa özgü oran (tolerans 0.005)",2.12,2.1244,TRUE

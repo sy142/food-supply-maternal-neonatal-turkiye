@@ -27,7 +27,7 @@ def karakterler():
     kume = set()
     for t in metinler(json.loads((KOD / "etiketler.json").read_text(encoding="utf-8"))):
         kume |= set(t)
-    kaynak = (KOD / "figurler.py").read_text(encoding="utf-8") + (KOD / "figur_stili.py").read_text(encoding="utf-8")
+    kaynak = "".join((KOD / f).read_text(encoding="utf-8") for f in ("figurler.py", "figur_stili.py", "figurler_article.py") if (KOD / f).exists())
     for m in re.finditer(r'"((?:[^"\\]|\\.)*)"', kaynak):
         kume |= set(m.group(1))
     kume |= set("0123456789.,()%=<>|+") | {fs.EKSI, fs.ENDASH}

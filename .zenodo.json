@@ -1,7 +1,7 @@
 {
-  "title": "Stable energy supply, rising obesity in women: maternal and neonatal outcomes and nutrition policy for pregnancy in Türkiye, 1990–2023 (code and aggregated outputs)",
+  "title": "Composition of the food supply, daily vegetable and fruit consumption, and obesity in women in Türkiye, 1990–2025: implications for nutrition before pregnancy (code and aggregated outputs)",
   "upload_type": "software",
-  "description": "<p>Analysis code (R and Python) and aggregated outputs of a national time-series study of Türkiye, 1990–2023, that asks where nutrition policy for pregnancy could act. It relates national food supply (FAO food balance sheets) and obesity in women (NCD Risk Factor Collaboration) to maternal hypertensive disorders, maternal hemorrhage and neonatal deaths per live birth (GBD 2023, UN WPP 2024), and describes the weight and the daily fruit and vegetable consumption of women aged 15–49 years in eight waves of the Türkiye Health Survey (2008–2025). Temporal precedence was tested with bootstrap Toda–Yamamoto and ARDL bounds tests, with a negative control outcome and simulations of size and power. The repository contains no microdata.</p>",
+  "description": "<p>Analysis code (R and Python) and aggregated outputs of a study of Türkiye, 1990–2025. It follows the energy supplied by each food group from 1990 to 2023 (FAO food balance sheets) beside obesity in women (NCD Risk Factor Collaboration), describes how often women aged 15–49 years ate vegetables and fruit in five waves of the Türkiye Health Survey (2014–2025) by age, education and household income, and weights calibrated obesity from eight waves (2008–2025) by births by age of mother (UN World Population Prospects 2024), with a decomposition of its change. The order of the national series in time was tested with bootstrap Toda–Yamamoto and ARDL bounds tests, with a negative control outcome and simulations of size and power. The repository contains no microdata.</p>",
   "creators": [
     {
       "name": "Sayan, Sena",
@@ -20,15 +20,13 @@
     }
   ],
   "keywords": [
-    "nutrition policy",
-    "maternal obesity",
-    "fruit and vegetable consumption",
-    "hypertensive disorders of pregnancy",
-    "neonatal mortality",
-    "preterm birth",
     "food supply",
     "food balance sheets",
-    "Global Burden of Disease",
+    "vegetable and fruit consumption",
+    "obesity in women",
+    "preconception nutrition",
+    "Türkiye Health Survey",
+    "Kitagawa decomposition",
     "Toda–Yamamoto",
     "Türkiye"
   ],

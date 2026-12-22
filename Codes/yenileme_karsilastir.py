@@ -1,4 +1,5 @@
 import hashlib
+import json
 import sys
 from pathlib import Path
 
@@ -18,7 +19,8 @@ def satirlar(p):
 
 adaylar = set()
 for k in (arsiv, kok):
-    for desen in ("Results/*.csv", "Results/Supplementary/*.csv", "Results/sayilar.json", "Figures/figur_altyazilari.md"):
+    for desen in ("Results/*.csv", "Results/Supplementary/*.csv", "Results/sayilar.json", "Figures/figur_altyazilari.md",
+                  "Results/article/*.csv", "Results/article/Supplementary/*.csv", "Figures/article/figur_altyazilari_article.md"):
         adaylar.update(str(p.relative_to(k)).replace("\\", "/") for p in k.glob(desen))
 
 hata = 0
@@ -36,6 +38,17 @@ for g in sorted(adaylar):
         continue
     if md5(e) == md5(y):
         aynı_say += 1
+        continue
+    if g == "Results/sayilar.json":
+        je, jy = json.loads(e.read_text(encoding="utf-8")), json.loads(y.read_text(encoding="utf-8"))
+        ke, ky = je.pop("article", None), jy.pop("article", None)
+        if je != jy:
+            hata += 1
+            cikti.append(f"HATA     {g}: article dışındaki anahtarlarda fark")
+        if ke != ky:
+            cikti.append(f"DEĞİŞTİ  {g}: article anahtarı (betimsel ek analiz, korunan sonuç değil)")
+        if je == jy and ke == ky:
+            aynı_say += 1
         continue
     es, ys = satirlar(e), satirlar(y)
     fark = sum(1 for a, b in zip(es, ys) if a != b) + abs(len(es) - len(ys))

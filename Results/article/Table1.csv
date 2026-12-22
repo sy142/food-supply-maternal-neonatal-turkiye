@@ -1,0 +1,24 @@
+﻿Food group,Mean supply (kcal/capita/day) 1990–1992,Mean supply (kcal/capita/day) 2010–2012,Mean supply (kcal/capita/day) 2021–2023,Change (kcal/capita/day) 1990–2010,Change (kcal/capita/day) 2010–2023,Change (kcal/capita/day) 1990–2023,Share of total (%) 1990–1992,Share of total (%) 2021–2023
+Plant-source foods,"","","","","","","",""
+Cereals,1839,1553,1418,−286,−135,−421,49.3,37.2
+Starchy roots,112,85,91,−27,+6,−22,3.0,2.4
+Sugar and sweeteners,328,322,285,−6,−37,−42,8.8,7.5
+Pulses,140,116,114,−24,−2,−26,3.7,3.0
+Tree nuts,54,70,98,+16,+28,+44,1.5,2.6
+Oil crops,34,50,77,+17,+26,+43,0.9,2.0
+Vegetable oils,407,553,569,+146,+17,+163,10.9,14.9
+Vegetables,143,153,159,+10,+6,+16,3.8,4.2
+Fruits,179,176,203,−3,+27,+24,4.8,5.3
+"Subtotal, plant-source groups",3235,3078,3013,−158,−64,−222,86.7,79.0
+Animal-source foods,"","","","","","","",""
+Meat,112,151,218,+39,+66,+106,3.0,5.7
+Offals,6,4,7,−2,+4,+2,0.2,0.2
+Animal fats,45,56,36,+11,−20,−9,1.2,1.0
+Milk (excluding butter),253,288,405,+35,+117,+152,6.8,10.6
+Eggs,22,25,35,+3,+10,+13,0.6,0.9
+Fish and seafood,12,11,9,−1,−2,−3,0.3,0.2
+"Subtotal, animal-source groups",450,535,711,+85,+176,+261,12.1,18.6
+Other items,45,50,91,+5,+42,+46,1.2,2.4
+Total energy supply,3730,3663,3815,−68,+153,+85,100.0,100.0
+"FAO food balance sheets: energy available for consumption per person, not intake; losses and waste at retail and household level are not deducted. Values for 1990–2009 (previous methodology) are rescaled to the current methodology by each item's mean ratio of the two series in 2010–2013 (Table S1). Each end is a three-year mean; changes are computed before rounding."
+"Other items, total supply minus the listed groups (alcoholic beverages, spices, stimulants and miscellaneous items, which FAO counts among vegetal products); before 2010 it also carries the difference between item-specific and total rescaling ratios (at most 28 kcal/capita/day). Its rise from 2010–2012 to 2021–2023 comes mainly from spices (+26) and stimulants (+11 kcal/capita/day)."

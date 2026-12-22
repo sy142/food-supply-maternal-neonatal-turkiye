@@ -1,0 +1,34 @@
+﻿Model,Direction,T,Lags (p),dmax,"Toda–Yamamoto, hypothesized direction MWALD (df)","Toda–Yamamoto, hypothesized direction Asymptotic p","Toda–Yamamoto, hypothesized direction Bootstrap p","Toda–Yamamoto, hypothesized direction Holm-adjusted p","Bootstrap p, reverse",Long-run ARDL βLR (95% CI)
+H1. Dietary energy supply and the sugar and fat energy share precede obesity in women,"","","","","","","","","",""
+M1 (S3),DES → OBF,34,3,2,4.29 (3),0.232,0.295,1.000,0.811,Not applicable
+M2 (S3),SFE → OBF,34,3,2,0.85 (3),0.837,0.845,1.000,0.162,Not applicable
+H2. Obesity in women precedes maternal hypertensive disorders,"","","","","","","","","",""
+M3 (S3),OBF → HDP,34,3,2,13.50 (3),0.004,0.051,0.457,0.455,Not applicable
+H3. Dietary energy supply and the sugar and fat energy share precede maternal hypertensive disorders,"","","","","","","","","",""
+M4,DES → HDP,34,3,1,4.80 (3),0.187,0.276,1.000,0.164,Not reportedb
+M5,SFE → HDP,34,2,1,2.66 (2),0.264,0.299,1.000,0.542,Not reportedb
+M6a,SFE → HDP | OBF,"","","",Not estimable,"","","","",""
+M6b,"SFE, OBF → HDP","","","",Not estimable,"","","","",""
+H4. Animal protein and fruit–vegetable supply precede deaths due to neonatal disorders (all ages) and deaths due to neonatal preterm birth (all ages),"","","","","","","","","",""
+M7,ASP → NEO,34,2,1,0.90 (2),0.639,0.674,1.000,0.187,Not applicable
+M8,FV → NEO,34,2,1,6.25 (2),0.044,0.079a,0.634,0.358,Not applicable
+M9,ASP → PTB,34,2,1,0.46 (2),0.795,0.808,1.000,0.137,Not applicable
+M10,FV → PTB,34,2,1,3.09 (2),0.213,0.242,1.000,0.574,Not applicable
+M11,ASP → NEO | GDP,34,3,1,2.09 (3),0.553,0.594,"",0.413,Not applicable
+M12,FV → NEO | GDP,34,3,1,0.99 (3),0.802,0.791,"",0.150,Not applicable
+M13,ASP → PTB | GDP,34,2,1,4.50 (2),0.105,0.137,"",0.178,Not applicable
+M14,FV → PTB | GDP,34,2,1,4.26 (2),0.119,0.182,"",0.127,Not applicable
+"H5. Animal protein supply, anemia and maternal–neonatal outcomes (exploratory)","","","","","","","","","",""
+M15,ASP → ANE,24,2,2,0.36 (2),0.834,0.854,"",0.921,""
+M16,ANE → MH,24,2,2,1.87 (2),0.393,0.465,"",0.382,""
+M17,ANE → PTB,24,2,2,2.48 (2),0.290,0.356,"",0.096,""
+Negative controls (genital prolapse),"","","","","","","","","",""
+M19 (S3),DES → PRO,34,2,2,2.72 (2),0.257,0.302,"",0.534,""
+M20 (S3),ASP → PRO,34,2,2,6.35 (2),0.042,0.235a,"",0.904,""
+NK3 (S3),SFE → PRO,34,2,2,6.61 (2),0.037,0.060,"",0.822,""
+NK4 (S3),FV → PRO,34,3,2,3.05 (3),0.384,0.446,"",0.110,""
+NK5 (S3),OBF → PRO,34,3,2,6.84 (3),0.077,0.208,"",0.264,""
+"Annual series, 1990–2023. Toda–Yamamoto: vector autoregressions in levels with p lags (Schwarz criterion, maximum 3) and dmax untested extra lags, break terms by rule (specification S1); S3, dmax capped at 2 where a series was classified above I(2). MWALD, modified Wald statistic. Bootstrap p, leveraged residual bootstrap under the null (10,000 replications). Holm adjustment over the primary family (M1–M5, M7–M10). Reverse, the same test from the outcome to the exposure. X → Y | Z, Z in the model as a conditioning variable."
+"ARDL βLR, long-run coefficient with delta-method 95% CI; not applicable where the dependent series was I(0) or a series was above I(2)."
+"Age–period panel of calibrated obesity and maternal hypertensive disorders per 1000 live births (M18; 49 cells, 10 birth cohorts): β = −0.194 (95% CI −0.533 to 0.217), wild cluster bootstrap p = 0.313."
+"a Wild bootstrap with Rademacher weights. b The bootstrap bounds test does not support a level relationship."

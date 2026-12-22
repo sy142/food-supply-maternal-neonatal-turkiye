@@ -1,0 +1,25 @@
+﻿Group,Percentage eating the food every day 2014,Percentage eating the food every day 2019,Percentage eating the food every day 2025,"2019–2025, pp (95% CI) Change","2019–2025, pp (95% CI) Difference in change","2014–2025, pp (95% CI) Change"
+Vegetables or salad every day,"","","","","",""
+All women,61.7,57.0,32.5,−24.5 (−26.8 to −22.1),"",−29.1 (−31.3 to −26.9)
+Education,"","","","","",""
+Primary or less,56.2,50.6,24.2,−26.4 (−29.8 to −23.0),Reference,−32.0 (−35.2 to −28.9)
+Secondary,64.5,58.7,33.5,−25.2 (−28.4 to −22.0),+1.2 (−3.1 to 5.4),−31.0 (−34.1 to −27.9)
+Higher,69.5,63.3,37.8,−25.5 (−29.4 to −21.6),+0.9 (−4.1 to 5.9),−31.7 (−35.8 to −27.6)
+Household income position,"","","","","",""
+Bottom-third midpoint,55.2,50.4,27.7,−22.7 (−26.1 to −19.3),Reference,−27.5 (−30.8 to −24.3)
+Median,61.8,57.2,32.5,−24.7 (−26.9 to −22.4),−2.0 (−4.6 to 0.6),−29.3 (−31.5 to −27.1)
+Top-third midpoint,67.9,63.7,37.7,−26.0 (−29.5 to −22.4),−3.3 (−8.5 to 2.0),−30.2 (−33.7 to −26.8)
+Fruit every day,"","","","","",""
+All women,46.3,44.8,26.5,−18.3 (−20.6 to −16.1),"",−19.8 (−21.9 to −17.7)
+Education,"","","","","",""
+Primary or less,39.9,38.1,19.6,−18.5 (−21.7 to −15.3),Reference,−20.3 (−23.2 to −17.4)
+Secondary,50.3,47.8,27.4,−20.4 (−23.6 to −17.2),−1.8 (−6.0 to 2.3),−22.9 (−25.9 to −19.9)
+Higher,55.5,48.8,30.7,−18.1 (−21.9 to −14.2),+0.5 (−4.4 to 5.3),−24.8 (−28.9 to −20.7)
+Household income position,"","","","","",""
+Bottom-third midpoint,38.0,39.6,22.5,−17.1 (−20.3 to −14.0),Reference,−15.5 (−18.4 to −12.5)
+Median,46.3,44.7,26.5,−18.3 (−20.4 to −16.1),−1.1 (−3.5 to 1.2),−19.8 (−21.9 to −17.7)
+Top-third midpoint,54.8,49.9,30.8,−19.1 (−22.5 to −15.6),−1.9 (−6.9 to 3.0),−23.9 (−27.3 to −20.6)
+"Türkiye Health Survey, women aged 15–49 years (2014, n = 6826; 2019, n = 5836; 2025, n = 6917). Every day, the response once a day or more. Percentages are age-standardized to the WHO world standard population for ages 15–49 years (seven five-year groups) and weighted with the survey's person weights; 95% CIs account for clustering of women within households. pp, percentage points; changes are differences in percentage points. 95% CIs reflect sampling error only."
+"Survey methods differed between years (Table S2): in 2019 the Turkish question text began to exclude fruit juice, vegetable juice and soups explicitly and fieldwork moved from August–October to September–December; in 2022 the response codes were renumbered. 2019–2025 is the main comparison because the question text and fieldwork months were the same; 2014 is shown as the starting level."
+"Education and income rows: survey-weighted logistic regression of eating the food every day on survey year, five-year age group, the group and the year × group interaction, pooled over the five surveys 2014–2025; percentages are model predictions standardized to the same age distribution, with delta-method 95% CIs. Difference in change, change in the group minus change in the reference group. Year × education, joint Wald test of the year × education terms on the logit scale: 2019, 2022 and 2025, 4 df, p = 0.227 (vegetables) and p = 0.177 (fruit); all five surveys, 8 df, p = 0.408 and p = 0.416; n = 33,104."
+"Household income position: the midpoint of the woman's household income band in the weighted income distribution of women aged 15–49 years in the same survey (0 lowest, 1 highest), entered as one linear term per survey year; the three rows are predictions at 1/6, 1/2 and 5/6 on that line, not separate groups. Income bands in nominal Turkish lira, five in 2014 and 2016 and twenty from 2019. For 2019, household income is taken from the Turkish-language release of the microdata, which records it for every household member. Year × income, joint Wald test on the logit scale: 2019, 2022 and 2025, 2 df, p = 0.181 (vegetables) and p = 0.088 (fruit); surveys 2014, 2016, 2019, 2022, 2025, 4 df, p = 0.247 and p < 0.001; n = 33,103."

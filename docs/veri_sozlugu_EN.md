@@ -1,6 +1,6 @@
 # Data dictionary for the aggregated CSV outputs
 
-**What these files are.** This dictionary describes the CSV outputs of the analysis package (food supply transition and maternal and neonatal disease burden, Türkiye, 1990–2023). All files are aggregated outputs: annual national series, test statistics, model specifications, simulation results and survey-weighted estimates for survey waves, age groups or birth cohorts. They contain no individual-level data; person-level survey derivatives are not part of the shared package. Covered: every CSV directly in `Results/`, `Results/Supplementary/` and `Results/denetim/` (audit files), except the article tables `Table*.csv` and `TableS*.csv`, which are already in English. Files are written by R `data.table::fwrite`: UTF-8 with byte-order mark, comma-separated, decimal point, empty field = missing (NA), logical values `TRUE`/`FALSE`. The producing function is given for each file (`Codes/analiz.R` calls all of them).
+**What these files are.** This dictionary describes the CSV outputs of the analysis package (food supply, consumption and obesity in women, and maternal and neonatal disease burden, Türkiye, 1990–2025). All files are aggregated outputs: annual national series, test statistics, model specifications, simulation results and survey-weighted estimates for survey waves, age groups or birth cohorts. They contain no individual-level data; person-level survey derivatives are not part of the shared package. Covered: every CSV directly in `Results/`, `Results/Supplementary/` and `Results/denetim/` (audit files), except the article tables `Table*.csv` and `TableS*.csv`, which are already in English. Files are written by R `data.table::fwrite`: UTF-8 with byte-order mark, comma-separated, decimal point, empty field = missing (NA), logical values `TRUE`/`FALSE`. The producing function is given for each file (`Codes/analiz.R` calls all of them).
 
 **How to read the Turkish codes.** Column names and some coded values are Turkish (mostly ASCII spelling; a few keep Turkish letters, e.g. `kpss_durağan`). Every column is translated in the file sections below; coded values are translated in the "Unit / values" column or in the shared code tables (Section A). Recurring words: *seri* series, *yil* year, *dalga* survey wave, *yas* age, *kohort* birth cohort, *fark* difference (or first difference), *alt*/*ust* lower/upper bound, *sayi* count, *oran* ratio, *pay* share, *yuzde* percent, *ort* mean, *toplam* total, *kirilma* break, *sinama* test, *istatistik* statistic, *kritik* critical value, *red* rejected, *gecti* passed, *durum* status, *neden* reason, *senaryo* scenario, *belirleme* specification, *belirleyici* deterministic terms, *tekrar* replications, *tohum* random seed, *ters* reverse direction, *yon* direction, *beklenen* expected, *aile* test family, *hipotez* hypothesis, *kaynak* source, *birim* unit, *eksik* missing, *gecerli* valid, *isaret* flag, *kalibre* calibrated, *oz bildirim* self-reported.
 
@@ -1417,3 +1417,34 @@ Per-simulation results of `urb_boyut_testi.csv`; 1000 rows.
 | `urb` | URB p | 0–1; empty when the generating process was unstable |
 | `q` | q chosen by the Schwarz criterion | 1–3 |
 | `kok` | Largest root of the URB generating process | modulus |
+
+---
+
+## E. Files of the descriptive analysis (`Results/article/`, `Figures/figur_verileri/article/`)
+
+The tables in `Results/article/` (`Table1.csv`, `Table2.csv`, `Supplementary/TableS1.csv`–`TableS12.csv`) have English column names and end with their notes. In the other files these codes are used:
+
+| Code | Meaning |
+|---|---|
+| `dalga`, `yil` | survey wave; calendar year |
+| `besin` | food: `sebze` vegetables or salad, `meyve` fruit |
+| `kat` | answer: `her_gun` every day, `h4_6` 4–6 times a week, `h1_3` 1–3 times a week, `h_az` less than once a week, `hic` never |
+| `egt` | education: 1 primary or less, 2 secondary, 3 higher |
+| `yas_grup` | five-year age group |
+| `grup` | food group: `tahil` cereals, `nisastali_kok` starchy roots, `seker` sugar and sweeteners, `baklagil` pulses, `kuruyemis` tree nuts, `yagli_tohum` oil crops, `bitkisel_yag` vegetable oils, `sebze` vegetables, `meyve` fruits, `et` meat, `sakatat` offals, `hayvansal_yag` animal fats, `sut` milk (excluding butter), `yumurta` eggs, `balik` fish and seafood, `diger` other items, `toplam` total |
+| `yuzde`, `alt`, `ust` | percentage and the limits of its 95% confidence interval |
+
+| File | Columns |
+|---|---|
+| `fig1_bilesim_yillik.csv` | `kcal`: energy supply of the food group, kcal/capita/day, by year |
+| `fig1_degisim.csv` | `bas`, `orta`, `son`: means of 1990–1992, 2010–2012 and 2021–2023; `d1`, `d2`, `d`: changes between the first and second, second and third, and first and third means (kcal/capita/day) |
+| `fig1_obezite_fv.csv` | `OBF`, `OBF_alt`, `OBF_ust`: age-standardized obesity in women aged 20 years or older with 95% credible interval (%); `FV`: fruit and vegetable supply (g/capita/day) |
+| `fig2_dagilim.csv` | age-standardized distribution of the answers; `isaret`: `işaretli`, based on 20–50 women |
+| `fig2_egitim.csv` | age-standardized percentage eating the food every day by education |
+| `fig3_gunluk_std.csv` | age-standardized percentage eating the food every day |
+| `fig3_dogum_obezite.csv` | obesity per 100 live births: `kal` calibrated, `oz` self-reported, each with `_alt` and `_ust` |
+| `fig3_dogum_tuketim.csv` | women eating the food every day per 100 live births |
+| `fig3_yas_ozgu.csv` | calibrated obesity by age group (%) |
+| `boy_kilo_2019_2025.csv` | `n_kadin` women; `eksik_boy_kilo_yuzde`, `aralik_disi_yuzde` percentage with missing and with out-of-range height or weight (`<20`, fewer than 20 women); `boy_cm` height, `kilo_kg` weight, `bki` body mass index, `obez_oz_yuzde` self-reported obesity (%); `_se` standard error |
+| `kapi_article.csv` | check of values: `kaynak` source, `buyukluk` quantity, `beklenen` expected, `bulunan` found, `gecti` passed (`tolerans`, tolerance) |
+| `Girdi/hicp_eurostat.csv` | harmonized index of consumer prices, Türkiye: `coicop` item code, `item`, `month`, `index_2015_100` |
