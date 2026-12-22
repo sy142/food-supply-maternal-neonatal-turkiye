@@ -22,3 +22,7 @@ lnPTBr,1,"d=0: ADF/KPSS çelişkili; ZA=TRUE, DF-GLS=FALSE, LS=TRUE; çoğunluk 
 lnCHE,2,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön) | d=2: ADF ve KPSS uyumlu (durağan)",2005;2017
 lnNEO28,0,d=0: ADF ve KPSS uyumlu (durağan),2004;2017
 lnPTB28,0,d=0: ADF ve KPSS uyumlu (durağan),2003;2017
+lnHDPt,1,d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (durağan),2001;2017
+lnNEOt,0,d=0: ADF ve KPSS uyumlu (durağan),2010;2017
+lnPTBt,0,d=0: ADF ve KPSS uyumlu (durağan),2011;2017
+lgOBF2049,3,"d=0: ADF ve KPSS uyumlu (birim kök) | d=1: ADF ve KPSS uyumlu (birim kök) | d=2: ADF/KPSS çelişkili; ZA=FALSE, DF-GLS=FALSE, LS=FALSE; çoğunluk 1/4 -> birim kök (ihtiyatlı yön)",2004;2015

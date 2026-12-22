@@ -183,7 +183,7 @@ $$
 \end{gathered}
 $$
 
-Sensitivity analysis for M3 (both directions), NK5 and M10: each series is differenced by its decided integration order ($d_j \le 2$), the constant, trend and break terms of each equation, $\mathbf{D}^{+}_t = (1,\ t,\ \mathbf{D}_t^{\prime})^{\prime}$, are differenced by the order of its dependent series ($\Delta^{d_Y}\mathbf{D}^{+}_t$, $\Delta^{d_X}\mathbf{D}^{+}_t$; zero or collinear columns dropped), $q \le 3$ is chosen by the Schwarz criterion on the common sample, the outcome equation excludes the exposure lags, and the bootstrap series are integrated ($\Delta^{-d}$, $d$-fold summation) from the observed initial values; MWALD$^{*}$ uses the locked S1 specification (B = 5000) and the test is not applied when the restricted companion matrix has a root of modulus 1 or more; Table S6.
+Sensitivity analysis for M3 (both directions), NK5 and M10: each series is differenced by its decided integration order ($d_j \le 2$), the constant, trend and break terms of each equation, $\mathbf{D}^{+}_t = (1,\ t,\ \mathbf{D}_t^{\prime})^{\prime}$, are differenced by the order of its dependent series ($\Delta^{d_Y}\mathbf{D}^{+}_t$, $\Delta^{d_X}\mathbf{D}^{+}_t$; zero or collinear columns dropped), $q \le 3$ is chosen by the Schwarz criterion on the common sample, the outcome equation excludes the exposure lags, and the bootstrap series are integrated ($\Delta^{-d}$, $d$-fold summation) from the observed initial values; MWALD$^{*}$ uses the S1 specification (B = 5000) and the test is not applied when the restricted companion matrix has a root of modulus 1 or more; Table S6.
 
 **Wild bootstrap weights.**
 
@@ -251,7 +251,7 @@ y_t = c + \sum_{i=1}^{p} \varrho_i\, y_{t-i} + \sum_{j=0}^{q} \boldsymbol{\varsi
 \end{gathered}
 $$
 
-Case III (unrestricted constant, no trend; case IV adds a trend restricted to the long-run relation); $p$ and $q$ chosen by the Schwarz criterion up to 2; Table 4 and Table S7.
+Case III (unrestricted constant, no trend; case IV adds a trend restricted to the long-run relation); $p$ and $q$ chosen by the Schwarz criterion up to 2; Table S7.
 
 **Bounds tests, long-run coefficient and delta-method variance.**
 
@@ -264,7 +264,7 @@ H^{F}_0\colon \rho = 0,\ \boldsymbol{\theta} = \mathbf{0},\\
 \end{gathered}
 $$
 
-$\theta_1$ is the coefficient of the food supply exposure; the F and t statistics are compared with exact small-sample bounds (models without break dummies) or bootstrap distributions (models with break dummies); Table 4.
+$\theta_1$ is the coefficient of the food supply exposure; the F and t statistics are compared with exact small-sample bounds (models without break dummies) or bootstrap distributions (models with break dummies); Section 3.3 of the main text and Table S7.
 
 **Bootstrap bounds test (McNown, Sam and Goh).**
 
@@ -276,7 +276,7 @@ $$
 \end{gathered}
 $$
 
-The conditional model is estimated under $\rho = 0$ and $\boldsymbol{\theta} = \mathbf{0}$, the regressors follow a marginal VAR in differences ($L_A = \max(p, q)$), residual pairs are resampled jointly (B = 5000); bootstrap p of the F test in Table 4, of the t test in Table S7.
+The conditional model is estimated under $\rho = 0$ and $\boldsymbol{\theta} = \mathbf{0}$, the regressors follow a marginal VAR in differences ($L_A = \max(p, q)$), residual pairs are resampled jointly (B = 5000); bootstrap p of the F and t tests in Table S7.
 
 **Gregory–Hansen models.**
 
@@ -289,7 +289,7 @@ $$
 \end{gathered}
 $$
 
-Residual-based cointegration test with one regime shift (15% trimming, critical values simulated for the sample size); models C and C/S are estimated as prespecified, C/T is shown for completeness and not estimated; Table S7.
+Residual-based cointegration test with one regime shift (15% trimming, critical values simulated for the sample size); models C and C/S belong to the main analysis, C/T is shown for completeness and not estimated; Table S7.
 
 **Weighted prevalence and direct age standardization.**
 
@@ -371,5 +371,5 @@ $$
 \end{gathered}
 $$
 
-Outcome series redrawn from log-normal distributions matched to the GBD 95% uncertainty intervals under two extreme dependence assumptions; the MWALD statistic is recomputed with the locked S1 specification (sensitivity H, Table S10).
+Outcome series redrawn from log-normal distributions matched to the GBD 95% uncertainty intervals under two extreme dependence assumptions; the MWALD statistic is computed with the S1 specification (sensitivity H, Table S10).
 

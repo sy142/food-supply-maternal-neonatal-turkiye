@@ -1,6 +1,6 @@
 # GBD döngüsellik notu: maternal ve neonatal modellerde kovaryatlar
 
-Hazırlanma ve erişim tarihi: 06.12.2026. Bütün URL'lere bu tarihte erişildi. 7. bölüm 07.12.2026'da eklendi (D1 Bölüm 3; K1–K5'ten K2'ye ve G1'e o gün yeniden erişildi).
+Hazırlanma ve erişim tarihi: 06.12.2026. Bütün URL'lere bu tarihte erişildi. 7. bölüm için K2'ye ve G1'e 07.12.2026'da yeniden erişildi.
 Ana kaynak GBD 2023'tür, çünkü klasördeki `gbd_seri_ozeti.csv` serilerin 1990–2023 yıllarını kapsadığını gösteriyor. GBD 2021 yalnız karşılaştırma için eklendi.
 
 ## 0. Kaynaklar ve sayfa gösterimi
@@ -46,7 +46,7 @@ Bu bölüm yalnız modele doğrudan giren kovaryatları gösterir. Dolaylı yoll
 
 Bu tablonun kaynakları 2. bölümden 4. bölüme kadar, model model verilmiştir.
 
-**Önemli düzeltme:** Maternal alt nedenlerin ölüm modelleri CODEm değildir. Hem GBD 2023'te hem GBD 2021'de yalnız genel maternal ölüm CODEm ile kestirildi. Kanama ve HDoP dahil alt nedenler MMR üzerinden ST-GPR ile kestirildi. Sonra bu alt neden payları CODEm'in verdiği toplam maternal ölüme ölçeklendi (K1, PDF s. 584–587).
+**Önemli not:** Maternal alt nedenlerin ölüm modelleri CODEm değildir. Hem GBD 2023'te hem GBD 2021'de yalnız genel maternal ölüm CODEm ile kestirildi. Kanama ve HDoP dahil alt nedenler MMR üzerinden ST-GPR ile kestirildi. Sonra bu alt neden payları CODEm'in verdiği toplam maternal ölüme ölçeklendi (K1, PDF s. 584–587).
 
 ---
 
@@ -269,7 +269,7 @@ Kaynak: K3, "Iron deficiency", PDF s. 325–329 (basılı s. 324–328).
 
 ## 6. Özet: Bu kovaryatlar sizin serilerinizle mekanik bir ilişki üretebilir mi?
 
-Analizdeki anemi serisi (ANE) Dünya Bankası WDI `SH.ANM.ALLW.ZS` göstergesinden alınır; bu gösterge DSÖ'nün modellenmiş anemi tahminidir (WHO GHO'daki seriyle aynı kaynak; `gho_anemi_boyutlari.csv` yalnız denetim için okundu), GBD'den değil. Kadın obezitesi serisi (OBF) NCD-RisC 2026'dan alınır (kadın, 20 yaş ve üzeri, yaşa standardize; D1 1.4'te yaşa özgü dosyadan yeniden hesaplanarak doğrulandı); GBD'nin BKİ modelinden değildir.
+Analizdeki anemi serisi (ANE) Dünya Bankası WDI `SH.ANM.ALLW.ZS` göstergesinden alınır; bu gösterge DSÖ'nün modellenmiş anemi tahminidir (WHO GHO'daki seriyle aynı kaynak; `gho_anemi_boyutlari.csv` yalnız denetim için okundu), GBD'den değil. Kadın obezitesi serisi (OBF) NCD-RisC 2026'dan alınır (kadın, 20 yaş ve üzeri, yaşa standardize; yaşa özgü dosyadan yeniden hesaplanarak doğrulandı); GBD'nin BKİ modelinden değildir.
 
 1. **FAO gıda arzı → üç sonuç serisi.**
    - **Kesin:** GBD 2023 ve GBD 2021'de, hedef modellerin hiçbirinde FAO gıda bilançosuna dayanan doğrudan kovaryat yok. Kcal, protein, yağ, meyve ve sebze kovaryatları bu modellere girmiyor. Bu durum genel maternal CODEm'i, kanama ve HDoP ST-GPR'larını, neonatal ve preterm CODEm'lerini, kanama ve HDoP DisMod'larını kapsıyor. Yani FAO ile sonuç arasındaki bir ilişki doğrudan bir FAO kovaryatından kaynaklanamaz.
@@ -323,7 +323,7 @@ Analizdeki anemi serisi (ANE) Dünya Bankası WDI `SH.ANM.ALLW.ZS` göstergesind
 
 ---
 
-## 7. HDP vaka tanımı ve modellenmiş insidans (D1 Bölüm 3; S16, K33)
+## 7. HDP vaka tanımı ve modellenmiş insidans
 
 Ek kaynak:
 
@@ -331,7 +331,7 @@ Ek kaynak:
 |---|---|---|
 | G1 | IHME, "GBD 2020 methods: maternal disorders" (16 PDF sayfası) | https://www.healthdata.org/sites/default/files/files/policy_report/2022/GBD_2020_methods_maternal_disorders.pdf |
 
-GBD 2023 eki (K2) bu turda da açıldı; aşağıdaki GBD 2023 bilgileri K2'den, GBD 2020 bilgileri G1'den.
+Bu bölüm için GBD 2023 eki (K2) yeniden açıldı; aşağıdaki GBD 2023 bilgileri K2'den, GBD 2020 bilgileri G1'den.
 
 ### 7.1 Vaka tanımı ve alt tipler
 

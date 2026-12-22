@@ -83,7 +83,7 @@ denklemleri_yaz <- function() {
             "<script>window.MathJax = {tex: {packages: {'[+]': ['ams']}, inlineMath: [['$', '$'], ['\\\\(', '\\\\)']]}, startup: {pageReady: () => MathJax.startup.defaultPageReady().then(() => { document.body.setAttribute('data-hazir', '1'); })}};</script>",
             "<script id='MathJax-script' async src='https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'></script>",
             "<style>body{font-family:Georgia,serif;max-width:1100px;margin:2em auto;} p.e{color:#333;font-weight:bold;margin-bottom:0} p.n{color:#555;font-size:90%;margin-top:0}</style></head><body>",
-            "<h2>General forms</h2>", govde(DENKLEM_GENEL), "<h2>Locked specifications</h2>",
+            "<h2>General forms</h2>", govde(DENKLEM_GENEL), "<h2>Model specifications</h2>",
             govde(lapply(kes, function(e) list(baslik = e$etiket, ltx = e$ltx))), "</body></html>")
   writeLines(enc2utf8(html), file.path(SONUC, "denklemler_onizleme.html"), useBytes = TRUE)
   invisible(TRUE)

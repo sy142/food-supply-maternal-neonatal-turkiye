@@ -31,3 +31,8 @@
 2026-12-07 14:07:47  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
 2026-12-07 14:14:39  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
 2026-12-07 14:31:15  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-22 17:12:20  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-22 17:14:18  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-22 17:20:49  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-22 17:51:43  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı
+2026-12-22 18:18:34  ciktilari_yenile.R: tablolar, figür verileri ve denklemler kayıtlı sonuçlardan yeniden yazıldı

@@ -6,14 +6,14 @@
 
 **Glossary of shared abbreviations.**
 
-- **S0, S1, S2, S3** (`belirleme`): Toda–Yamamoto specifications of the same levels VAR. S0: constant and linear trend; lag order p by the Schwarz criterion (SC), raised once by 1 if serial correlation remains. S1 (main, locked before any test was computed): S0 plus break terms admitted by a prespecified rule (sup-F of the outcome equation, Chow tests at known event years, Lee–Strazicich breaks with Bai–Perron support, outlying residual years); at most 2 level or trend shifts and 1 pulse; p of S0. S2: constant, trend and one Fourier sine–cosine pair (frequency k ∈ {1, 2, 3} minimizing the residual sum of squares); p of S0. S3: label for S1 models in which d_max was capped at 2 because a modeled series appeared above I(2); with the uncapped d_max these models are not estimable.
+- **S0, S1, S2, S3** (`belirleme`): Toda–Yamamoto specifications of the same levels VAR. S0: constant and linear trend; lag order p by the Schwarz criterion (SC), raised once by 1 if serial correlation remains. S1 (main): S0 plus break terms admitted by the break-term rule (sup-F of the outcome equation, Chow tests at known event years, Lee–Strazicich breaks with Bai–Perron support, outlying residual years); at most 2 level or trend shifts and 1 pulse; p of S0. S2: constant, trend and one Fourier sine–cosine pair (frequency k ∈ {1, 2, 3} minimizing the residual sum of squares); p of S0. S3: label for S1 models in which d_max was capped at 2 because a modeled series appeared above I(2); with the uncapped d_max these models are not estimable.
 - **DU, DT, DP**: level-shift (step) dummy, trend-shift dummy and pulse dummy; suffix = year (Table A4).
 - **MWALD**: modified Wald statistic of the Toda–Yamamoto test: the first p lags of X are jointly zero in the Y equation of a VAR(p + d_max) in levels; asymptotically χ² with p × (number of X series) degrees of freedom; inference by bootstrap under the null.
 - **d_max**: highest integration order among the series of a model, entered as extra unrestricted lags; capped at 2 (S3).
 - **ARDL**: autoregressive distributed lag model in conditional error-correction form with Pesaran–Shin–Smith bounds F and t tests (case III main, case IV sensitivity).
 - **Holm**: Holm step-down adjustment over the nine primary tests (M1–M5, M7–M10; S1, forward direction; m = 9).
 - **BH**: Benjamini–Hochberg q value (false discovery rate) for the same nine tests (Supplementary only).
-- Other abbreviations: TY, Toda–Yamamoto; p_max, maximum lag considered; SC, Schwarz (Bayesian) information criterion; AIC, Akaike information criterion; LB, live births; UI, uncertainty interval; MC SE, Monte Carlo standard error; ECM/UECM, (unrestricted) error-correction model; ADF, PP, KPSS, DF-GLS, ZA, LS, BP, GH: augmented Dickey–Fuller, Phillips–Perron, Kwiatkowski–Phillips–Schmidt–Shin, Dickey–Fuller GLS, Zivot–Andrews, Lee–Strazicich, Bai–Perron, Gregory–Hansen tests; FBS/FBSH, FAO food balance sheets (2010 methodology) and historic food balances; GBD, Global Burden of Disease 2023; WPP, UN World Population Prospects 2024; WDI, World Bank World Development Indicators; GHO, WHO Global Health Observatory; NCD-RisC, NCD Risk Factor Collaboration; UN IGME, UN Inter-agency Group for Child Mortality Estimation; MMEIG, Maternal Mortality Estimation Inter-Agency Group; THS, Türkiye Health Survey (Türkiye Sağlık Araştırması, TurkStat; Turkish abbreviation TSA, kept in file and column names such as `tsa_*`); TDHS (Turkish TNSA), Türkiye Demographic and Health Survey; TNHS (Turkish TBSA, kept in file and column names), Türkiye Nutrition and Health Survey; URB, unit-root-imposed bootstrap (correction round; `urb_*` files); HTP (Turkish SDP), Health Transformation Program; SEV, summary exposure value; BMI, body-mass index.
+- Other abbreviations: TY, Toda–Yamamoto; p_max, maximum lag considered; SC, Schwarz (Bayesian) information criterion; AIC, Akaike information criterion; LB, live births; UI, uncertainty interval; MC SE, Monte Carlo standard error; ECM/UECM, (unrestricted) error-correction model; ADF, PP, KPSS, DF-GLS, ZA, LS, BP, GH: augmented Dickey–Fuller, Phillips–Perron, Kwiatkowski–Phillips–Schmidt–Shin, Dickey–Fuller GLS, Zivot–Andrews, Lee–Strazicich, Bai–Perron, Gregory–Hansen tests; FBS/FBSH, FAO food balance sheets (2010 methodology) and historic food balances; GBD, Global Burden of Disease 2023; WPP, UN World Population Prospects 2024; WDI, World Bank World Development Indicators; GHO, WHO Global Health Observatory; NCD-RisC, NCD Risk Factor Collaboration; UN IGME, UN Inter-agency Group for Child Mortality Estimation; MMEIG, Maternal Mortality Estimation Inter-Agency Group; THS, Türkiye Health Survey (Türkiye Sağlık Araştırması, TurkStat; Turkish abbreviation TSA, kept in file and column names such as `tsa_*`); TDHS (Turkish TNSA), Türkiye Demographic and Health Survey; TNHS (Turkish TBSA, kept in file and column names), Türkiye Nutrition and Health Survey; URB, unit-root-imposed bootstrap (exploratory; `urb_*` files); HTP (Turkish SDP), Health Transformation Program; SEV, summary exposure value; BMI, body-mass index.
 
 ---
 
@@ -93,7 +93,7 @@ Hypotheses (`hipotez`): H1 energy-dense food supply precedes obesity in women; H
 
 ### A3. Scenario codes
 
-`ana` = main analysis. Sensitivity scenarios (`Codes/r_modeller.R`, `duyarlilik_senaryolari`; each uses its own locked S1 rule and forward direction only):
+`ana` = main analysis. Sensitivity scenarios (`Codes/r_modeller.R`, `duyarlilik_senaryolari`; each uses its own S1 rule and forward direction only):
 
 | Code | English meaning | Models |
 |---|---|---|
@@ -160,7 +160,7 @@ Candidate labels (`aday`) and event codes:
 | | empty | estimated (no reason needed) |
 | `bootstrap_turu` | `kalinti` | residual bootstrap (leverage-adjusted, centered residuals resampled by year across equations) |
 | | `wild` | wild bootstrap with Rademacher weights (one sign per year, shared across equations); used in S1 when the multivariate ARCH-LM test rejects |
-| `d_max_kurali` | `talimat` | d_max set by the protocol rule (highest integration order of the model's series) |
+| `d_max_kurali` | `talimat` | d_max set by the decision rule (highest integration order of the model's series) |
 | | `S3: d_max 2 ile sınırlandı (<series> I(2) üstü göründü)` | S3: d_max capped at 2 (<series> appeared above I(2)); series named: lgOBF, lgOBF2049, lnHDP, lnNEO, lnPTB, lnPRO |
 | | `sabit ortak belirleme (K87b)` | fixed common specification of the end-year scan (`BYb_yyyy`): constant and trend, p = 3, d_max = 2 |
 | `karar_belirlemesi` | `S1` | the decision uses specification S1 |
@@ -217,7 +217,7 @@ ARDL bounds-test summary for each model and ARDL analysis, including models for 
 
 ### `Results/butunlesme_dereceleri.csv`
 
-Integration order assigned to each modeled series by the prespecified decision rule, with its reasoning; 27 rows (`Codes/r_birimkok.R`, `kural_karar`).
+Integration order assigned to each modeled series by the decision rule, with its reasoning; 27 rows (`Codes/r_birimkok.R`, `kural_karar`).
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -284,7 +284,7 @@ H6 bridge panel (age group × survey wave cells, 2008–2022): association of ca
 | `n` | Number of cells | count (42 in J4) |
 | `B` | Number of valid bootstrap replications | 9999; empty for J3 |
 | `duzeltme_payi` | J3 only: share of the within (fixed-effects) variance of the regressor attributed to cell sampling error | proportion |
-| `ga_alt_t` | Lower limit of the earlier symmetric bootstrap-t 95% interval (kept for comparison) | as `beta`; empty for J3 and the comparison row |
+| `ga_alt_t` | Lower limit of the symmetric bootstrap-t 95% interval (shown for comparison) | as `beta`; empty for J3 and the comparison row |
 | `ga_ust_t` | Upper limit of the symmetric bootstrap-t interval | as `beta` |
 | `aralik_yontemi` | Interval method | `test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)` test inversion (wild cluster bootstrap, Webb weights, common draw matrix); for the comparison row the `fwildclusterboot` version and settings |
 
@@ -317,7 +317,7 @@ Classification of the primary hypotheses by criteria (i)–(iv), one row per pri
 
 ### `Results/model_belirlemeleri.csv`
 
-Locked Toda–Yamamoto specifications (S0, S1, S2) of the main models, written before any MWALD statistic was computed; 55 rows (`Codes/r_ty.R`, `model_belirle` and `belirleme_satiri`; lock record in `denetim/belirleme_kilidi.csv`).
+Toda–Yamamoto specifications (S0, S1, S2) of the main models, written with an MD5 checksum before the MWALD step of the run; 55 rows (`Codes/r_ty.R`, `model_belirle` and `belirleme_satiri`; lock record in `denetim/belirleme_kilidi.csv`).
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -350,7 +350,7 @@ Locked Toda–Yamamoto specifications (S0, S1, S2) of the main models, written b
 | `karar_belirlemesi` | Specification used for the decision (Table A5) | `S1`; `S3 (S1 kestirilemez: I(2) üstü seri)` |
 | `tani_durumu` | S1 diagnostics status (Table A5) | `sağlıyor`, `tanıları sağlamıyor` |
 | `notlar` | Notes | `S0: ardışık bağımlılık -> p 2'den 3'e` S0: serial correlation, p raised from 2 to 3; `kukla serbestlik sınırı nedeniyle düşürüldü: <term>` dummy dropped because of the degrees-of-freedom limit: <term>; several notes separated by `; `; empty = none |
-| `kilit_zamani` | Lock time (local time of the analysis computer) | `2026-12-06 20:43:00` |
+| `kilit_zamani` | Lock time (local time of the analysis computer) | `2026-12-07 12:48:48` |
 
 ### `Results/seriler.csv`
 
@@ -635,7 +635,7 @@ Full unit-root, stationarity and structural-break results for each modeled serie
 
 ### `Results/Supplementary/birim_kok_pencere.csv`
 
-Unit-root and break tests recomputed inside each window of the windowed scenarios and of the end-year scan (correction round, every step inside the window); 201 rows (`Codes/r_ty.R`, `pencere_birim_kok`). Columns `seri` to `hesaplanamadi` as in `birim_kok.csv`.
+Unit-root and break tests recomputed inside each window of the windowed scenarios and of the end-year scan (every step inside the window); 201 rows (`Codes/r_ty.R`, `pencere_birim_kok`). Columns `seri` to `hesaplanamadi` as in `birim_kok.csv`.
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -764,7 +764,7 @@ Test for a level shift at the 2010 junction of the two FAO series, in three cand
 |---|---|---|
 | `seriler` | Series version | `ana` merged series (historic years scaled); `olceksiz` unscaled series (scenario B1) |
 | `seri` | Series (Table A1) | lnDES, SFE, lgSFE, lnASP, lnFV |
-| `bicim` | Test form | `karar` decision form (used by the S1 rule); `gecikmeli` lagged form (used in an earlier run); `statik` static form |
+| `bicim` | Test form | `karar` decision form (used by the S1 rule); `gecikmeli` lagged form (shown for comparison); `statik` static form |
 | `sinama` | Regression of the test | English text: `Δy on constant and 2010 pulse (level shift in y)`; `y on constant, trend, y(t−1), DU2010 (used in the 19:04 run)`; `y on constant, trend, DU2010` |
 | `T` | Years | 34 |
 | `theta` | Coefficient of the 2010 term (pulse in Δy, or DU2010) | model scale |
@@ -934,7 +934,7 @@ End-year scan of M3 (both directions) and NK5 (forward), descriptive (Figure S3)
 
 ### `Results/Supplementary/model_belirlemeleri_duyarlilik.csv`
 
-Locked specifications of all sensitivity-scenario models (same structure as `model_belirlemeleri.csv`, 5000 bootstrap replications planned); 104 rows (`Codes/r_ty.R`, `belirleme_satiri`).
+Specifications of all sensitivity-scenario models (same structure as `model_belirlemeleri.csv`, 5000 bootstrap replications planned); 104 rows (`Codes/r_ty.R`, `belirleme_satiri`).
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -967,7 +967,7 @@ Locked specifications of all sensitivity-scenario models (same structure as `mod
 | `karar_belirlemesi` | Specification used for the decision (Table A5) | `S1`; `S3 (S1 kestirilemez: I(2) üstü seri)`; empty |
 | `tani_durumu` | S1 diagnostics status (Table A5) | `sağlıyor`, `tanıları sağlamıyor`; empty |
 | `notlar` | Notes | `S0: ardışık bağımlılık -> p 1'den 2'e` / `2'den 3'e` / `3'den 4'e` S0: serial correlation, p raised from 1 to 2 / 2 to 3 / 3 to 4; `kukla serbestlik sınırı nedeniyle düşürüldü: <term>` dummy dropped because of the degrees-of-freedom limit; several notes separated by `; ` |
-| `kilit_zamani` | Lock time | `2026-12-06 20:43:00` |
+| `kilit_zamani` | Lock time | `2026-12-07 12:48:48` |
 
 ### `Results/Supplementary/ncd_kadin_20_49_yas.csv`
 
@@ -1092,7 +1092,7 @@ Self-reported obesity prevalence and mean BMI by THS wave and age group; 56 rows
 
 ### `Results/Supplementary/urb_belirlemeleri.csv`
 
-Specification of the unit-root-imposed bootstrap (URB) for M3, NK5 and M10, locked with the other specifications before any MWALD was computed: candidate lag orders q = 1–3 of the VAR in differences, with the Schwarz criterion and the largest root of the restricted generating process for each direction; 18 rows (`Codes/r_ty.R`, `urb_belirle`; lock in `denetim/belirleme_kilidi.csv`).
+Specification of the unit-root-imposed bootstrap (URB) for M3, NK5 and M10, recorded with the other specifications before the MWALD step of the run: candidate lag orders q = 1–3 of the VAR in differences, with the Schwarz criterion and the largest root of the restricted generating process for each direction; 18 rows (`Codes/r_ty.R`, `urb_belirle`; lock in `denetim/belirleme_kilidi.csv`).
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -1109,7 +1109,7 @@ Specification of the unit-root-imposed bootstrap (URB) for M3, NK5 and M10, lock
 
 ### `Results/Supplementary/urb_bootstrap.csv`
 
-URB test results: MWALD of the locked S1 specification in levels, with bootstrap samples generated under the unit-root restriction; 4 rows (`Codes/r_ty.R`, `urb_sinama`; 5000 replications). Columns `T` to `kritik_95` as in `toda_yamamoto.csv`.
+URB test results: MWALD of the S1 specification in levels, with bootstrap samples generated under the unit-root restriction; 4 rows (`Codes/r_ty.R`, `urb_sinama`; 5000 replications). Columns `T` to `kritik_95` as in `toda_yamamoto.csv`.
 
 | Column | Meaning | Unit / values |
 |---|---|---|
@@ -1164,15 +1164,15 @@ Age-specific modeled incident events of maternal hypertensive disorders per 1000
 
 ### `Results/denetim/belirleme_kilidi.csv`
 
-Lock record: MD5 checksums and times of the locked specification files, and the time MWALD computation started; 4 rows (`Codes/r_modeller.R`, `belirleme_kilitle`; `Codes/analiz.R`, stage 4c).
+Lock record: MD5 checksums and times of the locked specification files, and the time MWALD computation started; 4 rows (`Codes/r_modeller.R`, `belirleme_kilitle`; `Codes/analiz.R`, stage 4a).
 
 | Column | Meaning | Unit / values |
 |---|---|---|
-| `etiket` | Record | `ana` main specifications locked; `duyarlılık` sensitivity specifications locked; `MWALD başladı` MWALD computation started |
-| `dosya` | Locked file | `model_belirlemeleri.csv`, `model_belirlemeleri_duyarlilik.csv`; empty for the MWALD row |
+| `etiket` | Record | `ana` main specifications locked; `duyarlılık` sensitivity specifications locked; `birim kökü dayatılmış bootstrap (D1 2.1)` URB specifications locked; `MWALD başladı` MWALD computation started |
+| `dosya` | Locked file | `model_belirlemeleri.csv`, `model_belirlemeleri_duyarlilik.csv`, `urb_belirlemeleri.csv`; empty for the MWALD row |
 | `md5` | MD5 checksum of the locked file | 32-character hash; empty for the MWALD row |
-| `kilit_zamani` | Time of the record (local time) | `2026-12-06 20:43:00`, `2026-12-06 20:47:22` |
-| `mwald_hesaplandi_mi` | Had any MWALD been computed at this record? | FALSE in the lock rows; TRUE in the MWALD row |
+| `kilit_zamani` | Time of the record (local time) | `2026-12-07 12:48:48`, `2026-12-07 13:00:13` |
+| `mwald_hesaplandi_mi` | Had MWALD been computed in this run at the time of the record? | FALSE in the lock rows; TRUE in the MWALD row |
 
 ### `Results/denetim/bootstrap_birim_test.csv`
 
@@ -1403,7 +1403,7 @@ Size of the URB test under the M3 structure: two spline-smoothed independent ran
 | `kararsiz_pay` | Share of simulations with an unstable URB generating process | proportion |
 | `mc_se_bootstrap`, `mc_se_urb` | Monte Carlo SEs of `ret_bootstrap` and `ret_urb` | proportion |
 | `q1`, `q2`, `q3` | Share of simulations in which the Schwarz criterion chose q = 1, 2, 3 | proportion |
-| `olcut` | Prespecified acceptance criterion | `Bradley serbest ölçütü: 0.025–0.075` Bradley's liberal criterion |
+| `olcut` | Acceptance criterion | `Bradley serbest ölçütü: 0.025–0.075` Bradley's liberal criterion |
 | `urb_olcutte` | `ret_urb` within the criterion | TRUE/FALSE |
 
 ### `Results/denetim/urb_boyut_testi_ham.csv`

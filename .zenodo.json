@@ -1,7 +1,7 @@
 {
-  "title": "Food supply, obesity in women and maternal and neonatal burden in Türkiye, 1990–2023: bootstrap Toda–Yamamoto tests on modeled estimates (code and aggregated outputs)",
+  "title": "Stable energy supply, rising obesity in women: maternal and neonatal outcomes and nutrition policy for pregnancy in Türkiye, 1990–2023 (code and aggregated outputs)",
   "upload_type": "software",
-  "description": "<p>Analysis code (R and Python) and aggregated outputs of a single-country ecological time-series study of Türkiye, 1990–2023. The study tests whether national food supply (FAO food balance sheets) and obesity in women (NCD Risk Factor Collaboration) preceded the burden of maternal hypertensive disorders, maternal hemorrhage and neonatal deaths per live birth (GBD 2023, UN WPP 2024), with bootstrap Toda–Yamamoto tests, ARDL bounds tests, a negative control outcome, size and power simulations and a synthetic-cohort bridge from eight waves of the Türkiye Health Survey (2008–2025). The repository contains no microdata.</p>",
+  "description": "<p>Analysis code (R and Python) and aggregated outputs of a national time-series study of Türkiye, 1990–2023, that asks where nutrition policy for pregnancy could act. It relates national food supply (FAO food balance sheets) and obesity in women (NCD Risk Factor Collaboration) to maternal hypertensive disorders, maternal hemorrhage and neonatal deaths per live birth (GBD 2023, UN WPP 2024), and describes the weight and the daily fruit and vegetable consumption of women aged 15–49 years in eight waves of the Türkiye Health Survey (2008–2025). Temporal precedence was tested with bootstrap Toda–Yamamoto and ARDL bounds tests, with a negative control outcome and simulations of size and power. The repository contains no microdata.</p>",
   "creators": [
     {
       "name": "Sayan, Sena",
@@ -10,25 +10,26 @@
     },
     {
       "name": "Yılmaz, Salim",
-      "affiliation": "Acıbadem Mehmet Ali Aydınlar University, Istanbul, Türkiye",
+      "affiliation": "Department of Healthcare Management, Faculty of Health Sciences, Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye",
       "orcid": "0000-0003-2405-5084"
     },
     {
       "name": "Günal, Ahmet Murat",
-      "affiliation": "Haliç University, Istanbul, Türkiye",
+      "affiliation": "Department of Nutrition and Dietetics, Faculty of Health Sciences, Haliç University, Istanbul, Türkiye",
       "orcid": "0000-0001-9109-1080"
     }
   ],
   "keywords": [
+    "nutrition policy",
+    "maternal obesity",
+    "fruit and vegetable consumption",
     "hypertensive disorders of pregnancy",
     "neonatal mortality",
     "preterm birth",
-    "maternal obesity",
+    "food supply",
     "food balance sheets",
     "Global Burden of Disease",
     "Toda–Yamamoto",
-    "bootstrap",
-    "negative control",
     "Türkiye"
   ],
   "license": "MIT",

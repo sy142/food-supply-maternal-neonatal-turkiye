@@ -272,9 +272,42 @@
         "son_yil": 2023,
         "son": 1.51,
         "y2008": 2.15
+      },
+      "OBF2049": {
+        "ilk_yil": 1990,
+        "ilk": 22.206167,
+        "son_yil": 2023,
+        "son": 25.831056,
+        "y2008": 28.348312
+      },
+      "HDPt": {
+        "ilk_yil": 1995,
+        "ilk": 173.60898,
+        "son_yil": 2023,
+        "son": 176.41775,
+        "y2008": 244.32216
+      },
+      "NEOt": {
+        "ilk_yil": 1995,
+        "ilk": 21.180706,
+        "son_yil": 2023,
+        "son": 5.0031629,
+        "y2008": 10.687682
+      },
+      "PTBt": {
+        "ilk_yil": 1995,
+        "ilk": 14.596112,
+        "son_yil": 2023,
+        "son": 2.8749557,
+        "y2008": 6.5260143
       }
     }
   },
+  "ncd_obf_yas_kontrolu": {
+    "en_buyuk_mutlak_fark_20arti": 7.7861721e-08,
+    "en_buyuk_mutlak_fark_18arti": 1.5722715
+  },
+  "obf_gho_modelde": false,
   "hdp_sicramalar": {
     "HDP per 1000 births, age 15-19": [2007, 2008, 2009, 2010],
     "HDP per 1000 births, age 20-24": [2018, 2019, 2021, 2022],
@@ -284,6 +317,16 @@
     "HDP per 1000 live births": [2002, 2003, 2018]
   },
   "tsa": {
+    "obez_std_kalibre_2049": {
+      "2008": 28.901271,
+      "2010": 30.645452,
+      "2012": 30.405722,
+      "2014": 32.418856,
+      "2016": 31.14169,
+      "2019": 31.438491,
+      "2022": 29.270322,
+      "2025": 31.936102
+    },
     "kadin_1549": {
       "2008": 5732,
       "2010": 5598,
@@ -347,38 +390,61 @@
     "phi_serbest": 1.4570139
   },
   "h6": {
+    "Ana: fwildclusterboot::boottest() karşılaştırması": {
+      "beta": -0.19395423572266,
+      "se": 0.162606315490579,
+      "p_wild": 0.313531353135314,
+      "ga_alt": -0.54149928245557,
+      "ga_ust": 0.209481271307802,
+      "G": 10,
+      "n": 49,
+      "B": 9999,
+      "duzeltme_payi": null,
+      "ga_alt_t": null,
+      "ga_ust_t": null,
+      "aralik_yontemi": "fwildclusterboot 0.14.3 boottest (Webb, impose_null, test tersine çevirme; sabit etkiler kukla değişkenle, çünkü boottest ağırlıklı sabit etki kestirimini desteklemiyor)"
+    },
     "Ana: kalibre (φ = 1), ters varyans ağırlıklı": {
       "beta": -0.19395423572299,
       "se": 0.162606315467682,
       "p_wild": 0.313,
-      "ga_alt": -0.567196027141426,
-      "ga_ust": 0.179287555695447,
+      "ga_alt": -0.532960961672431,
+      "ga_ust": 0.217142423153921,
       "G": 10,
       "n": 49,
       "B": 9999,
-      "duzeltme_payi": null
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.567196027148366,
+      "ga_ust_t": 0.179287555702387,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
     },
     "J1: kalibrasyonsuz öz bildirim": {
       "beta": -0.181008970293473,
       "se": 0.180265400083451,
       "p_wild": 0.4431,
-      "ga_alt": -0.614867287030888,
-      "ga_ust": 0.252849346443942,
+      "ga_alt": -0.592046182355857,
+      "ga_ust": 0.261848924765514,
       "G": 10,
       "n": 49,
       "B": 9999,
-      "duzeltme_payi": null
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.614867287030887,
+      "ga_ust_t": 0.25284934644394,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
     },
     "J2: serbest φ kalibrasyonu": {
       "beta": -0.133117626942008,
       "se": 0.111602444578605,
       "p_wild": 0.313,
-      "ga_alt": -0.389286621473258,
-      "ga_ust": 0.123051367589242,
+      "ga_alt": -0.365789889613543,
+      "ga_ust": 0.149032071429128,
       "G": 10,
       "n": 49,
       "B": 9999,
-      "duzeltme_payi": null
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.389286621472714,
+      "ga_ust_t": 0.123051367588698,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
     },
     "J3: ölçüm hatası düzeltmeli (Deaton)": {
       "beta": -0.849466442480901,
@@ -389,29 +455,52 @@
       "G": 10,
       "n": 49,
       "B": null,
-      "duzeltme_payi": 0.771675223383118
+      "duzeltme_payi": 0.771675223383118,
+      "ga_alt_t": null,
+      "ga_ust_t": null,
+      "aralik_yontemi": null
     },
     "J4: 2008 dalgası dışlanmış": {
       "beta": -0.0943145518297147,
       "se": 0.194982457504285,
       "p_wild": 0.7373,
-      "ga_alt": -0.518152664047295,
-      "ga_ust": 0.329523560387866,
+      "ga_alt": -0.573387336526207,
+      "ga_ust": 0.396496869434209,
       "G": 10,
       "n": 42,
       "B": 9999,
-      "duzeltme_payi": null
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.518152663956199,
+      "ga_ust_t": 0.329523560296769,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
     },
     "J5: TNSA 2008 (anneler) çapası eklenmiş": {
       "beta": -0.213707385340459,
       "se": 0.157238862831757,
       "p_wild": 0.2513,
-      "ga_alt": -0.588780504952104,
-      "ga_ust": 0.161365734271186,
+      "ga_alt": -0.541342133313141,
+      "ga_ust": 0.196744924850101,
       "G": 10,
       "n": 49,
       "B": 9999,
-      "duzeltme_payi": null
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.58878050489915,
+      "ga_ust_t": 0.161365734218232,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
+    },
+    "J6: WPP doğum sayısıyla ağırlıklı": {
+      "beta": -0.021296393794779,
+      "se": 0.142926196141027,
+      "p_wild": 0.8869,
+      "ga_alt": -0.306150487946285,
+      "ga_ust": 0.327518023673301,
+      "G": 10,
+      "n": 49,
+      "B": 9999,
+      "duzeltme_payi": null,
+      "ga_alt_t": -0.353380916298166,
+      "ga_ust_t": 0.310788128708608,
+      "aralik_yontemi": "test tersine çevirme (wild küme bootstrap, Webb, ortak çekiliş matrisi)"
     }
   },
   "egilim": {
@@ -575,7 +664,11 @@
     "lnPTBr": 1,
     "lnCHE": 2,
     "lnNEO28": 0,
-    "lnPTB28": 0
+    "lnPTB28": 0,
+    "lnHDPt": 1,
+    "lnNEOt": 0,
+    "lnPTBt": 0,
+    "lgOBF2049": 3
   },
   "duzlestirme_benzetimi": {
     "I(1) spline": {
@@ -687,6 +780,89 @@
         }
       }
     },
+    "hareketli": {
+      "gecikmeli": {
+        "lnDES": {
+          "theta": 0.0018226102,
+          "t": 0.57999014,
+          "p": 0.56673031
+        },
+        "SFE": {
+          "theta": -0.49355307,
+          "t": -1.7594784,
+          "p": 0.089824666
+        },
+        "lgSFE": {
+          "theta": -0.0257424,
+          "t": -1.6486264,
+          "p": 0.11081338
+        },
+        "lnASP": {
+          "theta": 0.034277569,
+          "t": 2.09354,
+          "p": 0.045826635
+        },
+        "lnFV": {
+          "theta": -0.0087850957,
+          "t": -0.84280207,
+          "p": 0.40674353
+        }
+      },
+      "karar": {
+        "lnDES": {
+          "theta": 0.0010839832,
+          "t": 0.20471148,
+          "p": 0.83922757
+        },
+        "SFE": {
+          "theta": 0.21330374,
+          "t": 0.53454262,
+          "p": 0.59704098
+        },
+        "lgSFE": {
+          "theta": 0.010917617,
+          "t": 0.48863858,
+          "p": 0.62877251
+        },
+        "lnASP": {
+          "theta": 0.0060568993,
+          "t": 0.22496337,
+          "p": 0.82358546
+        },
+        "lnFV": {
+          "theta": -0.0062679278,
+          "t": -0.4775299,
+          "p": 0.63656443
+        }
+      },
+      "statik": {
+        "lnDES": {
+          "theta": 0.018326253,
+          "t": 1.9694466,
+          "p": 0.058868453
+        },
+        "SFE": {
+          "theta": 1.404412,
+          "t": 2.114789,
+          "p": 0.043479921
+        },
+        "lgSFE": {
+          "theta": 0.074296288,
+          "t": 2.016226,
+          "p": 0.053461309
+        },
+        "lnASP": {
+          "theta": 0.15006138,
+          "t": 2.7323269,
+          "p": 0.010767627
+        },
+        "lnFV": {
+          "theta": -0.037482631,
+          "t": -2.7385237,
+          "p": 0.010609571
+        }
+      }
+    },
     "olceksiz": {
       "gecikmeli": {
         "lnDES": {
@@ -772,10 +948,12 @@
     }
   },
   "kilit": {
-    "ana_md5": "44b3f5d15f7d15984b55dc18e565c542",
-    "ana_zaman": "2026-12-07 10:43:03",
-    "duyarlilik_md5": "7ffdf47dded9a14bbceb3ddcae7021f7",
-    "duyarlilik_zaman": "2026-12-07 10:43:03"
+    "ana_md5": "d73df8dd40016164e30d7338bec21c18",
+    "ana_zaman": "2026-12-07 12:48:48",
+    "duyarlilik_md5": "094c34fd0785ce5ac300bf6d343ea050",
+    "duyarlilik_zaman": "2026-12-07 12:48:48",
+    "urb_md5": "1d98e1fa543b85049daeaf3e2cf21e17",
+    "urb_zaman": "2026-12-07 12:48:48"
   },
   "bootstrap_birim_test": {
     "boyut: bağımsız iki rastgele yürüyüş": {
@@ -853,6 +1031,836 @@
       "karar": 0.0515,
       "gecikmeli": 0.0985,
       "statik": 0.267
+    }
+  },
+  "urb_boyut_testi": {
+    "tekrar": 1000,
+    "B": 499,
+    "T": 34,
+    "ret_asimptotik": 0.436,
+    "ret_bootstrap": 0.16,
+    "ret_urb": 0.073354908,
+    "uygulanabilir": 927,
+    "kararsiz_pay": 0.073,
+    "mc_se_bootstrap": 0.011593101,
+    "mc_se_urb": 0.0085631083,
+    "q1": 0,
+    "q2": 0.08,
+    "q3": 0.92,
+    "urb_olcutte": true
+  },
+  "bitis_yili": {
+    "a": {
+      "M3": {
+        "ileri": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.8051316,
+            "sd": 3,
+            "asimptotik_p": 0.28328981,
+            "bootstrap_p": 0.51069786,
+            "B": 5000,
+            "kritik_95": 18.166537,
+            "oran": 0.20945828,
+            "dgp_kok": 0.93540963,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 4.3104669,
+            "sd": 3,
+            "asimptotik_p": 0.22983215,
+            "bootstrap_p": 0.39472106,
+            "B": 5000,
+            "kritik_95": 15.611255,
+            "oran": 0.27611278,
+            "dgp_kok": 0.95947105,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.9192744,
+            "sd": 3,
+            "asimptotik_p": 0.40423967,
+            "bootstrap_p": 0.55068986,
+            "B": 5000,
+            "kritik_95": 14.494189,
+            "oran": 0.20140999,
+            "dgp_kok": 0.95080076,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.8501688,
+            "sd": 3,
+            "asimptotik_p": 0.60407896,
+            "bootstrap_p": 0.69286143,
+            "B": 5000,
+            "kritik_95": 12.824046,
+            "oran": 0.14427341,
+            "dgp_kok": 1.0299416,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2002"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 8.0523599,
+            "sd": 3,
+            "asimptotik_p": 0.044941889,
+            "bootstrap_p": 0.21335733,
+            "B": 5000,
+            "kritik_95": 16.303817,
+            "oran": 0.49389414,
+            "dgp_kok": 1.0360322,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2008"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.8476671,
+            "sd": 3,
+            "asimptotik_p": 0.60461739,
+            "bootstrap_p": 0.79944011,
+            "B": 5000,
+            "kritik_95": 19.389881,
+            "oran": 0.095290273,
+            "dgp_kok": 1.0647034,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2016"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 11.318148,
+            "sd": 3,
+            "asimptotik_p": 0.010124243,
+            "bootstrap_p": 0.12417516,
+            "B": 5000,
+            "kritik_95": 16.656728,
+            "oran": 0.67949404,
+            "dgp_kok": 1.0357645,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2010"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 13.503426,
+            "sd": 3,
+            "asimptotik_p": 0.0036652559,
+            "bootstrap_p": 0.048990202,
+            "B": 5000,
+            "kritik_95": 13.40147,
+            "oran": 1.0076079,
+            "dgp_kok": 1.0959811,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2011"
+          }
+        },
+        "ters": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.8510201,
+            "sd": 3,
+            "asimptotik_p": 0.076800948,
+            "bootstrap_p": 0.16616677,
+            "B": 5000,
+            "kritik_95": 12.856059,
+            "oran": 0.53290204,
+            "dgp_kok": 1.0373079,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.9821553,
+            "sd": 3,
+            "asimptotik_p": 0.26339749,
+            "bootstrap_p": 0.32753449,
+            "B": 5000,
+            "kritik_95": 11.895878,
+            "oran": 0.33475085,
+            "dgp_kok": 1.095119,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.2780199,
+            "sd": 3,
+            "asimptotik_p": 0.09884018,
+            "bootstrap_p": 0.22315537,
+            "B": 5000,
+            "kritik_95": 13.373525,
+            "oran": 0.46943642,
+            "dgp_kok": 1.0543731,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.4272598,
+            "sd": 3,
+            "asimptotik_p": 0.4885804,
+            "bootstrap_p": 0.65626875,
+            "B": 5000,
+            "kritik_95": 15.864516,
+            "oran": 0.15299929,
+            "dgp_kok": 1.0524384,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2002"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 5.7669035,
+            "sd": 3,
+            "asimptotik_p": 0.1235183,
+            "bootstrap_p": 0.25594881,
+            "B": 5000,
+            "kritik_95": 13.091344,
+            "oran": 0.44051271,
+            "dgp_kok": 1.0942069,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2008"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.8688141,
+            "sd": 3,
+            "asimptotik_p": 0.27598272,
+            "bootstrap_p": 0.6154769,
+            "B": 5000,
+            "kritik_95": 21.429196,
+            "oran": 0.18053939,
+            "dgp_kok": 0.97324915,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2016"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 5.0607348,
+            "sd": 3,
+            "asimptotik_p": 0.16740348,
+            "bootstrap_p": 0.28814237,
+            "B": 5000,
+            "kritik_95": 12.945854,
+            "oran": 0.3909155,
+            "dgp_kok": 1.1084495,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2010"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.854344,
+            "sd": 3,
+            "asimptotik_p": 0.41463188,
+            "bootstrap_p": 0.4655069,
+            "B": 5000,
+            "kritik_95": 10.498601,
+            "oran": 0.27187851,
+            "dgp_kok": 1.1712723,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2011"
+          }
+        }
+      },
+      "NK5": {
+        "ileri": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.3784236,
+            "sd": 3,
+            "asimptotik_p": 0.094582483,
+            "bootstrap_p": 0.35712857,
+            "B": 5000,
+            "kritik_95": 19.613991,
+            "oran": 0.32519764,
+            "dgp_kok": 1.0282899,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.6011292,
+            "sd": 3,
+            "asimptotik_p": 0.085758411,
+            "bootstrap_p": 0.21855629,
+            "B": 5000,
+            "kritik_95": 13.359504,
+            "oran": 0.49411485,
+            "dgp_kok": 1.0905959,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.2880138,
+            "sd": 3,
+            "asimptotik_p": 0.73198126,
+            "bootstrap_p": 0.76324735,
+            "B": 5000,
+            "kritik_95": 11.520316,
+            "oran": 0.11180369,
+            "dgp_kok": 1.0812455,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2001"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.124134,
+            "sd": 3,
+            "asimptotik_p": 0.77125146,
+            "bootstrap_p": 0.78384323,
+            "B": 5000,
+            "kritik_95": 11.193571,
+            "oran": 0.10042676,
+            "dgp_kok": 1.0881358,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2001"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 0.62370956,
+            "sd": 3,
+            "asimptotik_p": 0.8909838,
+            "bootstrap_p": 0.90681864,
+            "B": 5000,
+            "kritik_95": 11.91764,
+            "oran": 0.052334989,
+            "dgp_kok": 1.0773679,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2008"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 4.32777,
+            "sd": 3,
+            "asimptotik_p": 0.22817696,
+            "bootstrap_p": 0.38492302,
+            "B": 5000,
+            "kritik_95": 13.491197,
+            "oran": 0.32078473,
+            "dgp_kok": 1.0477283,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2009, DU2016"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 0.75843079,
+            "sd": 3,
+            "asimptotik_p": 0.85938176,
+            "bootstrap_p": 0.9090182,
+            "B": 5000,
+            "kritik_95": 14.687743,
+            "oran": 0.051636989,
+            "dgp_kok": 1.0485834,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2010"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.8430157,
+            "sd": 3,
+            "asimptotik_p": 0.077073331,
+            "bootstrap_p": 0.21315737,
+            "B": 5000,
+            "kritik_95": 13.402182,
+            "oran": 0.51058968,
+            "dgp_kok": 1.3196405,
+            "tani_ok": false,
+            "kirilma_terimleri": "DU2011, DP2021"
+          }
+        }
+      }
+    },
+    "b": {
+      "M3": {
+        "ileri": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.8051316,
+            "sd": 3,
+            "asimptotik_p": 0.28328981,
+            "bootstrap_p": 0.5034993,
+            "B": 5000,
+            "kritik_95": 18.432707,
+            "oran": 0.20643368,
+            "dgp_kok": 0.93540963,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 4.3104669,
+            "sd": 3,
+            "asimptotik_p": 0.22983215,
+            "bootstrap_p": 0.38812238,
+            "B": 5000,
+            "kritik_95": 14.923072,
+            "oran": 0.28884581,
+            "dgp_kok": 0.95947105,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.9192744,
+            "sd": 3,
+            "asimptotik_p": 0.40423967,
+            "bootstrap_p": 0.56928614,
+            "B": 5000,
+            "kritik_95": 15.001348,
+            "oran": 0.1946008,
+            "dgp_kok": 0.95080076,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 4.0446691,
+            "sd": 3,
+            "asimptotik_p": 0.25668089,
+            "bootstrap_p": 0.4515097,
+            "B": 5000,
+            "kritik_95": 15.664562,
+            "oran": 0.25820505,
+            "dgp_kok": 1.0162438,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 8.6786549,
+            "sd": 3,
+            "asimptotik_p": 0.033882986,
+            "bootstrap_p": 0.16616677,
+            "B": 5000,
+            "kritik_95": 15.381279,
+            "oran": 0.56423493,
+            "dgp_kok": 1.0271191,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 11.258162,
+            "sd": 3,
+            "asimptotik_p": 0.010408748,
+            "bootstrap_p": 0.11677664,
+            "B": 5000,
+            "kritik_95": 16.271459,
+            "oran": 0.69189629,
+            "dgp_kok": 1.0333906,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 11.63382,
+            "sd": 3,
+            "asimptotik_p": 0.0087488314,
+            "bootstrap_p": 0.096980604,
+            "B": 5000,
+            "kritik_95": 14.854995,
+            "oran": 0.78315884,
+            "dgp_kok": 1.0283939,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 13.228248,
+            "sd": 3,
+            "asimptotik_p": 0.0041681271,
+            "bootstrap_p": 0.050189962,
+            "B": 5000,
+            "kritik_95": 13.218059,
+            "oran": 1.0007709,
+            "dgp_kok": 1.0983844,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          }
+        },
+        "ters": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.8510201,
+            "sd": 3,
+            "asimptotik_p": 0.076800948,
+            "bootstrap_p": 0.17896421,
+            "B": 5000,
+            "kritik_95": 12.89881,
+            "oran": 0.53113585,
+            "dgp_kok": 1.0373079,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.9821553,
+            "sd": 3,
+            "asimptotik_p": 0.26339749,
+            "bootstrap_p": 0.33873225,
+            "B": 5000,
+            "kritik_95": 11.983378,
+            "oran": 0.33230658,
+            "dgp_kok": 1.095119,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.2780199,
+            "sd": 3,
+            "asimptotik_p": 0.09884018,
+            "bootstrap_p": 0.22375525,
+            "B": 5000,
+            "kritik_95": 13.251997,
+            "oran": 0.47374141,
+            "dgp_kok": 1.0543731,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 3.9995101,
+            "sd": 3,
+            "asimptotik_p": 0.26151703,
+            "bootstrap_p": 0.40311938,
+            "B": 5000,
+            "kritik_95": 13.833718,
+            "oran": 0.28911318,
+            "dgp_kok": 1.0583276,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.4973309,
+            "sd": 3,
+            "asimptotik_p": 0.089767826,
+            "bootstrap_p": 0.19916017,
+            "B": 5000,
+            "kritik_95": 12.546191,
+            "oran": 0.51787279,
+            "dgp_kok": 1.0611148,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.9789713,
+            "sd": 3,
+            "asimptotik_p": 0.072571056,
+            "bootstrap_p": 0.16696661,
+            "B": 5000,
+            "kritik_95": 11.923876,
+            "oran": 0.58529383,
+            "dgp_kok": 1.0830413,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 5.013968,
+            "sd": 3,
+            "asimptotik_p": 0.17077719,
+            "bootstrap_p": 0.24695061,
+            "B": 5000,
+            "kritik_95": 11.5453,
+            "oran": 0.43428653,
+            "dgp_kok": 1.1148569,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.9806068,
+            "sd": 3,
+            "asimptotik_p": 0.39462491,
+            "bootstrap_p": 0.42511498,
+            "B": 5000,
+            "kritik_95": 9.807757,
+            "oran": 0.303903,
+            "dgp_kok": 1.1635097,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          }
+        }
+      },
+      "NK5": {
+        "ileri": {
+          "2016": {
+            "T": 27,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.3784236,
+            "sd": 3,
+            "asimptotik_p": 0.094582483,
+            "bootstrap_p": 0.35512897,
+            "B": 5000,
+            "kritik_95": 19.111499,
+            "oran": 0.33374795,
+            "dgp_kok": 1.0282899,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2017": {
+            "T": 28,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 6.6011292,
+            "sd": 3,
+            "asimptotik_p": 0.085758411,
+            "bootstrap_p": 0.21255749,
+            "B": 5000,
+            "kritik_95": 14.400064,
+            "oran": 0.45840973,
+            "dgp_kok": 1.0905959,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2018": {
+            "T": 29,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 2.4940886,
+            "sd": 3,
+            "asimptotik_p": 0.47636035,
+            "bootstrap_p": 0.53629274,
+            "B": 5000,
+            "kritik_95": 11.862585,
+            "oran": 0.21024833,
+            "dgp_kok": 1.0729947,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2019": {
+            "T": 30,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.1995683,
+            "sd": 3,
+            "asimptotik_p": 0.75310786,
+            "bootstrap_p": 0.78164367,
+            "B": 5000,
+            "kritik_95": 11.891418,
+            "oran": 0.10087681,
+            "dgp_kok": 1.0809493,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2020": {
+            "T": 31,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.0263837,
+            "sd": 3,
+            "asimptotik_p": 0.79486824,
+            "bootstrap_p": 0.83003399,
+            "B": 5000,
+            "kritik_95": 12.989005,
+            "oran": 0.079019428,
+            "dgp_kok": 1.0722069,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2021": {
+            "T": 32,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 4.0230794,
+            "sd": 3,
+            "asimptotik_p": 0.25898273,
+            "bootstrap_p": 0.40511898,
+            "B": 5000,
+            "kritik_95": 13.145924,
+            "oran": 0.30603245,
+            "dgp_kok": 1.0145015,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2022": {
+            "T": 33,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 1.2796509,
+            "sd": 3,
+            "asimptotik_p": 0.73397075,
+            "bootstrap_p": 0.78824235,
+            "B": 5000,
+            "kritik_95": 12.941775,
+            "oran": 0.098877539,
+            "dgp_kok": 1.0442104,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          },
+          "2023": {
+            "T": 34,
+            "p": 3,
+            "d_max": 2,
+            "MWALD": 12.338078,
+            "sd": 3,
+            "asimptotik_p": 0.0063103822,
+            "bootstrap_p": 0.1119776,
+            "B": 5000,
+            "kritik_95": 17.265872,
+            "oran": 0.71459338,
+            "dgp_kok": 1.2565002,
+            "tani_ok": false,
+            "kirilma_terimleri": "none"
+          }
+        }
+      }
+    }
+  },
+  "urb": {
+    "M10": {
+      "ileri": {
+        "q": 2,
+        "fark_dereceleri": "lnFV:1, lnPTB:0",
+        "dgp_kok": 0.81715662,
+        "durum": "uygulandı",
+        "MWALD": 3.09049,
+        "asimptotik_p": 0.21325962,
+        "bootstrap_p": 0.30373925,
+        "B": 5000,
+        "mc_se": 0.0065035639,
+        "kritik_95": 8.4769361,
+        "kritik_chi2_orani": 1.4148354,
+        "aralik_orani_medyan": 1.0289149,
+        "ana_bootstrap_p": 0.24177582
+      }
+    },
+    "M3": {
+      "ileri": {
+        "q": 2,
+        "fark_dereceleri": "lgOBF:2, lnHDP:1",
+        "dgp_kok": 0.89165383,
+        "durum": "uygulandı",
+        "MWALD": 13.503426,
+        "asimptotik_p": 0.0036652559,
+        "bootstrap_p": 0.10377924,
+        "B": 5000,
+        "mc_se": 0.004312983,
+        "kritik_95": 18.704075,
+        "kritik_chi2_orani": 2.3934391,
+        "aralik_orani_medyan": 1.9069605,
+        "ana_bootstrap_p": 0.050794921
+      },
+      "ters": {
+        "q": 2,
+        "fark_dereceleri": "lgOBF:2, lnHDP:1",
+        "dgp_kok": 0.90510413,
+        "durum": "uygulandı",
+        "MWALD": 2.854344,
+        "asimptotik_p": 0.41463188,
+        "bootstrap_p": 0.59088182,
+        "B": 5000,
+        "mc_se": 0.0069532797,
+        "kritik_95": 16.055992,
+        "kritik_chi2_orani": 2.0545811,
+        "aralik_orani_medyan": 1.8769032,
+        "ana_bootstrap_p": 0.45545445
+      }
+    },
+    "NK5": {
+      "ileri": {
+        "q": 3,
+        "fark_dereceleri": "lgOBF:2, lnPRO:2",
+        "dgp_kok": 1.2846359,
+        "durum": "uygulanamadı (kararsız)",
+        "MWALD": 6.8430157,
+        "asimptotik_p": 0.077073331,
+        "bootstrap_p": {},
+        "B": {},
+        "mc_se": {},
+        "kritik_95": {},
+        "kritik_chi2_orani": {},
+        "aralik_orani_medyan": {},
+        "ana_bootstrap_p": 0.20807919
+      }
     }
   },
   "ty": {
