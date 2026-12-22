@@ -78,6 +78,16 @@ et_eski_dalga <- function() {
   list(gunluk = rbindlist(out)[order(besin, olcu, dalga)], dagilim = rbindlist(dag))
 }
 
+et_dort_gun <- function() {
+  a <- rbindlist(lapply(TSA_DALGA$dalga, function(y) rbindlist(lapply(c("sebze", "meyve"), function(b) {
+    k <- if (y <= 2012L) suppressWarnings(as.integer(trimws(et_ham(y, ET_ESKI[[as.character(y)]])[[b]]))) else suppressWarnings(as.integer(trimws(v[dalga == y][[b]])))
+    g <- if (y <= 2012L) fifelse(k %in% 1:6, as.integer(k <= 3L), NA_integer_) else if (y <= 2019L) fifelse(k %in% 1:5, as.integer(k <= 2L), NA_integer_) else fifelse(k %in% 3:7, as.integer(k %in% c(7L, 3L)), NA_integer_)
+    et_agirlikli(et_std(copy(v[dalga == y, .(hane, w, yas_grup)])[, g := g], "g"), WHO_STD)[, `:=`(dalga = y, besin = b)]
+  }))))
+  f <- function(b, y1, y2) { d <- a[besin == b & dalga == y2, est] - a[besin == b & dalga == y1, est]; s <- sqrt(a[besin == b & dalga == y1, se]^2 + a[besin == b & dalga == y2, se]^2); data.table(est = d, se = s, alt = d - Z * s, ust = d + Z * s, dalga = paste0(y1, "–", y2), besin = b) }
+  rbind(a[, dalga := as.character(dalga)], f("sebze", 2019, 2025), f("sebze", 2022, 2025), f("meyve", 2019, 2025), f("meyve", 2022, 2025))[order(besin, dalga)]
+}
+
 et_std_p <- function(m, iz) {
   b <- coef(m)
   if (anyNA(b)) stop("modelde tahmin edilemeyen katsayı var")
@@ -164,6 +174,7 @@ et_yaz(rbind(EG, CA, CA25, UC25), "modeller.csv")
 et_yaz(ES$gunluk, "gunluk_2008_2025.csv")
 et_yaz(ES$dagilim, "siklik_2008_2012.csv")
 et_yaz(et_porsiyon(), "porsiyon.csv")
+et_yaz(et_dort_gun(), "haftada_en_az_dort_gun.csv")
 et_yaz(et_ozellik(), "ozellikler.csv")
 writeLines(capture.output(sessionInfo()), file.path(ET_SONUC, "sessionInfo_ek_tuketim.txt"))
 log_yaz("ek_tuketim.R bitti: Results/ek_tuketim")

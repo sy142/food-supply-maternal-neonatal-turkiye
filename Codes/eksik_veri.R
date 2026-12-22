@@ -187,6 +187,14 @@ ev_dogum <- function() {
   M
 }
 
+ev_dogum_kayitli <- function() {
+  k <- fread(file.path(GIRDI, "dogum_tuik_yas.csv"))
+  if (!all(TSA_DALGA$dalga %in% k$yil) || k[, any(rowSums(.SD) != toplam), .SDcols = setdiff(names(k), c("yil", "toplam"))]) stop("dogum_tuik_yas.csv eksik ya da toplamı tutmuyor")
+  M <- sapply(TSA_DALGA$dalga, function(y) { w <- unlist(k[yil == y, .(y15_17 + y18_19, y20_24, y25_29, y30_34, y35_39, y40_44, y45_49)]); w / sum(w) })
+  dimnames(M) <- list(NULL, TSA_DALGA$dalga)
+  M
+}
+
 ev_kur <- function(yeni_hucre = NULL, yeni_bant = NULL, y2013 = c(2012L, 2014L), tasarim = 1) {
   h <- copy(KOPRU$kal$hucre)[, .(dalga, yas_grup = as.character(yas_grup), bant, lg, se_lg = se_lg * sqrt(tasarim))]
   tb <- copy(KOPRU$kal$bant)[, .(dalga, bant = as.character(bant), p, se = se * sqrt(tasarim))]
@@ -330,7 +338,7 @@ SR <- ev_serbest(ev_kur())
 TUM <- rbindlist(c(
   list(copy(ANA)[, yontem := "Tam kayit (ana)"], kos("Coklu atama", ev_kur(OZ$hucre, OZ$bant))),
   lapply(EV_K, function(k) { z <- ev_mnar(OZ, k); kos(paste0("Eksiklerde odds x ", k), ev_kur(z$hucre, z$bant)) }),
-  list(kos("2013 kalibrasyonu yalniz TSA 2014", ev_kur(y2013 = 2014L)), ev_sonuc(SR, D)[, yontem := "Serbest egimli kalibrasyon"], kos("Tasarim etkisi 1,5", ev_kur(tasarim = 1.5)), kos("Tasarim etkisi 2", ev_kur(tasarim = 2)),
+  list(ev_sonuc(ev_kalibre(ev_kur()), ev_dogum_kayitli())[, yontem := "Kayitli dogumlar (TUIK)"], kos("2013 kalibrasyonu yalniz TSA 2014", ev_kur(y2013 = 2014L)), ev_sonuc(SR, D)[, yontem := "Serbest egimli kalibrasyon"], kos("Tasarim etkisi 1,5", ev_kur(tasarim = 1.5)), kos("Tasarim etkisi 2", ev_kur(tasarim = 2)),
        ev_havuz(OZ, D)[, yontem := "Denetim: atama basina onyukleme"])))
 DV <- ev_devrilme(OZ, D)
 TE <- ev_tasarim_esigi(D)

@@ -14,7 +14,7 @@ Dated 23 December 2026. Written before the analyses below were run on the microd
 2. Who is missing: survey-weighted logistic regression in 2008, 2010 and 2012 (age group, education, marital status, work, urban or rural residence, self-rated health, long-standing health problem, region).
 3. Multiple imputation within each survey (missing at random): predictive mean matching (5 donors) on log height and log weight, 50 imputations, 20 iterations. Predictors: age, age group × education, marital status, work, hypertension, diabetes, self-rated health, long-standing health problem, urban or rural residence, 12 regions, log survey weight, and the other of height and weight. "Do not know" and refusals in the predictors are imputed in the same chain. Body mass index is derived afterwards. Age-group and age-band prevalences are combined with Rubin's rules on the logit scale; the combined values and total variances replace those of 2008–2012 in the calibration (cells and the 2012 part of the 2013 anchor) and in its 5000 bootstrap replications (same seed). Check: bootstrap within each imputation, draws pooled.
 4. Not missing at random: the odds of obesity among women with missing values are 0.5, 2 and 3 times the imputed odds, in all three surveys at once. Tipping points: the multiplier at which (a) the lower limit of the rise 2008–2025, (b) the rise 2008–2022 and (c) the lower limit of the age-specific part of the rise 2008–2025 reach zero. Benchmark for a plausible multiplier: the age-adjusted odds ratio of obesity between the lowest and the highest education among women with both values.
-5. Calibration to 2013 with the 2014 survey alone; calibration with a free slope; standard errors inflated for a design effect of 1.5 and 2.
+5. Calibration to 2013 with the 2014 survey alone; calibration with a free slope; standard errors inflated for a design effect of 1.5 and 2; weights from the births registered by the Turkish Statistical Institute by age of mother (`Girdi/dogum_tuik_yas.csv`) in place of the United Nations estimates.
 
 **Reported.** Obesity per 100 live births in each survey; change and its two components for 2008–2025, 2008–2022, 2014–2025 and 2022–2025; obesity at ages 20–34 years with the births of 2025 as weights.
 
@@ -28,6 +28,7 @@ Dated 23 December 2026. Written before the analyses below were run on the microd
 2. The same contrasts by education for 2022–2025.
 3. Daily consumption in 2008, 2010 and 2012, with the two upper options of the six-option question ("twice a day or more", "once a day") combined.
 4. Portions among women who eat vegetables or fruit every day, 2014–2025.
-5. Characteristics of the women in each survey.
+5. Share of women eating vegetables, and fruit, on at least four days a week, 2008–2025.
+6. Characteristics of the women in each survey.
 
 These are descriptive; no adjustment for multiple comparisons is made.
