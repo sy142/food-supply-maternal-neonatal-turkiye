@@ -53,7 +53,7 @@ The files in the last row carry the numbering of that analysis and not the numbe
   - `log/`: run log and step durations.
 - `Figures/`: `article/` (Figures 1–3 of the article with captions), and Figures 1–4 and `Supplementary/` Figures S1–S3 of the tests of the order of the series (PNG and LZW-compressed TIFF at 600 dpi, PDF with embedded fonts); `figur_altyazilari.md` (captions); `figur_verileri/` (aggregated data from which every figure is drawn).
 - `docs/`: `veri_sozlugu_EN.md` (data dictionary of the CSV outputs, in English) and `ilk_kilit/` (an earlier version of the specification files with its lock record).
-- `Girdi/`: download log and calibration anchors (see Data).
+- `Girdi/`: download log, calibration anchors and consumer price indices (see Data).
 - `renv.lock`: versions of the R packages; `LICENSE`, `CITATION.cff`, `.zenodo.json`.
 
 Column names and some coded values in the CSV files are in Turkish; `docs/veri_sozlugu_EN.md` translates them.
