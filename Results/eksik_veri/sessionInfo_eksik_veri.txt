@@ -1,0 +1,43 @@
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Turkish_Türkiye.utf8  LC_CTYPE=Turkish_Türkiye.utf8   
+[3] LC_MONETARY=Turkish_Türkiye.utf8 LC_NUMERIC=C                    
+[5] LC_TIME=Turkish_Türkiye.utf8    
+
+time zone: Europe/Istanbul
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] mice_3.19.0       fixest_0.14.2     survey_4.5        survival_3.8-9   
+[5] Matrix_1.7-5      digest_0.6.39     jsonlite_2.0.0    data.table_1.18.4
+
+loaded via a namespace (and not attached):
+ [1] sandwich_3.1-2      generics_0.1.4      tidyr_1.3.2        
+ [4] shape_1.4.6.1       dreamerr_1.5.0      lattice_0.22-9     
+ [7] lme4_2.0-6          magrittr_2.0.5      mitml_0.4-5        
+[10] estimability_2.0.0  iterators_1.0.14    mvtnorm_1.4-2      
+[13] jomo_2.7-6          foreach_1.5.2       glmnet_5.0         
+[16] nnet_7.3-20         backports_1.5.1     DBI_1.3.0          
+[19] Formula_1.2-5       multcomp_1.4-31     purrr_1.2.2        
+[22] TH.data_1.1-5       stringmagic_1.2.0   codetools_0.2-20   
+[25] numDeriv_2016.8-1.1 reformulas_0.4.4    Rdpack_2.6.6       
+[28] cli_3.6.6           mitools_2.4         rlang_1.3.0        
+[31] rbibutils_2.4.1     splines_4.6.1       pan_2.0            
+[34] otel_0.2.0          tools_4.6.1         nloptr_2.2.1       
+[37] coda_0.19-4.1       minqa_1.2.8         dplyr_1.2.1        
+[40] boot_1.3-32         broom_1.0.13        rpart_4.1.27       
+[43] vctrs_0.7.3         R6_2.6.1            zoo_1.8-15         
+[46] lifecycle_1.0.5     emmeans_2.0.4       MASS_7.3-66        
+[49] pkgconfig_2.0.3     pillar_1.11.1       glue_1.8.1         
+[52] Rcpp_1.1.2          tibble_3.3.1        tidyselect_1.2.1   
+[55] xtable_1.8-8        nlme_3.1-170        compiler_4.6.1     

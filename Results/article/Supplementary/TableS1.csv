@@ -8,15 +8,15 @@ Oil crops,Oilcrops,0.725,0.672–0.766,+17,+26,+2,+32,+24,+26
 Vegetable oils,Vegetable Oils,0.992,0.918–1.050,+146,+17,+138,+36,+159,+17
 Vegetables,Vegetables,1.070,1.064–1.074,+10,+6,+5,+15,+10,+6
 Fruits,Fruits - Excluding Wine,1.100,1.071–1.126,−3,+27,−3,+43,−4,+27
-"Subtotal, plant-source groups","","","",−158,−64,−169,−30,−158,−64
+"Subtotal, plant-source groups",,,,−158,−64,−169,−30,−158,−64
 Meat,Meat,1.197,1.184–1.210,+39,+66,+29,+92,+32,+66
 Offals,Offals,1.305,1.256–1.382,−2,+4,−3,+5,−2,+4
 Animal fats,Animal fats,0.960,0.878–1.112,+11,−20,+4,−9,+10,−20
 Milk (excluding butter),Milk - Excluding Butter,1.071,1.064–1.077,+35,+117,+13,+135,+33,+117
 Eggs,Eggs,0.866,0.857–0.877,+3,+10,+3,+12,+3,+10
 Fish and seafood,Aquatic Animals,0.974,0.971–0.980,−1,−2,0,−3,−1,−2
-"Subtotal, animal-source groups","","","",+85,+176,+46,+232,+76,+176
-Other items,Residual,"","",+5,+42,−3,+30,+17,+42
+"Subtotal, animal-source groups",,,,+85,+176,+46,+232,+76,+176
+Other items,Residual,,,+5,+42,−3,+30,+17,+42
 Total energy supply,Grand Total,0.998,0.994–1.001,−68,+153,−126,+232,−65,+153
 "Ratio, mean of current-methodology to previous-methodology supply (kcal/capita/day, FAO element 664) in the overlap years 2010–2013; range, smallest and largest yearly ratio. Changes in kcal/capita/day."
-"Spliced series, three-year ends: 1990–1992, 2010–2012 and 2021–2023 (main analysis, Table 1). Single-year ends: 1990, 2010 and 2023. Within each methodology: 1990–2010 from the previous methodology alone (1990–1992 to 2010–2012) and 2010–2023 from the current methodology alone (2010–2012 to 2021–2023), without rescaling; the 2010–2023 column equals the spliced series by construction, because the spliced series uses the current methodology from 2010."
+"Spliced series, three-year ends: 1990–1992, 2010–2012 and 2021–2023 (main analysis, Table 1 of the main text). Single-year ends: 1990, 2010 and 2023. Within each methodology: 1990–2010 from the previous methodology alone (1990–1992 to 2010–2012) and 2010–2023 from the current methodology alone (2010–2012 to 2021–2023), without rescaling; the 2010–2023 column equals the spliced series by construction, because the spliced series uses the current methodology from 2010."

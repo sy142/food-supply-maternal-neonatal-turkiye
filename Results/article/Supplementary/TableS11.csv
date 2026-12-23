@@ -1,28 +1,41 @@
 ﻿Group,Percentage eating the food every day (95% CI) 2014,Percentage eating the food every day (95% CI) 2016,Percentage eating the food every day (95% CI) 2019,Percentage eating the food every day (95% CI) 2022,Percentage eating the food every day (95% CI) 2025
-"Vegetables or salad, by education","","","","",""
+"Vegetables or salad, by education",,,,,
 Primary or less,56.2 (54.0–58.5),57.4 (54.8–60.0),50.6 (47.9–53.3),35.5 (33.3–37.8),24.2 (21.9–26.5)
 Secondary,64.5 (62.3–66.8),63.9 (61.4–66.4),58.7 (56.3–61.2),41.4 (39.4–43.4),33.5 (31.4–35.6)
 Higher,69.5 (66.2–72.9),66.8 (63.5–70.1),63.3 (60.2–66.4),47.9 (45.4–50.3),37.8 (35.4–40.2)
-"Vegetables or salad, by education, women aged 25–49 years","","","","",""
+"Vegetables or salad, by education, women aged 25–49 years",,,,,
 Primary or less,58.9 (56.8–61.1),59.7 (57.2–62.2),53.9 (51.3–56.5),38.3 (36.0–40.6),26.7 (24.3–29.2)
 Secondary,65.8 (62.8–68.8),67.7 (64.7–70.8),60.5 (57.6–63.5),43.6 (41.2–45.9),36.7 (34.2–39.1)
 Higher,72.1 (68.5–75.7),68.0 (64.5–71.5),64.7 (61.4–68.1),50.1 (47.5–52.7),40.1 (37.5–42.7)
-"Vegetables or salad, by household income position","","","","",""
+"Vegetables or salad, by household income position",,,,,
 Bottom-third midpoint,55.2 (52.7–57.8),57.6 (54.8–60.4),50.4 (47.7–53.1),37.3 (35.1–39.5),27.7 (25.7–29.7)
 Median,61.8 (60.2–63.4),62.0 (60.2–63.7),57.2 (55.4–58.9),41.4 (39.9–42.8),32.5 (31.0–34.0)
 Top-third midpoint,67.9 (65.4–70.4),66.2 (63.4–68.9),63.7 (61.1–66.2),45.6 (43.4–47.8),37.7 (35.3–40.1)
-"Fruit, by education","","","","",""
+"Fruit, by education",,,,,
 Primary or less,39.9 (37.7–42.0),44.0 (41.4–46.6),38.1 (35.5–40.7),28.8 (26.7–30.9),19.6 (17.5–21.6)
 Secondary,50.3 (48.0–52.7),53.3 (50.8–55.9),47.8 (45.3–50.3),35.2 (33.3–37.0),27.4 (25.5–29.3)
 Higher,55.5 (52.1–59.0),59.2 (55.7–62.6),48.8 (45.7–52.0),41.3 (38.9–43.7),30.7 (28.5–33.0)
-"Fruit, by education, women aged 25–49 years","","","","",""
+"Fruit, by education, women aged 25–49 years",,,,,
 Primary or less,42.6 (40.4–44.7),46.0 (43.4–48.5),40.2 (37.7–42.8),31.1 (28.9–33.2),21.4 (19.2–23.6)
 Secondary,53.3 (50.2–56.4),56.1 (52.9–59.4),49.3 (46.3–52.3),37.7 (35.4–40.0),29.2 (26.9–31.6)
 Higher,58.3 (54.5–62.2),60.8 (57.2–64.5),51.6 (48.2–55.1),44.3 (41.7–46.8),33.5 (31.0–36.0)
-"Fruit, by household income position","","","","",""
+"Fruit, by household income position",,,,,
 Bottom-third midpoint,38.0 (35.6–40.3),46.6 (43.8–49.4),39.6 (37.1–42.2),32.4 (30.3–34.5),22.5 (20.7–24.3)
 Median,46.3 (44.7–47.8),50.7 (48.9–52.4),44.7 (43.0–46.4),34.9 (33.6–36.3),26.5 (25.1–27.8)
 Top-third midpoint,54.8 (52.3–57.3),54.7 (51.9–57.5),49.9 (47.3–52.5),37.5 (35.4–39.5),30.8 (28.6–33.1)
-"Model predictions from survey-weighted logistic regressions of eating the food every day on survey year, five-year age group, the group and the year × group interaction (Table 2), standardized to the WHO world standard population for the ages modeled; delta-method 95% CIs."
+"Vegetables or salad, by work status",,,,,
+In work,65.5 (62.8–68.1),65.2 (62.3–68.1),60.8 (57.9–63.7),43.2 (40.9–45.4),37.6 (35.2–40.0)
+Student,64.6 (60.5–68.7),62.3 (57.6–66.9),60.5 (55.7–65.3),42.1 (38.2–46.0),31.6 (27.6–35.6)
+Other,59.1 (57.1–61.1),60.2 (58.0–62.3),54.5 (52.3–56.6),40.2 (38.4–42.0),29.9 (28.1–31.7)
+"Fruit, by work status",,,,,
+In work,47.4 (44.7–50.2),53.4 (50.4–56.3),46.5 (43.7–49.4),36.2 (34.1–38.4),30.7 (28.4–33.0)
+Student,49.9 (45.5–54.2),53.5 (48.7–58.2),49.0 (44.0–54.1),36.4 (32.7–40.2),26.7 (23.1–30.3)
+Other,44.9 (42.9–46.9),48.6 (46.4–50.8),42.9 (40.9–45.0),33.7 (32.0–35.4),24.1 (22.4–25.7)
+"Model predictions from survey-weighted logistic regressions of eating the food every day on survey year, five-year age group, the group and the year × group interaction (Table 2 of the main text), standardized to the WHO world standard population for the ages modeled; delta-method 95% CIs."
 "Women aged 25–49 years, a check restricted to ages at which most women have completed education: change 2019–2025, pp (95% CI), in vegetables primary or less −27.1 (−30.6 to −23.6); secondary −23.8 (−27.6 to −20.1); higher −24.7 (−28.9 to −20.4); in fruit primary or less −18.8 (−22.1 to −15.5); secondary −20.1 (−23.9 to −16.3); higher −18.2 (−22.4 to −13.9); year × education, joint Wald test on the logit scale over 2019, 2022 and 2025 (4 df), p = 0.203 and p = 0.500."
-"Household income position as in Table 2: predictions at 1/6, 1/2 and 5/6 of the income distribution of women aged 15–49 years, from one linear term per survey year. For 2019, household income is taken from the Turkish-language release of the microdata, which records it for every household member."
+"Household income position as in Table 2 of the main text: predictions at 1/6, 1/2 and 5/6 of the income distribution of women aged 15–49 years, from one linear term per survey year. For 2019, household income is taken from the Turkish-language release of the microdata, which records it for every household member."
+"Ratio of the highest to the lowest position, 2019 and 2025, and the ratio of the two ratios (95% CI; delta method on the logarithmic scale): vegetables by education, 1.25 and 1.56, 1.25 (1.10–1.42), p < 0.001; fruit by education, 1.28 and 1.57, 1.23 (1.06–1.42), p = 0.007; vegetables by income position, 1.26 and 1.36, 1.08 (0.95–1.22), p = 0.239; fruit by income position, 1.26 and 1.37, 1.09 (0.94–1.26), p = 0.249."
+"Weighted share of women aged 15–49 years by education (primary or less, secondary, higher): 45.7%, 39.9% and 14.4% in 2014; 41.0%, 41.2% and 17.7% in 2016; 35.5%, 43.8% and 20.8% in 2019; 30.0%, 45.5% and 24.5% in 2022; 24.3%, 46.7% and 29.0% in 2025."
+"Work status: in work, including unpaid work in a family business; other, neither in work nor a student. In 2014 and 2016 it was derived from work in the previous week and the reason for not working, and from 2019 from a single question. Difference in change against the last group, pp (95% CI): women in work, vegetables 1.3 (−3.1 to 5.7) from 2019 to 2025 and 4.6 (0.7–8.5) from 2022 to 2025, fruit 3.0 (−1.2 to 7.3) and 4.1 (0.4–7.8); students, vegetables −4.4 (−10.4 to 1.6) and −0.3 (−5.5 to 5.0), fruit −3.5 (−9.4 to 2.5) and −0.1 (−5.0 to 4.9)."
+"Women aged 25–49 years, change 2019–2025, pp (95% CI): vegetables, −23.8 (−27.9 to −19.6) among employees and −24.3 (−27.0 to −21.6) among all others; fruit, −17.3 (−21.4 to −13.2) and −18.0 (−20.6 to −15.4)."
+"Weighted share of women aged 15–49 years in work, studying and neither: 27.2%, 13.9% and 58.9% in 2014; 27.9%, 14.3% and 57.8% in 2016; 27.9%, 12.6% and 59.5% in 2019; 30.2%, 15.3% and 54.5% in 2022; 31.8%, 14.0% and 54.2% in 2025."

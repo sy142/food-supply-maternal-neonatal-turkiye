@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these outputs, please cite them as below."
 title: "Composition of the food supply, daily vegetable and fruit consumption, and obesity in women in Türkiye, 1990–2025: implications for nutrition before pregnancy (code and aggregated outputs)"
-version: 1.0.2
+version: 1.0.3
 license: MIT
 repository-code: "https://github.com/sy142/food-supply-maternal-neonatal-turkiye"
 doi: 10.5281/zenodo.24949638

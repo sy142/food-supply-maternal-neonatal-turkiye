@@ -1,13 +1,13 @@
 ﻿Year,"Live births, women 15–49 (thousands)","Per 100 live births Obesity, calibrated (95% CI)","Per 100 live births Obesity, self-reported (95% CI)","Obesity, calibrated, age-standardized (%)",Per 100 live births Eat vegetables or salad every day (95% CI),Per 100 live births Eat fruit every day (95% CI)
-2008,1299,16.6 (14.6–19.4),8.7 (7.7–9.7),25.0,Not comparablea,Not comparablea
-2010,1261,19.1 (16.8–22.1),10.0 (8.9–11.1),26.6,Not comparablea,Not comparablea
-2012,1292,19.4 (17.4–21.8),10.2 (9.3–11.0),26.1,Not comparablea,Not comparablea
+2008,1299,16.6 (14.6–19.4),8.7 (7.7–9.7),25.0,61.7 (59.9–63.5)a,50.7 (48.9–52.6)a
+2010,1261,19.1 (16.8–22.1),10.0 (8.9–11.1),26.6,70.5 (68.7–72.3)a,59.1 (57.2–61.0)a
+2012,1292,19.4 (17.4–21.8),10.2 (9.3–11.0),26.1,66.1 (64.7–67.4)a,53.8 (52.4–55.2)a
 2014,1369,20.8 (18.7–23.4),11.2 (10.2–12.2),28.1,61.0 (59.1–62.8),45.9 (44.0–47.7)
 2016,1400,20.9 (18.5–23.8),11.1 (9.9–12.2),27.2,61.3 (59.3–63.3),50.3 (48.3–52.4)
 2019,1288,21.7 (19.4–24.6),11.6 (10.5–12.7),27.7,56.0 (54.0–58.1),44.4 (42.4–46.4)
 2022,1079,21.4 (19.2–24.1),11.3 (10.3–12.2),26.0,41.8 (40.1–43.5),34.7 (33.1–36.3)
 2025,1053,26.0 (23.5–29.1),14.1 (12.9–15.2),28.2,32.4 (30.6–34.3),26.2 (24.6–27.9)
-"Calibrated obesity by five-year age group of women, % (95% CI)","","","","","",""
+"Calibrated obesity by five-year age group of women, % (95% CI)",,,,,,
 Age group (years),2008,2014,2019,2022,2025,"Share of live births, 2008 / 2025 (%)"
 15–19,5.0 (2.4–10.2),6.1 (3.4–10.6),8.7 (5.1–14.4),8.9 (5.6–14.0),8.9 (5.5–14.3),8.9 / 3.1
 20–24,8.2 (5.1–13.1),10.2 (7.1–14.3),11.9 (8.5–16.5),12.4 (9.2–16.5),15.1 (11.3–20.1),28.8 / 19.1
@@ -16,7 +16,7 @@ Age group (years),2008,2014,2019,2022,2025,"Share of live births, 2008 / 2025 (%
 35–39,37.2 (32.1–42.9),42.5 (37.8–47.6),38.6 (33.8–44.0),33.5 (29.5–37.9),36.4 (32.1–41.1),7.9 / 12.8
 40–44,46.0 (40.2–52.1),50.5 (45.8–55.3),46.0 (40.9–51.3),41.1 (36.6–46.0),41.4 (37.0–46.1),2.1 / 3.1
 45–49,50.7 (45.0–56.6),58.1 (53.3–62.9),57.9 (53.0–62.8),53.0 (48.7–57.7),50.7 (45.9–55.3),0.2 / 0.4
-"Change in calibrated obesity per 100 live births and its two components, Kitagawa decomposition (95% CI)","","","","","",""
+"Change in calibrated obesity per 100 live births and its two components, Kitagawa decomposition (95% CI)",,,,,,
 Period,Start,End,Total change,Age distribution of births,Age-specific obesity,Share due to age distribution (%)
 2008–2025,16.6,26.0,+9.40 (6.56–12.07),+3.35 (2.80–3.86),+6.05 (3.28–8.76),36
 2014–2025,20.8,26.0,+5.24 (2.67–7.84),+1.65 (1.40–1.88),+3.59 (1.04–6.14),32
@@ -25,4 +25,7 @@ Period,Start,End,Total change,Age distribution of births,Age-specific obesity,Sh
 "Per 100 live births: the age-specific percentages of women aged 15–49 years in each survey, weighted by the number of live births in each five-year age group of mothers (United Nations World Population Prospects 2024, medium variant; 2025 is a projection). This assumes that mothers resemble women of the same age group in the same survey year; pregnancy status is not recorded in the surveys. Births to mothers younger than 15 or older than 49 years are not included."
 "Calibrated obesity, self-reported body mass index of 30 kg/m2 or more calibrated by age band to measured surveys, as in the main analysis; 95% CI from the calibration bootstrap (resampling the two anchor years), a lower bound of the calibration uncertainty. Age-standardized column, the same calibrated prevalence weighted by the WHO world standard population, for comparison. Vegetables and fruit, weighted survey estimates with 95% CIs accounting for clustering within households."
 "Kitagawa decomposition: the change in obesity per 100 live births between two years is split into a part due to the age distribution of births (the change in each age group's share of births, weighted by the mean age-specific obesity of the two years) and a part due to age-specific obesity (the change in age-specific obesity, weighted by the mean share of births of the two years); the two parts add up to the total change. Start and end, obesity per 100 live births in the two years. 95% CIs from the 5000 calibration bootstrap replications, with both years taken from the same replication; the births distribution is treated as fixed."
-"a Asked in 2008–2012 with six response options (from twice a day or more to never), not comparable with the five options used from 2014; not analyzed."
+"a Asked in 2008–2012 with six response options, the upper two of which were combined (Table S6)."
+"Women without height or weight in 2008–2012 are left out (Table S13). Height outside 130–200 cm, weight outside 30–200 kg or a body mass index outside 12–60 kg/m² was treated as implausible and left out."
+"With the births registered by the Turkish Statistical Institute by age of mother as weights, obesity per 100 live births was 16.6 in 2008, 20.7 in 2014, 21.5 in 2022 and 26.0 in 2025 (Table S14). The mean age of mothers in 2025 was 29.4 years in both sources."
+"Reported height and weight, weighted means for women aged 15–49 years: 162.6 cm and 65.7 kg in 2022, 162.8 cm and 66.9 kg in 2025. Between the two surveys, reported weight rose by 2.1 kg at 20–24 years, 1.5 kg at 25–29 years, 2.2 kg at 30–34 years and 1.5 kg at 35–39 years, by 0.3 kg at 40–44 years, and fell by 0.7 kg at 45–49 years."

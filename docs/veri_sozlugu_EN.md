@@ -1448,3 +1448,38 @@ The tables in `Results/article/` (`Table1.csv`, `Table2.csv`, `Supplementary/Tab
 | `boy_kilo_2019_2025.csv` | `n_kadin` women; `eksik_boy_kilo_yuzde`, `aralik_disi_yuzde` percentage with missing and with out-of-range height or weight (`<20`, fewer than 20 women); `boy_cm` height, `kilo_kg` weight, `bki` body mass index, `obez_oz_yuzde` self-reported obesity (%); `_se` standard error |
 | `kapi_article.csv` | check of values: `kaynak` source, `buyukluk` quantity, `beklenen` expected, `bulunan` found, `gecti` passed (`tolerans`, tolerance) |
 | `Girdi/hicp_eurostat.csv` | harmonized index of consumer prices, Türkiye: `coicop` item code, `item`, `month`, `index_2015_100` |
+
+---
+
+## F. Missing height and weight, and further consumption results (`Results/eksik_veri/`, `Results/ek_tuketim/`)
+
+Percentages are weighted. `<20` marks counts of fewer than 20 women; percentages based on them, and counts from which they could be derived, are left empty. `dalga` is the survey year, `est` the estimate, `se` its standard error, `alt` and `ust` the limits of its 95% confidence interval. Education is coded 1 primary or less, 2 secondary, 3 higher (0, all women).
+
+| File in `Results/eksik_veri/` | Columns |
+|---|---|
+| `kapi.csv` | check against the saved results: `kontrol` item, `bulunan` found, `beklenen` expected, `gecti` passed |
+| `dokum.csv` | `n` women interviewed; `hane` households; `yalniz_boy`, `yalniz_kilo`, `ikisi`, `biri` women without height only, weight only, both, at least one; `bilmiyor` do not know; `en_az_biri_yanitsiz` at least one refusal; `aralik_disi` implausible value; `analize_giren` women in the main estimates; `biri_yuzde`, `biri_yuzde_agirlikli` percentage with at least one missing value, unweighted and weighted |
+| `eksik_paylari.csv` | missing values by age group (`yas_grup`) and education (`egitim3`): `duzey` level, `n` women, `eksik_n` with a missing value, `eksik_yuzde` percentage |
+| `eksiklik_modeli_or.csv` | odds ratios of a missing value: `terim` term (`yas` age group, `egitim3` education, `medeni` marital status, `calisma` in work, `kir` rural residence, `saglik` self-rated health, `suregen` long-standing health problem, `bolge` region), `or`, `p` |
+| `obezite_egitim_or.csv` | age-adjusted odds ratios of self-reported obesity by education (reference: higher) among women with both values |
+| `yigilma.csv` | percentage of heights (`boy_0_5`) and weights (`kilo_0_5`) that end in 0 or 5 |
+| `yardimci_degisken_eksik.csv` | women with a missing value in the other variables of the imputation model |
+| `kir_kent_kodlari.csv` | codes of urban (`KENT`) and rural (`KIR`) residence |
+| `atama_yas_grubu.csv`, `atama_bant.csv` | self-reported obesity by age group and by calibration band: `tam_kayit` women with both values, `atanmis` after imputation, `eksiklerde_atanan` among women with a missing value, `fmi` fraction of missing information |
+| `atama_dagilim.csv` | mean height (`boy`, cm), weight (`kilo`, kg), body mass index (`bki`) and obesity (`obez_oz_yuzde`) of women with observed (`degeri olan`) and imputed values (`degeri atanan`) |
+| `atama_egitim_2014_karsilastirma.csv` | self-reported obesity by education before and after imputation, with the value observed in 2014 |
+| `atama_yakinsama.csv` | `rhat` potential scale reduction factor of the imputed means; `uyari` events logged by mice (in 2010 and 2012 one redundant term of the age-by-education interaction is dropped in every iteration, because no woman aged 15–19 years had higher education) |
+| `tahminler.csv` | estimates by method (`yontem`): `Tam kayit (ana)` women with height and weight, main estimate; `Coklu atama` multiple imputation; `Eksiklerde odds x …` odds of obesity among women with a missing value multiplied by the factor; `2013 kalibrasyonu yalniz TSA 2014` calibration to 2013 with the 2014 survey alone; `Serbest egimli kalibrasyon` calibration with a free slope; `Kayitli dogumlar (TUIK)` registered births; `Tasarim etkisi …` sampling variances multiplied by the factor; `Denetim: atama basina onyukleme` check with the bootstrap run within imputations. `olcu`: `100 dogumda` per 100 live births; `yasa standart` age-standardized (%); `20-34 yas` women aged 20–34 years (%); `degisim` change, with its parts due to the ages of mothers (`anne yasi`) and to obesity at given ages (`yasa ozgu`), in percentage points |
+| `devrilme.csv` | `hedef` target; `k` factor of the imputed odds at which it is reached; obesity in 2008 among women with a missing value at that factor and as imputed (%) |
+| `tasarim_esigi.csv` | `esik`: factor of the sampling variances at which the 95% confidence interval of the change reaches zero |
+| `serbest_egim.csv` | `phi`: slope of measured on self-reported obesity within calibration bands |
+
+| File in `Results/ek_tuketim/` | Columns |
+|---|---|
+| `kapi.csv` | check of the percentages eating vegetables (`sebze`) and fruit (`meyve`) every day against the saved results |
+| `gunluk_2008_2025.csv` | percentage eating the food every day in all eight surveys, age-standardized (`yaşa standardize`) and per 100 live births (`100 doğumda`); `eksik_n` women without an answer |
+| `siklik_2008_2012.csv` | distribution of the six answers in 2008–2012: `kat` 1 twice a day or more, 2 once a day, 3 less than once a day but at least four times a week, 4 less than four times but at least once a week, 5 less than once a week, 6 never |
+| `haftada_en_az_dort_gun.csv` | age-standardized percentage eating the food on at least four days a week, and its changes |
+| `porsiyon.csv` | portions a day among women who ate the food every day (`her gün yiyenlerde`), the same divided by all women (`bütün kadınlarda`), and percentage eating at least five portions a day |
+| `modeller.csv` | predictions of the logistic models by education, work status (`Çalışıyor` in work, `Öğrenci` student, `Diğer` other, `Çalışmıyor` not in work) and employment as an employee (`Ücretli çalışan`): `düzey` level, `değişim` change, `değişim farkı` difference in change (percentage points), `oranların oranı` ratio of ratios, `etkileşim` interaction test (F in `est`, degrees of freedom in `alt` and `ust`) |
+| `ozellikler.csv` | women and households by survey, and women by age group, education and work status (1 in work, 2 student, 3 other) |

@@ -1,0 +1,18 @@
+﻿Estimate,Obesity per 100 live births 2008,Obesity per 100 live births 2014,Obesity per 100 live births 2022,Obesity per 100 live births 2025,Change 2008–2025,Change 2008–2022,Change 2014–2025,Change 2022–2025
+Women with height and weight (main estimate),16.6 (14.6–19.4),20.8 (18.7–23.4),21.4 (19.2–24.1),26.0 (23.5–29.1),9.4 (6.6–12.1),4.8 (2.2–7.3),5.2 (2.7–7.8),4.6 (2.1–7.1)
+Missing height and weight imputed,17.0 (15.0–19.8),20.8 (18.7–23.4),21.4 (19.2–24.1),26.0 (23.5–29.1),9.0 (6.2–11.7),4.4 (1.8–6.9),5.2 (2.7–7.8),4.6 (2.0–7.1)
+Odds of obesity 0.5 times the imputed odds,15.9 (14.0–18.4),20.9 (18.9–23.4),21.6 (19.4–24.2),26.2 (23.8–29.2),10.3 (7.6–13.0),5.7 (3.2–8.2),5.3 (2.7–7.9),4.6 (2.1–7.2)
+Odds of obesity 2 times the imputed odds,18.8 (16.4–21.9),20.5 (18.2–23.3),21.1 (18.7–24.1),25.7 (22.9–29.0),6.9 (4.0–9.6),2.4 (−0.4 to 4.9),5.2 (2.6–7.8),4.5 (2.0–7.1)
+Odds of obesity 3 times the imputed odds,20.1 (17.5–23.7),20.3 (17.9–23.2),20.9 (18.4–24.0),25.4 (22.5–28.9),5.3 (2.2–8.1),0.8 (−2.1 to 3.4),5.1 (2.6–7.7),4.5 (2.0–7.0)
+Registered births as weights,16.6 (14.5–19.3),20.7 (18.6–23.3),21.5 (19.2–24.2),26.0 (23.5–29.1),9.5 (6.6–12.1),4.9 (2.3–7.4),5.3 (2.7–7.9),4.5 (2.0–7.1)
+Calibration to 2013 with the 2014 survey only,16.4 (14.2–19.3),20.5 (18.1–23.3),21.2 (18.6–24.1),25.7 (22.8–29.1),9.3 (6.4–12.0),4.8 (2.1–7.3),5.3 (2.7–7.9),4.5 (2.0–7.1)
+Calibration with a free slope,15.6 (11.8–19.9),20.7 (17.9–25.6),21.3 (18.5–27.5),27.9 (23.3–41.1),12.4 (5.4–26.9),5.7 (1.7–12.3),7.3 (2.1–18.6),6.6 (1.3–17.4)
+Sampling variances 1.5 times as large,16.6 (14.3–19.9),20.8 (18.4–23.8),21.4 (18.9–24.6),26.0 (23.1–29.6),9.4 (5.9–12.6),4.8 (1.5–7.8),5.2 (2.1–8.4),4.6 (1.5–7.7)
+Sampling variances 2 times as large,16.6 (14.0–20.5),20.8 (18.1–24.2),21.4 (18.6–25.0),26.0 (22.8–30.0),9.4 (5.3–13.1),4.8 (1.0–8.3),5.2 (1.6–8.9),4.6 (1.0–8.2)
+"Change 2008–2025 by component, main estimate and imputation",,,,,,,,
+Women with height and weight (main estimate),Ages of mothers: 3.4 (2.8–3.9),,,,Obesity at given ages: 6.0 (3.3–8.8),,,
+Missing height and weight imputed,Ages of mothers: 3.4 (2.8–3.9),,,,Obesity at given ages: 5.6 (2.8–8.3),,,
+"Obesity per 100 live births and its change in percentage points, with 95% CIs. In 2008, 2010 and 2012 missing heights and weights were imputed 50 times within each survey by predictive mean matching, and age-specific obesity was combined with Rubin’s rules on the logit scale and entered the calibration with its total variance. Multiples of the imputed odds apply to women with missing values in all three surveys."
+"The lower limit of the rise from 2008 to 2025 would reach zero if the odds of obesity among women with missing values were 4.7 times the imputed odds, that of its part due to obesity at given ages at 2.3 times, and the rise from 2008 to 2022 would disappear at 3.6 times. For comparison, among women with both values the age-adjusted odds ratio of obesity between primary education or less and higher education was 4.5 in 2008, 4.0 in 2010 and 3.5 in 2012."
+"Calibration with a free slope: the slope of measured on self-reported obesity within age bands was estimated from the eight points of Table S3, and its interval reflects sampling error only."
+"The interval of the change would reach zero if the sampling variances were 4.1 times as large for 2014–2025 and 3.3 times for 2022–2025, and 1.9 times for the part of the change from 2014 to 2025 due to obesity at given ages."

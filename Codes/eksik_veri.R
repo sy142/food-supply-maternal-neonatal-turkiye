@@ -14,14 +14,15 @@ EV_DONEM <- list(c(2008L, 2025L), c(2008L, 2022L), c(2014L, 2025L), c(2022L, 202
 EV_WPP <- setNames(YAS_GRUP, gsub("–", "-", YAS_GRUP))
 EV_GENC <- c("20–24", "25–29", "30–34")
 EV_SUTUN <- list(
-  "2008" = c(medeni = "B02S017", calisma = "B02S018", hipertansiyon = "S004007000", seker = "S004013000"),
-  "2010" = c(medeni = "B02S14", calisma = "B02S15", hipertansiyon = "S004008000", seker = "S004014000"),
-  "2012" = c(medeni = "B02S14", calisma = "B02S15", hipertansiyon = "S004008000", seker = "S004014000"))
-EV_ORTAK <- c(saglik = "S001000000", suregen = "S002000000", kir = "KIR_KENT", bolge = "IBBS1_SOZDE")
+  "2008" = c(medeni = "B02S017", calisma = "B02S18", hipertansiyon = "S004007000", seker = "S004013000", kir = "KENT_KIR"),
+  "2010" = c(medeni = "B02S14", calisma = "B02S15", hipertansiyon = "S004008000", seker = "S004014000", kir = "KIR_KENT"),
+  "2012" = c(medeni = "B02S14", calisma = "B02S15", hipertansiyon = "S004008000", seker = "S004014000", kir = "KIR_KENT"))
+EV_ORTAK <- c(saglik = "S001000000", suregen = "S002000000", bolge = "IBBS1_SOZDE")
 EV_YARDIMCI <- c("medeni", "calisma", "hipertansiyon", "seker", "saglik", "suregen", "kir", "bolge")
 dir.create(EV_SONUC, showWarnings = FALSE, recursive = TRUE)
 
 ev_gizle <- function(n) fifelse(n > 0 & n < 20, "<20", as.character(n))
+ev_iki_gizle <- function(n) { a <- ev_gizle(n); k <- n > 0L & n < 20L; if (sum(k) == 1L && length(n) > 1L) a[which(!k)[which.min(n[!k])]] <- NA_character_; a }
 ev_yaz <- function(d, ad) fwrite(d, file.path(EV_SONUC, ad), bom = TRUE)
 
 ev_ham <- function(y, sutun) {
@@ -70,8 +71,10 @@ ev_dokum <- function(v, x) {
   a <- v[, .(n = .N, hane = uniqueN(hane), yalniz_boy = sum(eksik_boy & !eksik_kilo), yalniz_kilo = sum(!eksik_boy & eksik_kilo), ikisi = sum(eksik_boy & eksik_kilo), biri = sum(eksik_boy | eksik_kilo),
              bilmiyor = sum((eksik_boy | eksik_kilo) & !(boy_ham %in% 999 | kilo_ham %in% 999)), en_az_biri_yanitsiz = sum(boy_ham %in% 999 | kilo_ham %in% 999),
              aralik_disi = sum(!eksik_boy & !eksik_kilo & !gecerli), analize_giren = sum(gecerli), biri_yuzde = 100 * mean(eksik_boy | eksik_kilo), biri_yuzde_agirlikli = 100 * weighted.mean(eksik_boy | eksik_kilo, w)), by = dalga]
+  az <- a$en_az_biri_yanitsiz > 0L & a$en_az_biri_yanitsiz < 20L
   for (k in c("yalniz_boy", "yalniz_kilo", "ikisi", "biri", "bilmiyor", "en_az_biri_yanitsiz", "aralik_disi")) set(a, j = k, value = ev_gizle(a[[k]]))
-  g <- function(d, ad) d[, .(degisken = ad, duzey = as.character(get(ad)), n = .N, eksik_n = sum(eksik_boy | eksik_kilo), eksik_yuzde = 100 * weighted.mean(eksik_boy | eksik_kilo, w)), by = c("dalga", ad)][, .(dalga, degisken, duzey, n, eksik_n = ev_gizle(eksik_n), eksik_yuzde)][order(dalga, duzey)]
+  a[az, bilmiyor := NA_character_]
+  g <- function(d, ad) d[, .(degisken = ad, duzey = as.character(get(ad)), n = .N, eksik_n = sum(eksik_boy | eksik_kilo), eksik_yuzde = 100 * weighted.mean(eksik_boy | eksik_kilo, w)), by = c("dalga", ad)][, .(degisken, duzey, n, eksik_n = ev_iki_gizle(eksik_n), eksik_yuzde = fifelse(eksik_n > 0L & eksik_n < 20L, NA_real_, eksik_yuzde)), by = dalga][order(dalga, duzey)]
   p <- rbind(g(v[dalga %in% EV_YIL], "yas_grup"), g(v[dalga %in% EV_YIL], "egitim3"))
   q <- function(d) d[, .(boy_0_5 = 100 * weighted.mean(boy_ham[!eksik_boy] %% 5 == 0, w[!eksik_boy]), kilo_0_5 = 100 * weighted.mean(kilo_ham[!eksik_kilo] %% 5 == 0, w[!eksik_kilo])), by = .(dalga, egitim3)]
   y <- rbind(q(v[!is.na(egitim3)]), q(copy(v)[, egitim3 := 0]))[order(egitim3, dalga)]

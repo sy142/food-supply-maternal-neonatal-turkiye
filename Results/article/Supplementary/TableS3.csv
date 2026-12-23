@@ -3,4 +3,5 @@
 20–29,13.3 (2257),7.1,0.702,15.8 (1698),7.4,0.856,0.779
 30–39,31.8 (2547),18.0,0.756,33.5 (1838),18.3,0.813,0.784
 40–49,51.1 (1946),33.6,0.727,53.2 (1765),32.9,0.843,0.785
-"Obesity, BMI ≥ 30 kg/m². Measured, women in the TDHS with measured height and weight; self-reported, Türkiye Health Survey 2012 and 2014 combined for TDHS 2013 and Türkiye Health Survey 2019 for TDHS 2018. Difference, logit of measured minus logit of self-reported obesity; calibration offset, mean of the two differences."
+"Obesity, BMI ≥ 30 kg/m2. Measured, women in the TDHS with measured height and weight, without pregnant women and women who had given birth in the preceding two months, whereas the Türkiye Health Survey does not record pregnancy; self-reported, Türkiye Health Survey 2012 and 2014 combined for TDHS 2013 and Türkiye Health Survey 2019 for TDHS 2018. Difference, logit of measured minus logit of self-reported obesity; calibration offset, mean of the two differences, added to the logit of self-reported obesity in every survey year."
+"Comparison with obesity measured in the Türkiye Nutrition and Health Survey, which was not used for the calibration: 2010 [S5], 19–30 years, 13.8% measured and 14.5% calibrated; 31–50 years, 42.1% and 40.1%; 2017 [S6], 19–30 years, 13.2% and 15.2%; 31–50 years, 41.6% and 41.4% (approximate age bands)."

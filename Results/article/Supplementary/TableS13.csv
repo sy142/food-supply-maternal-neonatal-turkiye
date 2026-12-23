@@ -1,0 +1,29 @@
+﻿Characteristic,2008,2010,2012
+"Women interviewed, n",5732,5598,"10,245"
+"Height or weight missing, n (weighted %)",1016 (16.5),671 (12.2),822 (8.9)
+"Height only, n",427,317,400
+"Weight only, n",120,78,106
+"Both, n",469,276,316
+"Women with a missing value by age and education, weighted %",,,
+15–19 years,16.3,9.5,7.8
+20–24 years,14.3,11.7,9.4
+25–29 years,15.6,10.7,8.1
+30–34 years,16.5,10.1,7.8
+35–39 years,17.3,15.5,8.3
+40–44 years,16.6,13.7,9.6
+45–49 years,20.3,16.0,12.4
+Primary or less,23.3,18.6,13.9
+Secondary,7.9,6.2,5.1
+Higher,<20 women,<20 women,2.3
+Adjusted odds ratio of a missing value (95% CI),,,
+Primary or less vs. higher education,5.03 (2.81–8.98),14.54 (6.76–31.26),5.61 (3.61–8.72)
+Secondary vs. higher education,1.58 (0.85–2.93),4.01 (1.86–8.68),1.81 (1.16–2.82)
+Never married vs. married,0.82 (0.61–1.09),0.84 (0.56–1.27),1.08 (0.77–1.51)
+Widowed or divorced vs. married,0.75 (0.47–1.21),0.96 (0.57–1.63),1.11 (0.73–1.69)
+In work vs. not in work,0.84 (0.65–1.08),1.39 (1.06–1.82),1.14 (0.91–1.43)
+Rural vs. urban residence,1.55 (1.26–1.90),1.96 (1.55–2.49),1.10 (0.89–1.36)
+Fair vs. good self-rated health,1.08 (0.87–1.33),1.13 (0.88–1.44),1.14 (0.91–1.42)
+Poor vs. good self-rated health,1.41 (1.04–1.93),1.59 (1.08–2.34),1.56 (1.09–2.25)
+Long-standing health problem,0.95 (0.77–1.17),0.77 (0.61–0.98),0.79 (0.64–0.97)
+"Türkiye Health Survey, women aged 15–49 years. Missing, answered “do not know” or “prefer not to answer”; these answers are not printed in the questionnaires from 2014 onward, in which no height or weight is missing. Percentages are not given where fewer than 20 women had a missing value. Odds ratios from a survey-weighted logistic model with all variables shown, age group and 12 regions, with clustering of women within households."
+"Height ended in 0 or 5 for 55.0% of women in 2012 and 53.4% in 2014 (primary education or less, 61.4% and 61.2%), and weight for 47.0% and 45.4% (51.7% and 51.2%)."
