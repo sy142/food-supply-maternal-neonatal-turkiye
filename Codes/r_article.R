@@ -1063,6 +1063,10 @@ article_figur_verisi <- function(B, S, D, ME, DO, DT, YO) {
   fwrite(DT[, .(dalga, besin, yuzde = p, alt, ust)], file.path(ARTICLE_FIGVERI, "fig3_dogum_tuketim.csv"), bom = TRUE)
   g <- D$dagilim[kat == "her_gun", .(dalga, besin, yuzde = 100 * p)]
   fwrite(g, file.path(ARTICLE_FIGVERI, "fig3_gunluk_std.csv"), bom = TRUE)
+  arz <- fread(file.path(VERI, "fao_fbs_tr.csv"), encoding = "UTF-8")[`Element Code` == 645L & `Item Code` %in% c(2918L, 2919L) & Year %in% 2014:2024,
+    .(yil = Year, besin = fifelse(`Item Code` == 2918L, "sebze", "meyve"), g = Value * 1000 / 365)]
+  if (nrow(arz) != 22L) stop("FAO: sebze ve meyve arzı 2014–2024 eksik")
+  fwrite(dcast(arz, yil ~ besin, value.var = "g")[, .(yil, sebze, meyve)], file.path(ARTICLE_FIGVERI, "fig3_arz.csv"), bom = TRUE)
   fwrite(YO[, .(dalga, yas_grup, yuzde = p, alt, ust)], file.path(ARTICLE_FIGVERI, "fig3_yas_ozgu.csv"), bom = TRUE)
 }
 

@@ -1442,6 +1442,7 @@ The tables in `Results/article/` (`Table1.csv`, `Table2.csv`, `Supplementary/Tab
 | `fig2_dagilim.csv` | age-standardized distribution of the answers; `isaret`: `işaretli`, based on 20–50 women |
 | `fig2_egitim.csv` | age-standardized percentage eating the food every day by education |
 | `fig3_gunluk_std.csv` | age-standardized percentage eating the food every day |
+| `fig3_arz.csv` | `sebze`, `meyve`: supply of vegetables and of fruit by weight, 2014–2024 (g/capita/day; FAO element 645 × 1000 / 365) |
 | `fig3_dogum_obezite.csv` | obesity per 100 live births: `kal` calibrated, `oz` self-reported, each with `_alt` and `_ust` |
 | `fig3_dogum_tuketim.csv` | women eating the food every day per 100 live births |
 | `fig3_yas_ozgu.csv` | calibrated obesity by age group (%) |

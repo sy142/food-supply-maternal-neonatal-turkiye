@@ -116,7 +116,7 @@ def figure_a1(klasor=CIKTI, ad="Figure1"):
     fs.stil_uygula()
     s = fs.S
     ink = s["murekkep"]
-    H = 10.7
+    H = 10.9
     fig, ar = tuval(H)
     y_ = oku("fig1_bilesim_yillik.csv")
     dg = oku("fig1_degisim.csv").set_index("grup")
@@ -127,7 +127,7 @@ def figure_a1(klasor=CIKTI, ad="Figure1"):
     if not np.allclose(sum(seri[k] for k, _ in GOSTERIM).values, toplam.values, atol=1e-6):
         raise RuntimeError("Figure 1: gösterim grupları toplamı vermiyor")
 
-    xa, wa, ya, ha = 1.25, 7.9, 4.55, 5.2
+    xa, wa, ya, ha = 1.25, 7.9, 4.65, 5.2
     ax = F.eksen_cm(fig, xa, ya, wa, ha, H)
     alt = np.zeros(len(yillar))
     for k, _ in GOSTERIM:
@@ -149,7 +149,7 @@ def figure_a1(klasor=CIKTI, ad="Figure1"):
         F.yazi(ax, yl, toplam.loc[yl] + 70, fs.sayi(toplam.loc[yl], 0), ha=hz, va="bottom", fontsize=fs.YAZI_KUCUK, fontweight="semibold", color=ink)
     baslik(ar, "a", 0.40, xa, ya + ha + 0.35, EF["enerji"])
 
-    xc, yc, hc = xa, 0.75, 2.75
+    xc, yc, hc = xa, 0.87, 2.73
     axc = F.eksen_cm(fig, xc, yc, wa, hc, H)
     o = ob.sort_values("yil")
     c = s["seri"]["OBF"]
@@ -164,7 +164,7 @@ def figure_a1(klasor=CIKTI, ad="Figure1"):
     F.yazi(ar, cm_x(axc, 2023, xc, wa) + 0.22, cm_y(axc, o["OBF"].iloc[-1], yc, hc), fs.sayi(o["OBF"].iloc[-1], 1), ha="left", va="center", fontsize=fs.YAZI_KUCUK, fontweight="semibold", color=fs.yazi_tonu_bul(c, s["zemin"]))
     baslik(ar, "c", 0.40, xc, yc + hc + 0.35, EF["obez"])
 
-    xb, wb, yb, hb = 13.0, 3.9, 0.75, 8.3
+    xb, wb, yb, hb = 13.0, 3.9, 0.87, 8.0
     axb = F.eksen_cm(fig, xb, yb, wb, hb, H)
     sira = [k for k, _ in GOSTERIM]
     d1 = {k: dg.loc[uyeler, "d1"].sum() for k, uyeler in GOSTERIM}
@@ -191,13 +191,10 @@ def figure_a1(klasor=CIKTI, ad="Figure1"):
         ar.add_patch(Rectangle((xb - 0.34, yc_ - 0.11), 0.22, 0.22, facecolor=c, edgecolor=kenar, lw=0.4, zorder=3))
         metin = "\n".join(textwrap.wrap(EF["gosterim"][k], 20))
         F.yazi(ar, xb - 0.45, yc_, metin, ha="right", va="center", fontsize=fs.YAZI_KUCUK, color=ink, linespacing=1.05)
-    ly = yb + hb + 0.32
-    lx = 10.3
-    ar.add_patch(Rectangle((lx, ly - 0.1), 0.36, 0.2, facecolor="white", edgecolor=s["ikincil"], lw=0.8, zorder=3))
-    F.yazi(ar, lx + 0.47, ly, EF["d1"], ha="left", va="center", fontsize=fs.YAZI_KUCUK, color=ink)
-    lx2 = lx + 0.47 + F.genislik(ar, EF["d1"], fontsize=fs.YAZI_KUCUK) + 0.4
-    ar.add_patch(Rectangle((lx2, ly - 0.1), 0.36, 0.2, facecolor=s["ikincil"], edgecolor=s["ikincil"], lw=0.5, zorder=3))
-    F.yazi(ar, lx2 + 0.47, ly, EF["d2"], ha="left", va="center", fontsize=fs.YAZI_KUCUK, color=ink)
+    lx = xb
+    for ly, dolgu, ad_ in ((yb + hb + 0.66, "white", EF["d1"]), (yb + hb + 0.30, s["ikincil"], EF["d2"])):
+        ar.add_patch(Rectangle((lx, ly - 0.1), 0.36, 0.2, facecolor=dolgu, edgecolor=s["ikincil"], lw=0.7, zorder=3))
+        F.yazi(ar, lx + 0.47, ly, ad_, ha="left", va="center", fontsize=fs.YAZI_KUCUK, color=ink)
     baslik(ar, "b", 9.45, 10.3, ya + ha + 0.35, EF["degisim"])
     F.denetim(fig, ad, kelime_ust=45)
     return fs.kaydet(fig, ad, klasor)
@@ -260,17 +257,17 @@ def egitim_paneli(fig, ar, d, besin, renkler, x0, y0, w, h, H):
 def figure_a2(klasor=CIKTI, ad="Figure2"):
     fs.stil_uygula()
     s = fs.S
-    H = 11.7
+    H = 11.8
     fig, ar = tuval(H)
     d = oku("fig2_dagilim.csv")
     e = oku("fig2_egitim.csv")
-    wt, ht, yt = 6.8, 3.85, 6.65
+    wt, ht, yt = 6.8, 3.85, 6.75
     xs = (1.45, 10.1)
     dagilim_paneli(fig, ar, d, "sebze", SEBZE_RAMPA, xs[0], yt, wt, ht, H)
     dagilim_paneli(fig, ar, d, "meyve", MEYVE_RAMPA, xs[1], yt, wt, ht, H)
     baslik(ar, "a", xs[0] - 1.05, xs[0], yt + ht + 0.35, EF["sebze_dagilim"])
     baslik(ar, "b", xs[1] - 1.05, xs[1], yt + ht + 0.35, EF["meyve_dagilim"])
-    ly = 5.62
+    ly = 5.72
     parcalar = []
     for i, k in enumerate(SIKLIK):
         parcalar.append((i, EF["siklik"][k], F.genislik(ar, EF["siklik"][k], fontsize=fs.YAZI_KUCUK)))
@@ -280,7 +277,7 @@ def figure_a2(klasor=CIKTI, ad="Figure2"):
         bolunmus_cip(ar, x, ly, SEBZE_RAMPA[i], MEYVE_RAMPA[i])
         F.yazi(ar, x + 0.48, ly, t, ha="left", va="center", fontsize=fs.YAZI_KUCUK, color=s["murekkep"])
         x += 0.36 + 0.12 + g + 0.45
-    wb, hb, yb = 4.8, 3.65, 0.75
+    wb, hb, yb = 4.8, 3.65, 0.85
     egitim_paneli(fig, ar, e, "sebze", EGT_SEBZE, xs[0], yb, wb, hb, H)
     egitim_paneli(fig, ar, e, "meyve", EGT_MEYVE, xs[1], yb, wb, hb, H)
     baslik(ar, "c", xs[0] - 1.05, xs[0], yb + hb + 0.35, EF["sebze_gunluk"])
@@ -292,27 +289,31 @@ def figure_a2(klasor=CIKTI, ad="Figure2"):
 def figure_a3(klasor=CIKTI, ad="Figure3"):
     fs.stil_uygula()
     s = fs.S
-    H = 11.8
+    H = 11.9
     fig, ar = tuval(H)
-    ob = oku("fig1_obezite_fv.csv").set_index("yil")
+    az = oku("fig3_arz.csv").set_index("yil")
     g = oku("fig3_gunluk_std.csv")
     do = oku("fig3_dogum_obezite.csv").sort_values("dalga")
     dt = oku("fig3_dogum_tuketim.csv")
     yo = oku("fig3_yas_ozgu.csv")
-    xa, wa, y0, h = 1.3, 5.0, 6.05, 4.6
+    xa, wa, y0, h = 1.3, 4.45, 6.13, 4.6
     ax = F.eksen_cm(fig, xa, y0, wa, h, H)
-    ax.set_ylim(45, 125)
-    ax.yaxis.set_major_locator(FixedLocator([60, 80, 100, 120]))
+    ax.set_ylim(48, 146)
+    ax.yaxis.set_major_locator(FixedLocator([60, 80, 100, 120, 140]))
     ax.yaxis.set_major_formatter(fs.bicimleyici(0))
     yil_ekseni(ax, YILLAR, set(YILLAR), 2013.0, 2026.0)
     ax.axhline(100, color=s["ikincil"], lw=0.6, ls=(0, (3, 2)), zorder=1.4)
     F.cizgi_kaydet(ax, [2013, 2026], [100, 100], 0.01)
-    arz = ob.loc[2014:2023, "FV"]
-    arz_e = 100 * arz / arz.loc[TABAN]
-    F.veri_cizgisi(ax, arz_e.index.values, arz_e.values, "FV")
-    ax.plot([2023.3, 2025.45], [float(arz_e.iloc[-1])] * 2, color=fs.S["ikincil"], lw=0.3, ls=(0, (1.5, 1.5)), zorder=2)
-    F.cizgi_kaydet(ax, [2023.3, 2025.45], [float(arz_e.iloc[-1])] * 2, 0.01)
-    ogeler = [{"y": cm_y(ax, float(arz_e.iloc[-1]), y0, h), "ad": "\n".join(textwrap.wrap(EF["fv_arz"], 19)), "renk": fs.koyu("FV")}]
+    ogeler = []
+    for besin, c, ad_ in (("sebze", SEBZE_RENK, EF["sebze_arz"]), ("meyve", MEYVE_RENK, EF["meyve_arz"])):
+        arz_e = 100 * az[besin] / az.loc[TABAN, besin]
+        son = float(arz_e.iloc[-1])
+        ax.plot(arz_e.index, arz_e.values, color="white", lw=fs.CIZGI_KILIF, zorder=2.2)
+        ax.plot(arz_e.index, arz_e.values, color=c, lw=1.1, ls=(0, (3.2, 1.4)), zorder=2.3)
+        F.cizgi_kaydet(ax, arz_e.index.values, arz_e.values, 0.02)
+        ax.plot([2024.2, 2025.45], [son] * 2, color=fs.S["ikincil"], lw=0.3, ls=(0, (1.5, 1.5)), zorder=2)
+        F.cizgi_kaydet(ax, [2024.2, 2025.45], [son] * 2, 0.01)
+        ogeler.append({"y": cm_y(ax, son, y0, h), "ad": ad_, "renk": fs.yazi_tonu_bul(c, s["zemin"])})
     for besin, c, isr, ad_ in (("sebze", SEBZE_RENK, "o", EF["sebze_her_gun"]), ("meyve", MEYVE_RENK, "^", EF["meyve_her_gun"])):
         r = g[g["besin"] == besin].sort_values("dalga")
         e_ = 100 * r["yuzde"].values / float(r.loc[r["dalga"] == TABAN, "yuzde"].iloc[0])
@@ -321,25 +322,25 @@ def figure_a3(klasor=CIKTI, ad="Figure3"):
         ax.plot(r["dalga"], e_, ls="none", marker=isr, ms=3.6, mfc=c, mec="white", mew=0.4, zorder=3)
         F.cizgi_kaydet(ax, r["dalga"].values, e_, 0.02)
         ogeler.append({"y": cm_y(ax, float(e_[-1]), y0, h), "ad": "\n".join(textwrap.wrap(ad_, 19)), "renk": fs.yazi_tonu_bul(c, s["zemin"])})
-    uc_yazilari(ar, ogeler, cm_x(ax, 2025.6, xa, wa), bosluk=0.30)
+    uc_yazilari(ar, ogeler, cm_x(ax, 2025.6, xa, wa), bosluk=0.40)
     baslik(ar, "a", xa - 0.9, xa, y0 + h + 0.35, EF["endeks"])
 
-    xb, wb = 10.1, 4.75
+    xb, wb = 9.2, 5.7
     axb = F.eksen_cm(fig, xb, y0, wb, h, H)
     axb.set_ylim(0, 70)
     axb.yaxis.set_major_locator(FixedLocator([0, 10, 20, 30, 40, 50, 60, 70]))
     axb.yaxis.set_major_formatter(fs.bicimleyici(0))
     dalgalar = [2008, 2010, 2012] + YILLAR
-    yil_ekseni(axb, dalgalar, {2008, 2014, 2019, 2025}, 2006.8, 2026.2)
+    yil_ekseni(axb, dalgalar, set(dalgalar), 2006.9, 2026.3)
     c = s["seri"]["OBF"]
-    xo = do["dalga"].values - 0.22
+    xo = do["dalga"].values - 0.4
     axb.vlines(xo, do["kal_alt"], do["kal_ust"], color=c, lw=0.8, zorder=2.5)
     axb.plot(xo, do["kal"], color="white", lw=fs.CIZGI_KILIF, zorder=2.6)
     axb.plot(xo, do["kal"], color=c, lw=1.2, zorder=2.7)
     axb.plot(xo, do["kal"], ls="none", marker="s", ms=3.4, mfc=c, mec="white", mew=0.4, zorder=3)
     F.cizgi_kaydet(axb, xo, do["kal"].values, 0.02)
     ogeler = [{"y": cm_y(axb, float(do["kal"].iloc[-1]), y0, h), "ad": EF["obez_kal"], "renk": fs.yazi_tonu_bul(c, s["zemin"])}]
-    for besin, c2, isr, ad_, kay in (("sebze", SEBZE_RENK, "o", EF["sebze_her_gun"], 0.0), ("meyve", MEYVE_RENK, "^", EF["meyve_her_gun"], 0.22)):
+    for besin, c2, isr, ad_, kay in (("sebze", SEBZE_RENK, "o", EF["sebze_her_gun"], 0.0), ("meyve", MEYVE_RENK, "^", EF["meyve_her_gun"], 0.4)):
         r = dt[dt["besin"] == besin].sort_values("dalga")
         xr = r["dalga"].values + kay
         axb.vlines(xr, r["alt"], r["ust"], color=c2, lw=0.8, zorder=2.5)
@@ -348,11 +349,11 @@ def figure_a3(klasor=CIKTI, ad="Figure3"):
         axb.plot(xr, r["yuzde"], ls="none", marker=isr, ms=3.6, mfc=c2, mec="white", mew=0.4, zorder=3)
         F.cizgi_kaydet(axb, xr, r["yuzde"].values, 0.02)
         ogeler.append({"y": cm_y(axb, float(r["yuzde"].iloc[-1]), y0, h), "ad": "\n".join(textwrap.wrap(ad_, 19)), "renk": fs.yazi_tonu_bul(c2, s["zemin"])})
-    uc_yazilari(ar, ogeler, cm_x(axb, 2025.6, xb, wb), bosluk=0.30)
+    uc_yazilari(ar, ogeler, cm_x(axb, 2025.95, xb, wb), bosluk=0.40)
     baslik(ar, "b", xb - 0.9, xb, y0 + h + 0.35, EF["dogum"])
 
     gruplar = yo[yo["dalga"] == YAS_YIL[0]]["yas_grup"].tolist()
-    xc, y0c, hc = xa, 1.15, 3.6
+    xc, y0c, hc = xa, 1.23, 3.6
     wc = xb + wb - xc
     axc = F.eksen_cm(fig, xc, y0c, wc, hc, H)
     axc.set_xlim(-0.5, len(gruplar) - 0.5)
@@ -388,9 +389,9 @@ def figure_a3(klasor=CIKTI, ad="Figure3"):
 
 
 ALTYAZI = {
-    "Figure1": "Figure 1. Dietary energy supply by food group and obesity in women, Türkiye, 1990–2023. (a) Energy supply (kcal/capita/day) by food group, FAO food balance sheets; values before 2010 rescaled to the current methodology; the totals printed at the ends are single-year values for 1990 and 2023. (b) Change in supply between three-year means, 1990–1992 to 2010–2012 (open bars) and 2010–2012 to 2021–2023 (filled bars), as in Table 1. (c) Age-standardized obesity in women aged 20 years or older (NCD-RisC), with 95% credible interval.",
-    "Figure2": "Figure 2. Frequency of eating vegetables or salad and fruit, women aged 15–49 years, Türkiye Health Survey 2014–2025. (a,b) Age-standardized distribution of the five response options; the number in each bar is the percentage eating the food every day (once a day or more). (c,d) Age-standardized percentage eating the food every day by education, from the survey-weighted logistic model, with 95% CI. In 2019 the Turkish question text began to exclude juice and soups explicitly and fieldwork moved to September–December, and in 2022 the response codes were renumbered (Table S2); 2019–2025 is the main comparison.",
-    "Figure3": "Figure 3. Food supply, eating vegetables or salad and fruit every day, and obesity related to births, Türkiye, 2008–2025. (a) Fruit and vegetable supply per person (FAO, 2014–2023; the series ends in 2023) and the age-standardized percentage of women aged 15–49 years eating vegetables or salad or fruit every day, each as an index with 2019 = 100. (b) Calibrated obesity and the percentages eating vegetables or salad and fruit every day, per 100 live births: age-specific estimates weighted by births to mothers in each five-year age group, assuming that mothers resemble women of the same age in the same survey; 95% CI from the calibration bootstrap for obesity and from the survey design for consumption. (c) Calibrated obesity by five-year age group of women aged 15–49 years in 2008, 2014 and 2025, with 95% CI from the calibration bootstrap. Question and method changes as in Figure 2.",
+    "Figure1": "Figure 1. Dietary energy supply by food group and obesity in women, Türkiye, 1990–2023. (a) Energy supply (kcal/capita/day) by food group, FAO food balance sheets; values before 2010 rescaled to the current methodology; the totals printed at the ends are single-year values for 1990 and 2023. (b) Change in supply between three-year means, 1990–1992 to 2010–2012 (open bars) and 2010–2012 to 2021–2023 (filled bars), as in Table 1; other plant foods, starchy roots, pulses, tree nuts and oil crops; other items, the part of the total not assigned to a group. (c) Age-standardized obesity in women aged 20 years or older (NCD-RisC), with 95% credible interval.",
+    "Figure2": "Figure 2. Frequency of eating vegetables or salad and fruit, women aged 15–49 years, Türkiye Health Survey 2014–2025. (a,b) Age-standardized distribution of the five response options; the number in each bar is the percentage eating the food every day (once a day or more). (c,d) Age-standardized percentage eating the food every day by education, from the survey-weighted logistic model, with 95% CI. The main comparison is 2019–2025. Changes in the questions and fieldwork are described in Section 2.4.",
+    "Figure3": "Figure 3. Food supply, eating vegetables or salad and fruit every day, and obesity related to births, Türkiye, 2008–2025. (a) Supply of vegetables and of fruit by weight per person (FAO, 2014–2024; dashed lines) and the age-standardized percentage of women aged 15–49 years eating vegetables or salad or fruit every day (solid lines), each as an index with 2019 = 100. (b) Calibrated obesity and the percentages eating vegetables or salad and fruit every day, per 100 live births: age-specific estimates weighted by births to mothers in each five-year age group, assuming that mothers resemble women of the same age in the same survey; 95% CI from the calibration bootstrap for obesity and from the survey design for consumption. (c) Calibrated obesity by five-year age group of women aged 15–49 years in 2008, 2014 and 2025, with 95% CI from the calibration bootstrap. Question and method changes are described in Section 2.4, and consumption is shown from 2014 because the questions of 2008–2012 offered six response options.",
 }
 
 

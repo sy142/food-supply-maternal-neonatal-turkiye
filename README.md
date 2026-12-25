@@ -7,6 +7,7 @@ This repository contains the analysis code and aggregated outputs of a study of 
 The analysis comprises:
 
 - energy supply by food group, 1990–2023 (FAO food balance sheets, with the values of the previous methodology rescaled to the current one), set beside age-standardized obesity in women aged 20 years or older (NCD Risk Factor Collaboration);
+- supply of vegetables and of fruit by weight, 2014–2024 (FAO food balance sheets), set beside the share of women eating them every day;
 - the frequency of eating vegetables or salad and fruit among women aged 15–49 years in five waves of the Türkiye Health Survey (2014–2025), by age, education, household income position and work status, with survey-weighted logistic models, age-standardized predictions and delta-method intervals;
 - consumer prices of fruit, vegetables and all items during the months of fieldwork (Eurostat HICP);
 - obesity of women aged 15–49 years in eight waves of the survey (2008–2025), calibrated to obesity measured in the 2013 and 2018 Türkiye Demographic and Health Surveys, weighted by births by age of mother (UN World Population Prospects 2024), and a Kitagawa decomposition of its change;

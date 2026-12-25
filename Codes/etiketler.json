@@ -436,8 +436,8 @@
     "figur": {
       "enerji": "Dietary energy supply (kcal/capita/day)",
       "degisim": "Change (kcal/capita/day)",
-      "d1": "1990–2010",
-      "d2": "2010–2023",
+      "d1": "1990–1992 to 2010–2012",
+      "d2": "2010–2012 to 2021–2023",
       "obez": "Obesity in women, age-standardized (%)",
       "olay_fbs": "FAO method change",
       "gosterim": {
@@ -474,7 +474,9 @@
       "dogum": "Per 100 live births",
       "obez_kal": "Obesity, calibrated",
       "yas_ozgu_obez": "Calibrated obesity by age group of women (%)",
-      "yas_ekseni": "Age group (years)"
+      "yas_ekseni": "Age group (years)",
+      "sebze_arz": "Vegetable supply",
+      "meyve_arz": "Fruit supply"
     }
   }
 }
