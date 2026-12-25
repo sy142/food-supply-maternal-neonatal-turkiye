@@ -1,0 +1,17 @@
+﻿buyukluk,beklenen,bulunan,tuttu
+"GYKA 2025, f_kayit == 1, kişi",61812,61812,TRUE
+"GYKA 2025, gunluk_meyve == 1, ağırlıksız",22527,22527,TRUE
+"GYKA 2025, gunluk_sebze == 1, ağırlıksız",27222,27222,TRUE
+"GYKA 2025, 18 yaş ve üstü, her gün sebze, ağırlıklı %",45.4,45.4,TRUE
+"GYKA 2025, 18 yaş ve üstü, her gün meyve, ağırlıklı %",36.8,36.8,TRUE
+"TSA 2025, kadın 15–49, kişi",6917,6917,TRUE
+"TSA 2025, kadın 15–49, her gün sebze, yaşa standardize %",32.5,32.5,TRUE
+"TSA 2025, kadın 15–49, her gün meyve, yaşa standardize %",26.5,26.5,TRUE
+TSA 2025 dosyası md5,391612c0926769ad0f7380be0baf409c,391612c0926769ad0f7380be0baf409c,TRUE
+"GYKA gunluk_* ve *_siklik, MODUL1_F_8 ve MODUL1_F_9 kodlarıyla tutarlı",TRUE,TRUE,TRUE
+"TSA 2025 sıklık kodları yalnız 3–7, 9 ve 99",TRUE,TRUE,TRUE
+TSA 2025 her gün göstergesi = r_tsa.R sebze_gunluk ve meyve_gunluk,TRUE,TRUE,TRUE
+"Ağırlığı eksik kişi, GYKA ve TSA",0 ve 0,0 ve 0,TRUE
+"Eğitimi eşlenmeyen kadın 15–49, GYKA ve TSA",0 ve 0,0 ve 0,TRUE
+"Elle hesap = survey paketi, GYKA 2025, kadın 15–49, her gün sebze (ham ve standardize; tahmin ve SE), en büyük fark",< 1e-8,7.11e-15,TRUE
+"Elle hesap = survey paketi, TSA 2025, kadın 15–49, her gün sebze (ham ve standardize; tahmin ve SE), en büyük fark",< 1e-8,1.44e-15,TRUE

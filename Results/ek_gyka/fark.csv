@@ -1,0 +1,55 @@
+﻿grup,besin,olcu,fark,alt,ust
+Kadın 15–49,sebze,"her gün, ağırlıklı ham",13.22890267891,11.4073055552563,15.0504998025638
+Kadın 15–49,sebze,"her gün, standardize",13.4513373977168,11.587282752426,15.3153920430076
+Kadın 15–49,sebze,"haftada en az dört gün, ağırlıklı ham",4.64300106207682,2.86542797856447,6.42057414558917
+Kadın 15–49,sebze,"haftada en az dört gün, standardize",4.79647349349541,2.95081414525589,6.64213284173494
+Kadın 15–49,sebze,"haftada 4–6 kez, ağırlıklı ham",-8.5859016168332,-10.30655097496,-6.86525225870641
+Kadın 15–49,sebze,"haftada 4–6 kez, standardize",-8.65486390422137,-10.4331153557102,-6.8766124527325
+Kadın 15–49,sebze,"haftada 1–3 kez, ağırlıklı ham",-4.99463475707851,-6.7182304594628,-3.27103905469422
+Kadın 15–49,sebze,"haftada 1–3 kez, standardize",-5.12307279883915,-6.91260182049341,-3.33354377718489
+Kadın 15–49,sebze,"haftada birden az, ağırlıklı ham",0.655489809643749,-0.00550170389312998,1.31648132318063
+Kadın 15–49,sebze,"haftada birden az, standardize",0.637960966889235,-0.0576734271345383,1.33359536091301
+Kadın 15–49,sebze,"hiç, ağırlıklı ham",-0.303856114642049,-0.565482023904042,-0.0422302053800562
+Kadın 15–49,sebze,"hiç, standardize",-0.311361661545478,-0.586941679378159,-0.0357816437127965
+Yetişkin 18+,sebze,"her gün, ağırlıklı ham",12.3484080283167,11.0171014651535,13.67971459148
+Yetişkin 18+,sebze,"haftada en az dört gün, ağırlıklı ham",3.75212009149354,2.47025913402491,5.03398104896217
+"Kadın 15–49, ilkokul ve altı",sebze,"her gün, ağırlıklı ham",13.5496236150103,10.6130243424189,16.4862228876016
+"Kadın 15–49, ilkokul ve altı",sebze,"haftada en az dört gün, ağırlıklı ham",5.27074280218174,2.15273480013044,8.38875080423305
+"Kadın 15–49, ortaokul ve lise",sebze,"her gün, ağırlıklı ham",13.3187042882143,10.8121089017077,15.8252996747209
+"Kadın 15–49, ortaokul ve lise",sebze,"haftada en az dört gün, ağırlıklı ham",5.38698692474814,2.91084201305754,7.86313183643875
+"Kadın 15–49, yükseköğretim",sebze,"her gün, ağırlıklı ham",13.3361634642014,10.3809572912976,16.2913696371051
+"Kadın 15–49, yükseköğretim",sebze,"haftada en az dört gün, ağırlıklı ham",3.52464823153113,0.909364377774613,6.13993208528765
+Kadın 15–49,meyve,"her gün, ağırlıklı ham",9.29659475182005,7.62116035139881,10.9720291522413
+Kadın 15–49,meyve,"her gün, standardize",9.49315565421105,7.78500534308724,11.2013059653349
+Kadın 15–49,meyve,"haftada en az dört gün, ağırlıklı ham",2.36915726828665,0.52160684639912,4.21670769017418
+Kadın 15–49,meyve,"haftada en az dört gün, standardize",2.42982422043367,0.526245904042674,4.33340253682467
+Kadın 15–49,meyve,"haftada 4–6 kez, ağırlıklı ham",-6.92743748353339,-8.59025560856566,-5.26461935850113
+Kadın 15–49,meyve,"haftada 4–6 kez, standardize",-7.06333143377738,-8.78113187352722,-5.34553099402753
+Kadın 15–49,meyve,"haftada 1–3 kez, ağırlıklı ham",-2.52674832147542,-4.30825816214438,-0.74523848080645
+Kadın 15–49,meyve,"haftada 1–3 kez, standardize",-2.73791189163489,-4.57919572068092,-0.896628062588852
+Kadın 15–49,meyve,"haftada birden az, ağırlıklı ham",0.216598063092178,-0.735956538043377,1.16915266422773
+Kadın 15–49,meyve,"haftada birden az, standardize",0.256186789511564,-0.732050965923957,1.24442454494709
+Kadın 15–49,meyve,"hiç, ağırlıklı ham",-0.0590070099034186,-0.517131800047447,0.399117780240609
+Kadın 15–49,meyve,"hiç, standardize",0.0519008816896485,-0.403273146784841,0.507074910164138
+Yetişkin 18+,meyve,"her gün, ağırlıklı ham",7.83132535618518,6.58013105783756,9.08251965453281
+Yetişkin 18+,meyve,"haftada en az dört gün, ağırlıklı ham",0.504313488216717,-0.808699544076412,1.81732652050985
+"Kadın 15–49, ilkokul ve altı",meyve,"her gün, ağırlıklı ham",9.79980525802514,7.06203517233496,12.5375753437153
+"Kadın 15–49, ilkokul ve altı",meyve,"haftada en az dört gün, ağırlıklı ham",2.46427674522629,-0.760863778156962,5.68941726860953
+"Kadın 15–49, ortaokul ve lise",meyve,"her gün, ağırlıklı ham",8.69492480826781,6.3678333585065,11.0220162580291
+"Kadın 15–49, ortaokul ve lise",meyve,"haftada en az dört gün, ağırlıklı ham",2.99429970065032,0.423409521915185,5.56518987938545
+"Kadın 15–49, yükseköğretim",meyve,"her gün, ağırlıklı ham",10.3206505684774,7.52580235384129,13.1154987831135
+"Kadın 15–49, yükseköğretim",meyve,"haftada en az dört gün, ağırlıklı ham",1.79671820635637,-1.11637686670174,4.70981327941449
+İki araştırma: GYKA yetişkin 18+ (ağırlıklı ham) eksi TSA kadın 15–49 (standardize),sebze,her gün,12.8526845261782,11.134074146723,14.5712949056334
+"Yaş ve cinsiyet payı, GYKA: yetişkin 18+ (ağırlıklı ham) eksi kadın 15–49 (standardize)",sebze,her gün,-0.598652871538548,-1.29695223897435,0.0996464958972508
+"Yaş ve cinsiyet payı, TSA: yetişkin 18+ (ağırlıklı ham) eksi kadın 15–49 (standardize)",sebze,her gün,0.504276497861497,-0.527131561463788,1.53568455718678
+"Yanıt sınırı payı, kadın 15–49 (standardize): her gün farkı eksi haftada en az dört gün farkı",sebze,her gün,8.65486390422136,6.87661245273249,10.4331153557102
+"Eğitim eğimi, GYKA: yükseköğretim eksi ilkokul ve altı (ağırlıklı ham)",sebze,her gün,10.2414605177522,7.95512551014482,12.5277955253596
+"Eğitim eğimi, TSA: yükseköğretim eksi ilkokul ve altı (ağırlıklı ham)",sebze,her gün,10.4549206685611,7.21788325320248,13.6919580839198
+Eğitim eğimi farkı: GYKA eğimi eksi TSA eğimi,sebze,her gün,-0.213460150808935,-4.17650683176577,3.7495865301479
+İki araştırma: GYKA yetişkin 18+ (ağırlıklı ham) eksi TSA kadın 15–49 (standardize),meyve,her gün,10.2957046599034,8.73125925119197,11.8601500686149
+"Yaş ve cinsiyet payı, GYKA: yetişkin 18+ (ağırlıklı ham) eksi kadın 15–49 (standardize)",meyve,her gün,0.802549005692391,0.130591742561942,1.47450626882284
+"Yaş ve cinsiyet payı, TSA: yetişkin 18+ (ağırlıklı ham) eksi kadın 15–49 (standardize)",meyve,her gün,2.46437930371826,1.49123116669564,3.43752744074087
+"Yanıt sınırı payı, kadın 15–49 (standardize): her gün farkı eksi haftada en az dört gün farkı",meyve,her gün,7.06333143377738,5.34553099402753,8.78113187352722
+"Eğitim eğimi, GYKA: yükseköğretim eksi ilkokul ve altı (ağırlıklı ham)",meyve,her gün,9.07296262644228,6.87858100459383,11.2673442482907
+"Eğitim eğimi, TSA: yükseköğretim eksi ilkokul ve altı (ağırlıklı ham)",meyve,her gün,8.55211731599001,5.51411794865055,11.5901166833295
+Eğitim eğimi farkı: GYKA eğimi eksi TSA eğimi,meyve,her gün,0.520845310452273,-3.22678739010167,4.26847801100621

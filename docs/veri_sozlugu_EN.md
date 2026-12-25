@@ -1484,3 +1484,9 @@ Percentages are weighted. `<20` marks counts of fewer than 20 women; percentages
 | `porsiyon.csv` | portions a day among women who ate the food every day (`her gün yiyenlerde`), the same divided by all women (`bütün kadınlarda`), and percentage eating at least five portions a day |
 | `modeller.csv` | predictions of the logistic models by education, work status (`Çalışıyor` in work, `Öğrenci` student, `Diğer` other, `Çalışmıyor` not in work) and employment as an employee (`Ücretli çalışan`): `düzey` level, `değişim` change, `değişim farkı` difference in change (percentage points), `oranların oranı` ratio of ratios, `etkileşim` interaction test (F in `est`, degrees of freedom in `alt` and `ust`) |
 | `ozellikler.csv` | women and households by survey, and women by age group, education and work status (1 in work, 2 student, 3 other) |
+
+| File in `Results/ek_gyka/` | Columns |
+|---|---|
+| `gyka_tsa_2025.csv` | `arastirma` survey: `GYKA 2025` Income and Living Conditions Survey, `TSA 2025` Türkiye Health Survey; `grup` women aged 15–49 years (`Kadın 15–49`), adults aged 18 years or older (`Yetişkin 18+`) and women by education (`ilkokul ve altı` primary or less, `ortaokul ve lise` secondary, `yükseköğretim` higher); `besin` food; `olcu` measure: `her gün` every day, `haftada en az dört gün` at least four days a week, and the single answers, weighted (`ağırlıklı ham`) or age-standardized (`standardize`); `tahmin` estimate (%), `alt` and `ust` 95% confidence limits, `n` persons |
+| `fark.csv` | difference between the two surveys for each measure (`fark`, percentage points, with `alt` and `ust`), and its parts: age and sex (`Yaş ve cinsiyet payı`), the border between every day and four to six times a week (`Yanıt sınırı payı`) and the difference between higher and primary education (`Eğitim eğimi`) |
+| `kapi.csv` | checks of input values: `beklenen` expected, `bulunan` found, `tuttu` whether they agree |
