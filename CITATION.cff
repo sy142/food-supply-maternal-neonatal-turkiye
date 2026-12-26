@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these outputs, please cite them as below."
-title: "Daily vegetable and fruit consumption, food supply, and obesity in women in Türkiye, 1990–2025: implications for preconception nutrition (code and aggregated outputs)"
-version: 1.0.4
+title: "Vegetable consumption and obesity before pregnancy in Türkiye, 2008–2025 (code and aggregated outputs)"
+version: 1.0.5
 license: MIT
 repository-code: "https://github.com/sy142/food-supply-maternal-neonatal-turkiye"
 doi: 10.5281/zenodo.24949638
@@ -22,7 +22,8 @@ keywords:
   - food supply
   - food balance sheets
   - vegetable and fruit consumption
-  - obesity in women
+  - pre-pregnancy obesity
+  - women of reproductive age
   - preconception nutrition
   - Türkiye Health Survey
   - Kitagawa decomposition
